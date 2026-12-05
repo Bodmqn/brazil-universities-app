@@ -285,8 +285,8 @@
     "scan_confidence": 0.4,
     "scan_keywords": [
       "edital",
-      "sele[cç][aã]o",
-      "vagas?"
+      "processo\\s+seletivo",
+      "sele[cç][aã]o"
     ],
     "scan_dates_found": [],
     "scan_title": "Início - Portal UEA",
@@ -352,8 +352,8 @@
     "scan_confidence": 0.4,
     "scan_keywords": [
       "edital",
-      "sele[cç][aã]o",
-      "vagas?"
+      "processo\\s+seletivo",
+      "sele[cç][aã]o"
     ],
     "scan_dates_found": [],
     "scan_title": "Início - Portal UEA",
@@ -4411,11 +4411,11 @@
       "sele[cç][aã]o"
     ],
     "scan_dates_found": [
+      "04/12/2026",
       "02/12/2026",
       "25/11/2026",
       "24/11/2026",
-      "24/11/2026",
-      "19/11/2026"
+      "24/11/2026"
     ],
     "scan_title": "Uesc - Universidade Estadual de Santa Cruz",
     "edital_url": "",
@@ -5758,11 +5758,11 @@
       "sele[cç][aã]o"
     ],
     "scan_dates_found": [
+      "04/12/2026",
       "01/12/2026",
       "15/10/2026",
       "14/08/2026",
-      "30/07/2026",
-      "26/05/2026"
+      "30/07/2026"
     ],
     "scan_title": "Programa de Pós-Graduação em Política Social e Territórios",
     "edital_url": "",
@@ -17455,16 +17455,16 @@
     "scan_confidence": 0.6,
     "scan_keywords": [
       "editais?\\s+abertos?",
-      "edital",
       "processo\\s+seletivo",
-      "sele[cç][aã]o"
+      "mestrado",
+      "resultado"
     ],
     "scan_dates_found": [
-      "30/11/2026",
-      "30/11/2026",
-      "30/11/2026",
-      "30/11/2026",
-      "30/11/2026"
+      "04/12/2026",
+      "04/12/2026",
+      "04/12/2026",
+      "04/12/2026",
+      "04/12/2026"
     ],
     "scan_title": "Welcome to PGB | PGB",
     "edital_url": "",
@@ -17526,20 +17526,19 @@
     "meta_language": "",
     "meta_master_required": "",
     "scan_status": "likely_open",
-    "scan_confidence": 0.9,
+    "scan_confidence": 0.6,
     "scan_keywords": [
-      "inscri[cç][oõ]es\\s+abertas",
       "editais?\\s+abertos?",
       "edital",
-      "inscri[cç][oõ]es",
-      "resultado"
+      "processo\\s+seletivo",
+      "sele[cç][aã]o"
     ],
     "scan_dates_found": [
-      "16/11/2026",
-      "16/11/2026",
-      "16/11/2026",
-      "16/11/2026",
-      "16/11/2026"
+      "04/12/2026",
+      "04/12/2026",
+      "04/12/2026",
+      "04/12/2026",
+      "04/12/2026"
     ],
     "scan_title": "Welcome to PGS | PGS",
     "edital_url": "",
@@ -18050,16 +18049,27 @@
     "duration_months": 24,
     "language_requirement": "Português",
     "meta_application_deadline": "",
-    "meta_campus": "",
+    "meta_campus": "Floriano",
     "meta_duration": "",
-    "meta_start_date": "",
+    "meta_start_date": "primeiro semestre de 2027",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "error",
-    "scan_confidence": 0.0,
-    "scan_keywords": [],
-    "scan_dates_found": [],
-    "scan_title": null,
+    "scan_status": "likely_open",
+    "scan_confidence": 0.6,
+    "scan_keywords": [
+      "inscreva-se",
+      "edital",
+      "processo\\s+seletivo",
+      "sele[cç][aã]o"
+    ],
+    "scan_dates_found": [
+      "16/12/2026",
+      "18/12/2026",
+      "22/12/2026",
+      "24/12/2026",
+      "17/12/2026"
+    ],
+    "scan_title": "Página Inicial - UFPI",
     "edital_url": "",
     "edital_title": ""
   },
@@ -18112,16 +18122,27 @@
     "duration_months": 24,
     "language_requirement": "Português",
     "meta_application_deadline": "",
-    "meta_campus": "",
+    "meta_campus": "Floriano",
     "meta_duration": "",
-    "meta_start_date": "",
+    "meta_start_date": "primeiro semestre de 2027",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "error",
-    "scan_confidence": 0.0,
-    "scan_keywords": [],
-    "scan_dates_found": [],
-    "scan_title": null,
+    "scan_status": "likely_open",
+    "scan_confidence": 0.6,
+    "scan_keywords": [
+      "inscreva-se",
+      "edital",
+      "processo\\s+seletivo",
+      "sele[cç][aã]o"
+    ],
+    "scan_dates_found": [
+      "16/12/2026",
+      "18/12/2026",
+      "22/12/2026",
+      "24/12/2026",
+      "17/12/2026"
+    ],
+    "scan_title": "Página Inicial - UFPI",
     "edital_url": "",
     "edital_title": ""
   },
@@ -18138,16 +18159,27 @@
     "duration_months": 24,
     "language_requirement": "Português",
     "meta_application_deadline": "",
-    "meta_campus": "",
+    "meta_campus": "Floriano",
     "meta_duration": "",
-    "meta_start_date": "",
+    "meta_start_date": "primeiro semestre de 2027",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "error",
-    "scan_confidence": 0.0,
-    "scan_keywords": [],
-    "scan_dates_found": [],
-    "scan_title": null,
+    "scan_status": "likely_open",
+    "scan_confidence": 0.6,
+    "scan_keywords": [
+      "inscreva-se",
+      "edital",
+      "processo\\s+seletivo",
+      "sele[cç][aã]o"
+    ],
+    "scan_dates_found": [
+      "16/12/2026",
+      "18/12/2026",
+      "22/12/2026",
+      "24/12/2026",
+      "17/12/2026"
+    ],
+    "scan_title": "Página Inicial - UFPI",
     "edital_url": "",
     "edital_title": ""
   },
@@ -18164,16 +18196,27 @@
     "duration_months": 24,
     "language_requirement": "Português",
     "meta_application_deadline": "",
-    "meta_campus": "",
+    "meta_campus": "Floriano",
     "meta_duration": "",
-    "meta_start_date": "",
+    "meta_start_date": "primeiro semestre de 2027",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "error",
-    "scan_confidence": 0.0,
-    "scan_keywords": [],
-    "scan_dates_found": [],
-    "scan_title": null,
+    "scan_status": "likely_open",
+    "scan_confidence": 0.6,
+    "scan_keywords": [
+      "inscreva-se",
+      "edital",
+      "processo\\s+seletivo",
+      "sele[cç][aã]o"
+    ],
+    "scan_dates_found": [
+      "16/12/2026",
+      "18/12/2026",
+      "22/12/2026",
+      "24/12/2026",
+      "17/12/2026"
+    ],
+    "scan_title": "Página Inicial - UFPI",
     "edital_url": "",
     "edital_title": ""
   },
@@ -18190,16 +18233,27 @@
     "duration_months": 24,
     "language_requirement": "Português",
     "meta_application_deadline": "",
-    "meta_campus": "",
+    "meta_campus": "Floriano",
     "meta_duration": "",
-    "meta_start_date": "",
+    "meta_start_date": "primeiro semestre de 2027",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "error",
-    "scan_confidence": 0.0,
-    "scan_keywords": [],
-    "scan_dates_found": [],
-    "scan_title": null,
+    "scan_status": "likely_open",
+    "scan_confidence": 0.6,
+    "scan_keywords": [
+      "inscreva-se",
+      "edital",
+      "processo\\s+seletivo",
+      "sele[cç][aã]o"
+    ],
+    "scan_dates_found": [
+      "16/12/2026",
+      "18/12/2026",
+      "22/12/2026",
+      "24/12/2026",
+      "17/12/2026"
+    ],
+    "scan_title": "Página Inicial - UFPI",
     "edital_url": "",
     "edital_title": ""
   },
@@ -18216,16 +18270,27 @@
     "duration_months": 24,
     "language_requirement": "Português",
     "meta_application_deadline": "",
-    "meta_campus": "",
+    "meta_campus": "Floriano",
     "meta_duration": "",
-    "meta_start_date": "",
+    "meta_start_date": "primeiro semestre de 2027",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "error",
-    "scan_confidence": 0.0,
-    "scan_keywords": [],
-    "scan_dates_found": [],
-    "scan_title": null,
+    "scan_status": "likely_open",
+    "scan_confidence": 0.6,
+    "scan_keywords": [
+      "inscreva-se",
+      "edital",
+      "processo\\s+seletivo",
+      "sele[cç][aã]o"
+    ],
+    "scan_dates_found": [
+      "16/12/2026",
+      "18/12/2026",
+      "22/12/2026",
+      "24/12/2026",
+      "17/12/2026"
+    ],
+    "scan_title": "Página Inicial - UFPI",
     "edital_url": "",
     "edital_title": ""
   },
@@ -18242,16 +18307,27 @@
     "duration_months": 24,
     "language_requirement": "Português",
     "meta_application_deadline": "",
-    "meta_campus": "",
+    "meta_campus": "Floriano",
     "meta_duration": "",
-    "meta_start_date": "",
+    "meta_start_date": "primeiro semestre de 2027",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "error",
-    "scan_confidence": 0.0,
-    "scan_keywords": [],
-    "scan_dates_found": [],
-    "scan_title": null,
+    "scan_status": "likely_open",
+    "scan_confidence": 0.6,
+    "scan_keywords": [
+      "inscreva-se",
+      "edital",
+      "processo\\s+seletivo",
+      "sele[cç][aã]o"
+    ],
+    "scan_dates_found": [
+      "16/12/2026",
+      "18/12/2026",
+      "22/12/2026",
+      "24/12/2026",
+      "17/12/2026"
+    ],
+    "scan_title": "Página Inicial - UFPI",
     "edital_url": "",
     "edital_title": ""
   },
@@ -25497,11 +25573,21 @@
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "error",
-    "scan_confidence": 0.0,
-    "scan_keywords": [],
-    "scan_dates_found": [],
-    "scan_title": null,
+    "scan_status": "possible",
+    "scan_confidence": 0.4,
+    "scan_keywords": [
+      "edital",
+      "sele[cç][aã]o",
+      "mestrado"
+    ],
+    "scan_dates_found": [
+      "06/11/2026",
+      "06/11/2026",
+      "05/11/2026",
+      "03/11/2026",
+      "27/10/2026"
+    ],
+    "scan_title": "PPGBRPH - IPTSP",
     "edital_url": "",
     "edital_title": ""
   },
@@ -25575,11 +25661,21 @@
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "error",
-    "scan_confidence": 0.0,
-    "scan_keywords": [],
-    "scan_dates_found": [],
-    "scan_title": null,
+    "scan_status": "possible",
+    "scan_confidence": 0.4,
+    "scan_keywords": [
+      "edital",
+      "processo\\s+seletivo",
+      "sele[cç][aã]o"
+    ],
+    "scan_dates_found": [
+      "04/12/2026",
+      "13/11/2026",
+      "12/11/2026",
+      "13/11/2026",
+      "12/11/2026"
+    ],
+    "scan_title": "Filosofia - Pós-graduação",
     "edital_url": "",
     "edital_title": ""
   },
@@ -25673,11 +25769,22 @@
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "error",
-    "scan_confidence": 0.0,
-    "scan_keywords": [],
-    "scan_dates_found": [],
-    "scan_title": null,
+    "scan_status": "likely_open",
+    "scan_confidence": 0.6,
+    "scan_keywords": [
+      "chamada\\s+p[uú]blica",
+      "edital",
+      "processo\\s+seletivo",
+      "sele[cç][aã]o"
+    ],
+    "scan_dates_found": [
+      "05/11/2026",
+      "04/08/2026",
+      "05/07/2026",
+      "24/05/2026",
+      "14/04/2026"
+    ],
+    "scan_title": "Programa de Pós-graduação em Ciência da Comp.",
     "edital_url": "",
     "edital_title": ""
   },
@@ -25694,16 +25801,27 @@
     "duration_months": 24,
     "language_requirement": "Inglês B1, Espanhol B1, Português B1",
     "meta_application_deadline": "",
-    "meta_campus": "",
+    "meta_campus": "Samambaia",
     "meta_duration": "",
-    "meta_start_date": "",
+    "meta_start_date": "segundo semestre letivo de 2024",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "error",
-    "scan_confidence": 0.0,
-    "scan_keywords": [],
-    "scan_dates_found": [],
-    "scan_title": null,
+    "scan_status": "likely_open",
+    "scan_confidence": 0.6,
+    "scan_keywords": [
+      "chamada\\s+p[uú]blica",
+      "edital",
+      "processo\\s+seletivo",
+      "sele[cç][aã]o"
+    ],
+    "scan_dates_found": [
+      "03/01/2025",
+      "20/11/2023",
+      "23/11/2026",
+      "19/01/2027",
+      "19/01/2027"
+    ],
+    "scan_title": "Agro Ppgcta",
     "edital_url": "",
     "edital_title": ""
   },
@@ -25746,16 +25864,26 @@
     "duration_months": 24,
     "language_requirement": "Português B1, Espanhol B1",
     "meta_application_deadline": "",
-    "meta_campus": "",
+    "meta_campus": "Samambaia",
     "meta_duration": "",
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "error",
-    "scan_confidence": 0.0,
-    "scan_keywords": [],
-    "scan_dates_found": [],
-    "scan_title": null,
+    "scan_status": "possible",
+    "scan_confidence": 0.4,
+    "scan_keywords": [
+      "edital",
+      "processo\\s+seletivo",
+      "sele[cç][aã]o"
+    ],
+    "scan_dates_found": [
+      "16/11/2026",
+      "13/11/2026",
+      "09/11/2026",
+      "05/11/2026",
+      "29/10/2026"
+    ],
+    "scan_title": "Programa Pós-Graduação em Desenvolvimento Regional",
     "edital_url": "",
     "edital_title": ""
   },
@@ -25849,11 +25977,21 @@
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "error",
-    "scan_confidence": 0.0,
-    "scan_keywords": [],
-    "scan_dates_found": [],
-    "scan_title": null,
+    "scan_status": "possible",
+    "scan_confidence": 0.4,
+    "scan_keywords": [
+      "edital",
+      "processo\\s+seletivo",
+      "sele[cç][aã]o"
+    ],
+    "scan_dates_found": [
+      "27/11/2026",
+      "16/11/2026",
+      "07/10/2026",
+      "30/09/2026",
+      "08/09/2026"
+    ],
+    "scan_title": "PPGECON - Programa de Pós-Graduação em Economia",
     "edital_url": "",
     "edital_title": ""
   },
@@ -25883,11 +26021,11 @@
       "sele[cç][aã]o"
     ],
     "scan_dates_found": [
+      "01/12/2026",
+      "04/12/2026",
       "26/11/2026",
       "11/11/2026",
-      "03/11/2026",
-      "03/11/2026",
-      "10/11/2026"
+      "03/11/2026"
     ],
     "scan_title": "Programa de Pós-Graduação em Enfermagem e Saúde",
     "edital_url": "",
@@ -26015,16 +26153,26 @@
     "duration_months": 24,
     "language_requirement": "Inglês B1, Espanhol B1, Português B1",
     "meta_application_deadline": "",
-    "meta_campus": "",
+    "meta_campus": "Samambaia",
     "meta_duration": "",
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "error",
-    "scan_confidence": 0.0,
-    "scan_keywords": [],
-    "scan_dates_found": [],
-    "scan_title": null,
+    "scan_status": "possible",
+    "scan_confidence": 0.4,
+    "scan_keywords": [
+      "edital",
+      "processo\\s+seletivo",
+      "sele[cç][aã]o"
+    ],
+    "scan_dates_found": [
+      "17/03/2026",
+      "17/11/2025",
+      "18/06/2025",
+      "14/05/2025",
+      "15/05/2025"
+    ],
+    "scan_title": "PPGO",
     "edital_url": "",
     "edital_title": ""
   },
@@ -26057,7 +26205,7 @@
       "09/11/2026",
       "15/10/2026",
       "27/08/2026",
-      "13/11/2026",
+      "04/12/2026",
       "22/07/2026"
     ],
     "scan_title": "FAV - Programa de Pós-Graduação Projeto e Cidade",
@@ -26073,20 +26221,26 @@
     "city": "Goiânia",
     "campus": "",
     "master_required": "",
-    "start_date": null,
+    "start_date": "primeiro semestre de 2027",
     "duration_months": null,
     "language_requirement": "",
     "meta_application_deadline": "",
     "meta_campus": "",
     "meta_duration": "",
-    "meta_start_date": "",
+    "meta_start_date": "primeiro semestre de 2027",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "error",
-    "scan_confidence": 0.0,
-    "scan_keywords": [],
-    "scan_dates_found": [],
-    "scan_title": null,
+    "scan_status": "possible",
+    "scan_confidence": 0.4,
+    "scan_keywords": [
+      "edital",
+      "processo\\s+seletivo",
+      "sele[cç][aã]o"
+    ],
+    "scan_dates_found": [
+      "26/09/2026"
+    ],
+    "scan_title": "Programa de Pós-graduação em Geociências",
     "edital_url": "https://files.cercomp.ufg.br/weby/up/1448/o/Banca_Final_de_Sele%C3%A7%C3%A3o_2026.pdf?1772797835",
     "edital_title": "Banca Final de Seleção Edital 03-2025"
   },
@@ -26179,16 +26333,11 @@
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "likely_open",
-    "scan_confidence": 0.6,
-    "scan_keywords": [
-      "chamada\\s+p[uú]blica",
-      "edital",
-      "processo\\s+seletivo",
-      "sele[cç][aã]o"
-    ],
+    "scan_status": "error",
+    "scan_confidence": 0.0,
+    "scan_keywords": [],
     "scan_dates_found": [],
-    "scan_title": "Programa de Pós-Graduação em Geografia",
+    "scan_title": null,
     "edital_url": "",
     "edital_title": ""
   },
@@ -26201,25 +26350,20 @@
     "city": "Jataí",
     "campus": "",
     "master_required": "",
-    "start_date": "PRIMEIRO SEMESTRE DE 2026",
+    "start_date": null,
     "duration_months": null,
     "language_requirement": "",
     "meta_application_deadline": "",
     "meta_campus": "",
     "meta_duration": "",
-    "meta_start_date": "PRIMEIRO SEMESTRE DE 2026",
+    "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "likely_open",
-    "scan_confidence": 0.6,
-    "scan_keywords": [
-      "chamada\\s+p[uú]blica",
-      "edital",
-      "processo\\s+seletivo",
-      "sele[cç][aã]o"
-    ],
+    "scan_status": "error",
+    "scan_confidence": 0.0,
+    "scan_keywords": [],
     "scan_dates_found": [],
-    "scan_title": "Programa de Pós-Graduação em Química - UFJ",
+    "scan_title": null,
     "edital_url": "https://files.cercomp.ufg.br/weby/up/1122/o/Edital_PPGQ_05-2026_Selecao_PPGQ_2026.2_aluno_especial_assinado.pdf",
     "edital_title": "EDITAL Nº 05/2026"
   },
@@ -27542,22 +27686,32 @@
     "level": "Doutorado",
     "url": "http://ppgppij.unb.br",
     "city": "Brasília",
-    "campus": "",
+    "campus": "Darcy Ribeiro Brasília",
     "master_required": "",
     "start_date": null,
     "duration_months": null,
     "language_requirement": "",
     "meta_application_deadline": "",
-    "meta_campus": "",
+    "meta_campus": "Darcy Ribeiro Brasília",
     "meta_duration": "",
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "error",
-    "scan_confidence": 0.0,
-    "scan_keywords": [],
-    "scan_dates_found": [],
-    "scan_title": null,
+    "scan_status": "possible",
+    "scan_confidence": 0.4,
+    "scan_keywords": [
+      "edital",
+      "processo\\s+seletivo",
+      "inscri[cç][oõ]es"
+    ],
+    "scan_dates_found": [
+      "06/10/2026",
+      "06/10/2026",
+      "06/10/2026",
+      "06/10/2026",
+      "06/10/2026"
+    ],
+    "scan_title": "ppgppij",
     "edital_url": "https://ppgppij.unb.br/wp-content/uploads/2025/07/Edital_Credenciamento_9set24APROVADO_assinado.pdf",
     "edital_title": "Edital 01/2024 de Credenciamento de Docentes - credenciamento de fluxo contínuo (09/09/2024)"
   },
@@ -28850,7 +29004,7 @@
     "meta_application_deadline": "",
     "meta_campus": "Caixa Postal",
     "meta_duration": "",
-    "meta_start_date": "",
+    "meta_start_date": "Primeiro Semestre de 2027",
     "meta_language": "",
     "meta_master_required": "",
     "scan_status": "possible",
@@ -28860,13 +29014,7 @@
       "processo\\s+seletivo",
       "sele[cç][aã]o"
     ],
-    "scan_dates_found": [
-      "19/05/2025",
-      "19/05/2025",
-      "19/05/2025",
-      "19/05/2025",
-      "19/05/2025"
-    ],
+    "scan_dates_found": [],
     "scan_title": "Pós-graduação em Patologia Experimental – Só mais um site WordPress",
     "edital_url": "",
     "edital_title": ""
@@ -29320,9 +29468,10 @@
     "meta_start_date": "primeiro semestre de 2027",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "possible",
-    "scan_confidence": 0.4,
+    "scan_status": "likely_open",
+    "scan_confidence": 0.6,
     "scan_keywords": [
+      "inscri[cç][oõ]es\\s+abertas",
       "edital",
       "edital\\s+mestrado",
       "processo\\s+seletivo"
@@ -29350,12 +29499,13 @@
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "possible",
-    "scan_confidence": 0.4,
+    "scan_status": "likely_open",
+    "scan_confidence": 0.6,
     "scan_keywords": [
+      "inscri[cç][oõ]es\\s+abertas",
       "edital",
-      "processo\\s+seletivo",
-      "sele[cç][aã]o"
+      "sele[cç][aã]o",
+      "inscri[cç][aã]o"
     ],
     "scan_dates_found": [
       "02/10/2026",
@@ -29744,11 +29894,11 @@
       "calend[aá]rio"
     ],
     "scan_dates_found": [
-      "04/12/2026",
-      "04/12/2026",
       "05/12/2026",
       "07/12/2026",
-      "07/12/2026"
+      "07/12/2026",
+      "08/12/2026",
+      "10/12/2026"
     ],
     "scan_title": "UFSM – Universidade Federal de Santa Maria",
     "edital_url": "",
@@ -29969,13 +30119,13 @@
     "city": "Santa Maria",
     "campus": "Camobi",
     "master_required": "",
-    "start_date": "1º Semestre Letivo de 2026",
+    "start_date": "2º semestre letivo de 2026",
     "duration_months": null,
     "language_requirement": "",
     "meta_application_deadline": "",
     "meta_campus": "Camobi",
     "meta_duration": "",
-    "meta_start_date": "1º Semestre Letivo de 2026",
+    "meta_start_date": "2º semestre letivo de 2026",
     "meta_language": "",
     "meta_master_required": "",
     "scan_status": "possible",
@@ -29986,11 +30136,11 @@
       "sele[cç][aã]o"
     ],
     "scan_dates_found": [
-      "09/02/2026",
+      "23/03/2026",
       "24/09/2026",
       "24/09/2026",
       "24/09/2026",
-      "22/06/2026"
+      "10/07/2026"
     ],
     "scan_title": "PPGAP – Programa de Pós-Graduação em Agricultura de Precisão",
     "edital_url": "https://www.ufsm.br/app/uploads/sites/526/2026/05/VAGAS_CRONOGRAMA-2-JANELA-assinado.pdf",
@@ -30691,8 +30841,8 @@
     "scan_confidence": 0.4,
     "scan_keywords": [
       "processo\\s+seletivo",
-      "mestrado",
-      "calend[aá]rio"
+      "sele[cç][aã]o",
+      "mestrado"
     ],
     "scan_dates_found": [
       "28/10/2026",
@@ -31840,10 +31990,10 @@
       "sele[cç][aã]o"
     ],
     "scan_dates_found": [
-      "26/11/2026",
-      "30/11/2026",
-      "02/12/2026",
-      "02/12/2026",
+      "04/12/2026",
+      "04/12/2026",
+      "04/12/2026",
+      "04/12/2026",
       "30/11/2026"
     ],
     "scan_title": "PPGCTA  – Programa de Pós-graduação em Ciência e Tecnologia Ambiental – Campus Frederico Westphalen",
@@ -34256,11 +34406,11 @@
       "sele[cç][aã]o"
     ],
     "scan_dates_found": [
-      "23/11/2026",
-      "23/11/2026",
-      "23/11/2026",
-      "23/11/2026",
-      "23/11/2026"
+      "10/12/2026",
+      "04/12/2026",
+      "10/12/2026",
+      "04/12/2026",
+      "10/12/2026"
     ],
     "scan_title": "Programa de Pós-graduação em Física |",
     "edital_url": "",
@@ -35228,7 +35378,7 @@
       "sele[cç][aã]o"
     ],
     "scan_dates_found": [
-      "04/12/2026"
+      "05/12/2026"
     ],
     "scan_title": "Portal de Programas de Pós-Graduação (UFLA)",
     "edital_url": "",
@@ -35430,7 +35580,7 @@
       "sele[cç][aã]o"
     ],
     "scan_dates_found": [
-      "04/12/2026"
+      "05/12/2026"
     ],
     "scan_title": "Portal de Programas de Pós-Graduação (UFLA)",
     "edital_url": "",
@@ -35462,7 +35612,7 @@
       "mestrado"
     ],
     "scan_dates_found": [
-      "04/12/2026"
+      "05/12/2026"
     ],
     "scan_title": "Portal de Programas de Pós-Graduação (UFLA)",
     "edital_url": "",
