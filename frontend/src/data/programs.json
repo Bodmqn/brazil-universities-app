@@ -4469,11 +4469,15 @@
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "unknown",
-    "scan_confidence": 0.05,
-    "scan_keywords": [],
+    "scan_status": "possible",
+    "scan_confidence": 0.4,
+    "scan_keywords": [
+      "processo\\s+seletivo",
+      "doutorado",
+      "calend[aá]rio"
+    ],
     "scan_dates_found": [],
-    "scan_title": "HASIL TOTO: Situs Slot Gacor Depo 5K, 5000, 5RB via QRIS & DANA, Peluang Maxwin Tinggi Paling Canggih Gampang Menang",
+    "scan_title": "PPGPV - Programa de Pós-Graduação em Produção vegetal",
     "edital_url": "",
     "edital_title": ""
   },
@@ -5754,11 +5758,11 @@
       "sele[cç][aã]o"
     ],
     "scan_dates_found": [
+      "10/12/2026",
       "04/12/2026",
       "01/12/2026",
       "15/10/2026",
-      "14/08/2026",
-      "30/07/2026"
+      "14/08/2026"
     ],
     "scan_title": "Programa de Pós-Graduação em Política Social e Territórios",
     "edital_url": "",
@@ -12114,9 +12118,9 @@
     "scan_dates_found": [
       "15/05/2026",
       "04/02/2026",
+      "09/12/2026",
       "15/05/2026",
-      "04/02/2026",
-      "15/05/2026"
+      "04/02/2026"
     ],
     "scan_title": "Matemática – Universidade Federal do Cariri",
     "edital_url": "https://documentos.ufca.edu.br/wp-folder/wp-content/uploads/2026/04/Edital_20_2026_assinado.pdf",
@@ -12150,9 +12154,9 @@
     "scan_dates_found": [
       "15/05/2026",
       "04/02/2026",
+      "09/12/2026",
       "15/05/2026",
-      "04/02/2026",
-      "15/05/2026"
+      "04/02/2026"
     ],
     "scan_title": "Matemática – Universidade Federal do Cariri",
     "edital_url": "https://documentos.ufca.edu.br/wp-folder/wp-content/uploads/2026/04/Edital_20_2026_assinado.pdf",
@@ -17410,22 +17414,11 @@
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "likely_open",
-    "scan_confidence": 0.6,
-    "scan_keywords": [
-      "editais?\\s+abertos?",
-      "edital",
-      "processo\\s+seletivo",
-      "sele[cç][aã]o"
-    ],
-    "scan_dates_found": [
-      "12/11/2025",
-      "12/11/2025",
-      "12/11/2025",
-      "03/08/2026",
-      "03/11/2026"
-    ],
-    "scan_title": "Início | PGMP",
+    "scan_status": "error",
+    "scan_confidence": 0.0,
+    "scan_keywords": [],
+    "scan_dates_found": [],
+    "scan_title": null,
     "edital_url": "",
     "edital_title": ""
   },
@@ -17447,22 +17440,11 @@
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "likely_open",
-    "scan_confidence": 0.6,
-    "scan_keywords": [
-      "editais?\\s+abertos?",
-      "edital",
-      "processo\\s+seletivo",
-      "sele[cç][aã]o"
-    ],
-    "scan_dates_found": [
-      "07/12/2026",
-      "07/12/2026",
-      "07/12/2026",
-      "07/12/2026",
-      "07/12/2026"
-    ],
-    "scan_title": "Welcome to PGB | PGB",
+    "scan_status": "error",
+    "scan_confidence": 0.0,
+    "scan_keywords": [],
+    "scan_dates_found": [],
+    "scan_title": null,
     "edital_url": "",
     "edital_title": ""
   },
@@ -17484,22 +17466,11 @@
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "likely_open",
-    "scan_confidence": 0.6,
-    "scan_keywords": [
-      "editais?\\s+abertos?",
-      "edital",
-      "processo\\s+seletivo",
-      "inscri[cç][oõ]es"
-    ],
-    "scan_dates_found": [
-      "30/11/2026",
-      "30/11/2026",
-      "30/11/2026",
-      "16/11/2026",
-      "30/11/2026"
-    ],
-    "scan_title": "Welcome to PPGBEA | PPGBEA",
+    "scan_status": "error",
+    "scan_confidence": 0.0,
+    "scan_keywords": [],
+    "scan_dates_found": [],
+    "scan_title": null,
     "edital_url": "",
     "edital_title": ""
   },
@@ -17521,22 +17492,11 @@
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "likely_open",
-    "scan_confidence": 0.6,
-    "scan_keywords": [
-      "editais?\\s+abertos?",
-      "edital",
-      "processo\\s+seletivo",
-      "sele[cç][aã]o"
-    ],
-    "scan_dates_found": [
-      "04/12/2026",
-      "04/12/2026",
-      "04/12/2026",
-      "04/12/2026",
-      "04/12/2026"
-    ],
-    "scan_title": "Welcome to PGS | PGS",
+    "scan_status": "error",
+    "scan_confidence": 0.0,
+    "scan_keywords": [],
+    "scan_dates_found": [],
+    "scan_title": null,
     "edital_url": "",
     "edital_title": ""
   },
@@ -17558,22 +17518,11 @@
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "likely_open",
-    "scan_confidence": 0.6,
-    "scan_keywords": [
-      "editais?\\s+abertos?",
-      "sele[cç][aã]o",
-      "mestrado",
-      "doutorado"
-    ],
-    "scan_dates_found": [
-      "09/09/2026",
-      "30/11/2026",
-      "01/12/2026",
-      "30/11/2026",
-      "01/12/2026"
-    ],
-    "scan_title": "Início | PPGCF",
+    "scan_status": "error",
+    "scan_confidence": 0.0,
+    "scan_keywords": [],
+    "scan_dates_found": [],
+    "scan_title": null,
     "edital_url": "",
     "edital_title": ""
   },
@@ -17621,22 +17570,11 @@
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "likely_open",
-    "scan_confidence": 0.6,
-    "scan_keywords": [
-      "editais?\\s+abertos?",
-      "edital",
-      "processo\\s+seletivo",
-      "sele[cç][aã]o"
-    ],
-    "scan_dates_found": [
-      "26/11/2026",
-      "26/11/2026",
-      "26/11/2026",
-      "26/11/2026",
-      "26/11/2026"
-    ],
-    "scan_title": "Welcome to PPENGFIS | PPENGFIS",
+    "scan_status": "error",
+    "scan_confidence": 0.0,
+    "scan_keywords": [],
+    "scan_dates_found": [],
+    "scan_title": null,
     "edital_url": "",
     "edital_title": ""
   },
@@ -17814,22 +17752,11 @@
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "likely_open",
-    "scan_confidence": 0.6,
-    "scan_keywords": [
-      "editais?\\s+abertos?",
-      "edital",
-      "sele[cç][aã]o",
-      "mestrado"
-    ],
-    "scan_dates_found": [
-      "01/12/2026",
-      "01/12/2026",
-      "01/12/2026",
-      "01/12/2026",
-      "01/12/2026"
-    ],
-    "scan_title": "Welcome to PGPA | PGPA",
+    "scan_status": "error",
+    "scan_confidence": 0.0,
+    "scan_keywords": [],
+    "scan_dates_found": [],
+    "scan_title": null,
     "edital_url": "",
     "edital_title": ""
   },
@@ -17856,14 +17783,14 @@
     "scan_keywords": [
       "processo\\s+seletivo",
       "sele[cç][aã]o",
-      "resultado"
+      "mestrado"
     ],
     "scan_dates_found": [
+      "09/12/2026",
       "08/12/2026",
-      "07/12/2026",
-      "25/11/2026",
       "18/11/2026",
-      "16/11/2026"
+      "16/11/2026",
+      "08/01/2026"
     ],
     "scan_title": "O PPGEF — UNIVASF Universidade Federal do Vale do São Francisco",
     "edital_url": "",
@@ -18497,11 +18424,15 @@
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "error",
-    "scan_confidence": 0.0,
-    "scan_keywords": [],
+    "scan_status": "possible",
+    "scan_confidence": 0.4,
+    "scan_keywords": [
+      "sele[cç][aã]o",
+      "mestrado",
+      "doutorado"
+    ],
     "scan_dates_found": [],
-    "scan_title": null,
+    "scan_title": "Programa de Pós-Graduação em Ensino",
     "edital_url": "",
     "edital_title": ""
   },
@@ -25483,19 +25414,20 @@
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "possible",
-    "scan_confidence": 0.4,
+    "scan_status": "likely_open",
+    "scan_confidence": 0.6,
     "scan_keywords": [
+      "inscri[cç][oõ]es\\s+abertas",
       "edital",
       "sele[cç][aã]o",
-      "mestrado"
+      "inscri[cç][oõ]es"
     ],
     "scan_dates_found": [
+      "09/12/2026",
       "06/11/2026",
       "06/11/2026",
-      "05/11/2026",
       "03/11/2026",
-      "27/10/2026"
+      "03/11/2026"
     ],
     "scan_title": "PPGBRPH - IPTSP",
     "edital_url": "",
@@ -25643,18 +25575,19 @@
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "possible",
-    "scan_confidence": 0.4,
+    "scan_status": "likely_open",
+    "scan_confidence": 0.6,
     "scan_keywords": [
+      "inscri[cç][oõ]es\\s+abertas",
       "edital",
       "sele[cç][aã]o",
-      "mestrado"
+      "inscri[cç][oõ]es"
     ],
     "scan_dates_found": [
+      "09/12/2026",
       "24/11/2026",
       "08/11/2026",
       "04/11/2026",
-      "05/11/2026",
       "12/06/2026"
     ],
     "scan_title": "PPGMTSP - IPTSP",
@@ -25728,8 +25661,8 @@
       "23/12/2026",
       "03/01/2025",
       "20/11/2023",
-      "23/11/2026",
-      "19/01/2027"
+      "09/12/2026",
+      "23/11/2026"
     ],
     "scan_title": "Agro Ppgcta",
     "edital_url": "",
@@ -26115,7 +26048,7 @@
       "09/11/2026",
       "15/10/2026",
       "27/08/2026",
-      "04/12/2026",
+      "09/12/2026",
       "22/07/2026"
     ],
     "scan_title": "FAV - Programa de Pós-Graduação Projeto e Cidade",
@@ -26243,11 +26176,16 @@
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "error",
-    "scan_confidence": 0.0,
-    "scan_keywords": [],
+    "scan_status": "likely_open",
+    "scan_confidence": 0.6,
+    "scan_keywords": [
+      "chamada\\s+p[uú]blica",
+      "edital",
+      "processo\\s+seletivo",
+      "sele[cç][aã]o"
+    ],
     "scan_dates_found": [],
-    "scan_title": null,
+    "scan_title": "Programa de Pós-Graduação em Geografia",
     "edital_url": "",
     "edital_title": ""
   },
@@ -26260,20 +26198,25 @@
     "city": "Jataí",
     "campus": "",
     "master_required": "",
-    "start_date": null,
+    "start_date": "PRIMEIRO SEMESTRE DE 2026",
     "duration_months": null,
     "language_requirement": "",
     "meta_application_deadline": "",
     "meta_campus": "",
     "meta_duration": "",
-    "meta_start_date": "",
+    "meta_start_date": "PRIMEIRO SEMESTRE DE 2026",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "error",
-    "scan_confidence": 0.0,
-    "scan_keywords": [],
+    "scan_status": "likely_open",
+    "scan_confidence": 0.6,
+    "scan_keywords": [
+      "chamada\\s+p[uú]blica",
+      "edital",
+      "processo\\s+seletivo",
+      "sele[cç][aã]o"
+    ],
     "scan_dates_found": [],
-    "scan_title": null,
+    "scan_title": "Programa de Pós-Graduação em Química - UFJ",
     "edital_url": "https://files.cercomp.ufg.br/weby/up/1122/o/Edital_PPGQ_05-2026_Selecao_PPGQ_2026.2_aluno_especial_assinado.pdf",
     "edital_title": "EDITAL Nº 05/2026"
   },
@@ -26448,11 +26391,11 @@
       "sele[cç][aã]o"
     ],
     "scan_dates_found": [
+      "09/12/2026",
+      "23/11/2026",
       "23/11/2026",
       "18/11/2026",
-      "18/11/2026",
-      "16/11/2026",
-      "16/11/2026"
+      "18/11/2026"
     ],
     "scan_title": "::.Mestrado em Ambiente e Sociedade.::",
     "edital_url": "https://cdn.ueg.edu.br/source/mestrado_em_ambiente_e_sociedade_123/noticias/73150/262Edital_PPGAS__Aluno_Especial__20262_assinado.pdf",
@@ -26485,11 +26428,11 @@
       "sele[cç][aã]o"
     ],
     "scan_dates_found": [
+      "09/12/2026",
+      "23/11/2026",
       "23/11/2026",
       "18/11/2026",
-      "18/11/2026",
-      "16/11/2026",
-      "16/11/2026"
+      "18/11/2026"
     ],
     "scan_title": "::.Mestrado em Ambiente e Sociedade.::",
     "edital_url": "https://cdn.ueg.edu.br/source/mestrado_em_ambiente_e_sociedade_123/noticias/73150/262Edital_PPGAS__Aluno_Especial__20262_assinado.pdf",
@@ -26739,7 +26682,7 @@
       "sele[cç][aã]o"
     ],
     "scan_dates_found": [
-      "30/11/2026",
+      "09/12/2026",
       "01/12/2026",
       "01/12/2026",
       "01/12/2026",
@@ -26775,7 +26718,7 @@
       "sele[cç][aã]o"
     ],
     "scan_dates_found": [
-      "30/11/2026",
+      "09/12/2026",
       "01/12/2026",
       "01/12/2026",
       "01/12/2026",
@@ -28298,15 +28241,11 @@
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "possible",
-    "scan_confidence": 0.4,
-    "scan_keywords": [
-      "bolsas?",
-      "ingresso",
-      "concurso"
-    ],
+    "scan_status": "error",
+    "scan_confidence": 0.0,
+    "scan_keywords": [],
     "scan_dates_found": [],
-    "scan_title": "Programa de Pós-Graduação em Processos Químicos e Biotecnológicos (PPGQB-TD)",
+    "scan_title": null,
     "edital_url": "",
     "edital_title": ""
   },
@@ -28324,19 +28263,15 @@
     "language_requirement": "Português e Espanhol",
     "meta_application_deadline": "",
     "meta_campus": "",
-    "meta_duration": "24",
+    "meta_duration": "",
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "possible",
-    "scan_confidence": 0.4,
-    "scan_keywords": [
-      "edital",
-      "processo\\s+seletivo",
-      "sele[cç][aã]o"
-    ],
+    "scan_status": "error",
+    "scan_confidence": 0.0,
+    "scan_keywords": [],
     "scan_dates_found": [],
-    "scan_title": "Programa de Pós-Graduação em Biotecnologia (PPGBIOTEC-DV/PG)",
+    "scan_title": null,
     "edital_url": "",
     "edital_title": ""
   },
@@ -28354,25 +28289,15 @@
     "language_requirement": "Português/Inglês/Espanhol",
     "meta_application_deadline": "",
     "meta_campus": "",
-    "meta_duration": "24",
+    "meta_duration": "",
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "possible",
-    "scan_confidence": 0.4,
-    "scan_keywords": [
-      "processo\\s+seletivo",
-      "sele[cç][aã]o",
-      "mestrado"
-    ],
-    "scan_dates_found": [
-      "15/12/2021",
-      "15/12/2021",
-      "15/12/2021",
-      "15/12/2021",
-      "15/12/2021"
-    ],
-    "scan_title": "Programa de Pós-Graduação em Zootecnia PPZ - Unioeste/UTFPR - Sede UTFPR (PPZ)",
+    "scan_status": "error",
+    "scan_confidence": 0.0,
+    "scan_keywords": [],
+    "scan_dates_found": [],
+    "scan_title": null,
     "edital_url": "",
     "edital_title": ""
   },
@@ -28394,15 +28319,11 @@
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "possible",
-    "scan_confidence": 0.4,
-    "scan_keywords": [
-      "edital",
-      "processo\\s+seletivo",
-      "sele[cç][aã]o"
-    ],
+    "scan_status": "error",
+    "scan_confidence": 0.0,
+    "scan_keywords": [],
     "scan_dates_found": [],
-    "scan_title": "Programa de Pós-Graduação em Desenvolvimento Regional (PPGDR-PB)",
+    "scan_title": null,
     "edital_url": "",
     "edital_title": ""
   },
@@ -28424,21 +28345,11 @@
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "possible",
-    "scan_confidence": 0.4,
-    "scan_keywords": [
-      "inscri[cç][oõ]es",
-      "mestrado",
-      "calend[aá]rio"
-    ],
-    "scan_dates_found": [
-      "28/03/2026",
-      "28/03/2026",
-      "16/07/2026",
-      "16/07/2026",
-      "16/07/2026"
-    ],
-    "scan_title": "Programa de Pós-graduação em Engenharia Ambiental",
+    "scan_status": "error",
+    "scan_confidence": 0.0,
+    "scan_keywords": [],
+    "scan_dates_found": [],
+    "scan_title": null,
     "edital_url": "",
     "edital_title": ""
   },
@@ -28460,15 +28371,11 @@
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "possible",
-    "scan_confidence": 0.4,
-    "scan_keywords": [
-      "bolsas?",
-      "ingresso",
-      "concurso"
-    ],
+    "scan_status": "error",
+    "scan_confidence": 0.0,
+    "scan_keywords": [],
     "scan_dates_found": [],
-    "scan_title": "Programa de Pós-Graduação em Engenharia de Produção (PPGEP-PG)",
+    "scan_title": null,
     "edital_url": "",
     "edital_title": ""
   },
@@ -28486,19 +28393,15 @@
     "language_requirement": "Portugues, Espanhol, Inglês",
     "meta_application_deadline": "",
     "meta_campus": "",
-    "meta_duration": "24",
+    "meta_duration": "",
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "possible",
-    "scan_confidence": 0.4,
-    "scan_keywords": [
-      "processo\\s+seletivo",
-      "sele[cç][aã]o",
-      "mestrado"
-    ],
+    "scan_status": "error",
+    "scan_confidence": 0.0,
+    "scan_keywords": [],
     "scan_dates_found": [],
-    "scan_title": "Programa de Pós-Graduação em Tecnologias Computacionais para o Agronegócio (PPGTCA-MD)",
+    "scan_title": null,
     "edital_url": "",
     "edital_title": ""
   },
@@ -28515,20 +28418,16 @@
     "duration_months": 24,
     "language_requirement": "Inglês, Frances, Italiano, Espanhol",
     "meta_application_deadline": "",
-    "meta_campus": "Santa",
-    "meta_duration": "24",
+    "meta_campus": "",
+    "meta_duration": "",
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "possible",
-    "scan_confidence": 0.4,
-    "scan_keywords": [
-      "edital",
-      "processo\\s+seletivo",
-      "sele[cç][aã]o"
-    ],
+    "scan_status": "error",
+    "scan_confidence": 0.0,
+    "scan_keywords": [],
     "scan_dates_found": [],
-    "scan_title": "Programa de Pós-Graduação em Agroecossistemas (PPGSIS-DV)",
+    "scan_title": null,
     "edital_url": "",
     "edital_title": ""
   },
@@ -28545,20 +28444,16 @@
     "duration_months": 24,
     "language_requirement": "Portugues, Espanhol, Inglês",
     "meta_application_deadline": "",
-    "meta_campus": "Curitiba Sede Centro",
-    "meta_duration": "24",
+    "meta_campus": "",
+    "meta_duration": "",
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "possible",
-    "scan_confidence": 0.4,
-    "scan_keywords": [
-      "processo\\s+seletivo",
-      "sele[cç][aã]o",
-      "mestrado"
-    ],
+    "scan_status": "error",
+    "scan_confidence": 0.0,
+    "scan_keywords": [],
     "scan_dates_found": [],
-    "scan_title": "Programa de Pós-Graduação em Engenharia Elétrica e Informática Industrial (CPGEI-CT)",
+    "scan_title": null,
     "edital_url": "",
     "edital_title": ""
   },
@@ -29184,11 +29079,11 @@
       "sele[cç][aã]o"
     ],
     "scan_dates_found": [
-      "03/12/2026",
-      "03/12/2026",
-      "03/12/2026",
-      "03/12/2026",
-      "01/12/2026"
+      "09/12/2026",
+      "09/12/2026",
+      "09/12/2026",
+      "09/12/2026",
+      "03/12/2026"
     ],
     "scan_title": "Início - Programa de Pós-Graduação em Aquicultura",
     "edital_url": "",
@@ -29376,10 +29271,9 @@
     "meta_start_date": "primeiro semestre de 2027",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "likely_open",
-    "scan_confidence": 0.6,
+    "scan_status": "possible",
+    "scan_confidence": 0.4,
     "scan_keywords": [
-      "inscri[cç][oõ]es\\s+abertas",
       "processo\\s+seletivo",
       "sele[cç][aã]o",
       "inscri[cç][oõ]es"
@@ -29407,10 +29301,9 @@
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "likely_open",
-    "scan_confidence": 0.6,
+    "scan_status": "possible",
+    "scan_confidence": 0.4,
     "scan_keywords": [
-      "inscri[cç][oõ]es\\s+abertas",
       "edital",
       "sele[cç][aã]o",
       "inscri[cç][aã]o"
@@ -29631,11 +29524,15 @@
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "error",
-    "scan_confidence": 0.0,
-    "scan_keywords": [],
+    "scan_status": "possible",
+    "scan_confidence": 0.4,
+    "scan_keywords": [
+      "sele[cç][aã]o",
+      "mestrado",
+      "doutorado"
+    ],
     "scan_dates_found": [],
-    "scan_title": null,
+    "scan_title": "UFCSPA - Universidade Federal de Ciências da Saúde de Porto Alegre - Patologia",
     "edital_url": "",
     "edital_title": ""
   },
@@ -29652,7 +29549,7 @@
     "duration_months": 24,
     "language_requirement": "Português e Espanhol",
     "meta_application_deadline": "",
-    "meta_campus": "Camobi",
+    "meta_campus": "",
     "meta_duration": "",
     "meta_start_date": "1º semestre de 2027",
     "meta_language": "",
@@ -29665,11 +29562,11 @@
       "sele[cç][aã]o"
     ],
     "scan_dates_found": [
-      "27/12/2023",
-      "27/12/2023",
-      "27/12/2023",
-      "27/12/2023",
-      "27/12/2023"
+      "01/10/2026",
+      "03/12/2026",
+      "09/12/2026",
+      "09/12/2026",
+      "04/12/2026"
     ],
     "scan_title": "PPGD – Programa de Pós-Graduação em Direito – Campus Santa Maria",
     "edital_url": "",
@@ -29714,7 +29611,7 @@
     "duration_months": 24,
     "language_requirement": "Português e Espanhol",
     "meta_application_deadline": "",
-    "meta_campus": "",
+    "meta_campus": "Aniversário da UFSM",
     "meta_duration": "",
     "meta_start_date": "1º semestre de 2027",
     "meta_language": "",
@@ -29727,11 +29624,11 @@
       "sele[cç][aã]o"
     ],
     "scan_dates_found": [
-      "08/12/2026",
-      "08/12/2026",
-      "08/12/2026",
-      "08/12/2026",
-      "08/12/2026"
+      "09/12/2026",
+      "09/12/2026",
+      "09/12/2026",
+      "09/12/2026",
+      "09/12/2026"
     ],
     "scan_title": "PPGEP – Programa de Pós-Graduação em Engenharia de Produção",
     "edital_url": "",
@@ -29763,11 +29660,11 @@
       "mestrado"
     ],
     "scan_dates_found": [
+      "09/12/2026",
       "26/11/2026",
+      "09/12/2026",
       "26/11/2026",
-      "26/11/2026",
-      "26/11/2026",
-      "27/12/2023"
+      "09/12/2026"
     ],
     "scan_title": "PPGAGR – Programa de Pós-Graduação em Agronégocios",
     "edital_url": "",
@@ -29786,7 +29683,7 @@
     "duration_months": 24,
     "language_requirement": "Português e Espanhol",
     "meta_application_deadline": "",
-    "meta_campus": "FREDERICO",
+    "meta_campus": "Aniversário da UFSM",
     "meta_duration": "",
     "meta_start_date": "",
     "meta_language": "",
@@ -29796,14 +29693,14 @@
     "scan_keywords": [
       "processo\\s+seletivo",
       "inscri[cç][oõ]es",
-      "calend[aá]rio"
+      "vagas?"
     ],
     "scan_dates_found": [
+      "09/12/2026",
       "08/12/2026",
       "10/12/2026",
       "11/12/2026",
-      "11/12/2026",
-      "12/12/2026"
+      "11/12/2026"
     ],
     "scan_title": "UFSM – Universidade Federal de Santa Maria",
     "edital_url": "",
@@ -29950,13 +29847,13 @@
     "level": "Doutorado",
     "url": "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgacc",
     "city": "Santa Maria",
-    "campus": "Camobi",
+    "campus": "",
     "master_required": "",
     "start_date": null,
     "duration_months": null,
     "language_requirement": "",
     "meta_application_deadline": "",
-    "meta_campus": "Camobi",
+    "meta_campus": "",
     "meta_duration": "",
     "meta_start_date": "",
     "meta_language": "",
@@ -29969,11 +29866,11 @@
       "sele[cç][aã]o"
     ],
     "scan_dates_found": [
-      "28/02/2025",
-      "28/02/2025",
-      "28/02/2025",
-      "28/02/2025",
-      "28/02/2025"
+      "08/12/2026",
+      "04/12/2026",
+      "04/12/2026",
+      "03/12/2026",
+      "30/11/2026"
     ],
     "scan_title": "PPGACC – Programa de Pós-Graduação em Administração e Ciências Contábeis",
     "edital_url": "https://www.ufsm.br/app/uploads/sites/962/2025/05/Notas_Finais_Mestrado-Provas_de_Selecao1_assinado1.pdf",
@@ -30268,13 +30165,13 @@
     "level": "Doutorado",
     "url": "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgcc",
     "city": "Santa Maria",
-    "campus": "Camobi",
+    "campus": "",
     "master_required": "",
     "start_date": "1º semestre de 2027",
     "duration_months": null,
     "language_requirement": "",
     "meta_application_deadline": "",
-    "meta_campus": "Camobi",
+    "meta_campus": "",
     "meta_duration": "",
     "meta_start_date": "1º semestre de 2027",
     "meta_language": "",
@@ -30498,16 +30395,16 @@
     "scan_status": "possible",
     "scan_confidence": 0.4,
     "scan_keywords": [
-      "edital",
       "sele[cç][aã]o",
-      "mestrado"
+      "mestrado",
+      "doutorado"
     ],
     "scan_dates_found": [
       "02/12/2026",
-      "03/12/2026",
-      "07/12/2026",
-      "07/12/2026",
-      "04/12/2026"
+      "04/12/2026",
+      "09/12/2026",
+      "09/12/2026",
+      "07/12/2026"
     ],
     "scan_title": "PPGCSociais – Programa de Pós-Graduação em Ciências Sociais",
     "edital_url": "https://www.governodigital.gov.br/documentos-e-arquivos/e-MAG%20V3.pdf",
@@ -30557,13 +30454,13 @@
     "level": "Doutorado",
     "url": "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgcmr",
     "city": "Santa Maria",
-    "campus": "Camobi",
+    "campus": "",
     "master_required": "",
     "start_date": null,
     "duration_months": null,
     "language_requirement": "",
     "meta_application_deadline": "",
-    "meta_campus": "Camobi",
+    "meta_campus": "",
     "meta_duration": "",
     "meta_start_date": "",
     "meta_language": "",
@@ -30678,11 +30575,11 @@
       "mestrado"
     ],
     "scan_dates_found": [
+      "09/12/2026",
       "30/11/2026",
       "26/11/2026",
       "25/11/2026",
-      "23/11/2026",
-      "19/11/2026"
+      "23/11/2026"
     ],
     "scan_title": "PPGE&D – Programa de Pós-Graduação em Economia e Desenvolvimento",
     "edital_url": "https://www.ufsm.br/app/uploads/sites/533/2026/05/Edital_Geral_030-2025_-_Orientacoes_para_prova_assinado.pdf",
@@ -30767,13 +30664,13 @@
     "level": "Doutorado",
     "url": "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/pgeec",
     "city": "Santa Maria",
-    "campus": "Camobi",
+    "campus": "",
     "master_required": "",
     "start_date": null,
     "duration_months": null,
     "language_requirement": "",
     "meta_application_deadline": "",
-    "meta_campus": "Camobi",
+    "meta_campus": "",
     "meta_duration": "",
     "meta_start_date": "",
     "meta_language": "",
@@ -30781,9 +30678,9 @@
     "scan_status": "possible",
     "scan_confidence": 0.4,
     "scan_keywords": [
-      "mestrado",
       "doutorado",
-      "calend[aá]rio"
+      "calend[aá]rio",
+      "capes"
     ],
     "scan_dates_found": [
       "08/06/2026",
@@ -30947,13 +30844,13 @@
     "level": "Doutorado",
     "url": "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgecam",
     "city": "Santa Maria",
-    "campus": "Camobi",
+    "campus": "",
     "master_required": "",
     "start_date": null,
     "duration_months": null,
     "language_requirement": "",
     "meta_application_deadline": "",
-    "meta_campus": "Camobi",
+    "meta_campus": "",
     "meta_duration": "",
     "meta_start_date": "",
     "meta_language": "",
@@ -30970,7 +30867,7 @@
       "4/11/2026",
       "4/11/2026",
       "4/11/2026",
-      "03/09/2024"
+      "4/11/2026"
     ],
     "scan_title": "PPGECAM – Programa de Pós-Graduação em Engenharia Civil e Ambiental – Campus Santa Maria",
     "edital_url": "https://www.ufsm.br/app/uploads/sites/956/2026/05/Ficha-de-Avaliacao-de-Entrevista-de-Doutorado-PPGECAM.pdf",
@@ -31077,11 +30974,11 @@
       "sele[cç][aã]o"
     ],
     "scan_dates_found": [
-      "08/12/2026",
-      "08/12/2026",
-      "08/12/2026",
-      "08/12/2026",
-      "08/12/2026"
+      "09/12/2026",
+      "09/12/2026",
+      "09/12/2026",
+      "09/12/2026",
+      "09/12/2026"
     ],
     "scan_title": "PGMEC – Programa de Pós-Graduação em Engenharia Mecânica – Campus Santa Maria",
     "edital_url": "https://www.ufsm.br/app/uploads/sites/595/2026/06/Cronograma-das-entrevistas_PGMec-2a-janela-2026.pdf",
@@ -31365,11 +31262,11 @@
       "sele[cç][aã]o"
     ],
     "scan_dates_found": [
+      "09/12/2026",
       "08/12/2026",
       "07/12/2026",
       "07/12/2026",
-      "03/12/2026",
-      "02/12/2026"
+      "03/12/2026"
     ],
     "scan_title": "PPGOP – Programa de Pós-Graduação em Gestão de Organizações Públicas",
     "edital_url": "https://www.ufsm.br/app/uploads/sites/539/2025/12/Planilha-Doutorado-Geral-resultado-do-processo-seletivo.pdf",
@@ -31521,13 +31418,13 @@
     "level": "Doutorado",
     "url": "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgmet",
     "city": "Santa Maria",
-    "campus": "Camobi",
+    "campus": "",
     "master_required": "",
     "start_date": "2º semestre letivo de 2022",
     "duration_months": null,
     "language_requirement": "",
     "meta_application_deadline": "",
-    "meta_campus": "Camobi",
+    "meta_campus": "",
     "meta_duration": "",
     "meta_start_date": "2º semestre letivo de 2022",
     "meta_language": "",
@@ -31695,13 +31592,13 @@
     "level": "Doutorado",
     "url": "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgsc",
     "city": "Santa Maria",
-    "campus": "Camobi",
+    "campus": "",
     "master_required": "",
     "start_date": null,
     "duration_months": null,
     "language_requirement": "",
     "meta_application_deadline": "",
-    "meta_campus": "Camobi",
+    "meta_campus": "",
     "meta_duration": "",
     "meta_start_date": "",
     "meta_language": "",
@@ -31713,13 +31610,7 @@
       "mestrado",
       "calend[aá]rio"
     ],
-    "scan_dates_found": [
-      "27/12/2023",
-      "27/12/2023",
-      "27/12/2023",
-      "27/12/2023",
-      "27/12/2023"
-    ],
+    "scan_dates_found": [],
     "scan_title": "PPGSC – Programa de Pós-Graduação em Saúde Coletiva",
     "edital_url": "https://www.ufsm.br/app/uploads/sites/345/2025/09/MESTRADO-EM-SAUDE-COLETIVA-1.pdf",
     "edital_title": "Classificados e suplentes"
@@ -31896,9 +31787,9 @@
     "scan_dates_found": [
       "30/11/2026",
       "08/12/2026",
-      "08/12/2026",
-      "04/12/2026",
-      "02/12/2026"
+      "09/12/2026",
+      "09/12/2026",
+      "08/12/2026"
     ],
     "scan_title": "PPGCTA  – Programa de Pós-graduação em Ciência e Tecnologia Ambiental – Campus Frederico Westphalen",
     "edital_url": "https://www.ufsm.br/app/uploads/sites/345/2025/08/MEST_PPGCTA_30_2025-1.pdf",
@@ -33512,15 +33403,11 @@
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "possible",
-    "scan_confidence": 0.4,
-    "scan_keywords": [
-      "edital",
-      "processo\\s+seletivo",
-      "sele[cç][aã]o"
-    ],
+    "scan_status": "error",
+    "scan_confidence": 0.0,
+    "scan_keywords": [],
     "scan_dates_found": [],
-    "scan_title": "Apresentação | Ensino e Educação",
+    "scan_title": null,
     "edital_url": "https://ensinoeeducacao.alegre.ufes.br/sites/ensinoeeducacao.alegre.ufes.br/files/field/anexo/ensino_educacao_basica_e_formacao_de_professores.pdf",
     "edital_title": "Edital-004/2024"
   },
@@ -33994,15 +33881,11 @@
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "possible",
-    "scan_confidence": 0.4,
-    "scan_keywords": [
-      "edital",
-      "processo\\s+seletivo",
-      "sele[cç][aã]o"
-    ],
+    "scan_status": "error",
+    "scan_confidence": 0.0,
+    "scan_keywords": [],
     "scan_dates_found": [],
-    "scan_title": "Programa de Pós-graduação em Odontologia da UFU",
+    "scan_title": null,
     "edital_url": "",
     "edital_title": ""
   },
@@ -34350,8 +34233,8 @@
       "12/05/2025",
       "18/05/2024",
       "16/08/2023",
-      "18/11/2026",
-      "17/04/2026"
+      "17/04/2026",
+      "30/04/2025"
     ],
     "scan_title": "Programa de Pós-graduação em Genética e Bioquímica |",
     "edital_url": "",
@@ -34771,11 +34654,11 @@
       "doutorado"
     ],
     "scan_dates_found": [
-      "08/10/2026",
-      "08/10/2026",
-      "08/10/2026",
-      "08/10/2026",
-      "08/10/2026"
+      "09/12/2026",
+      "09/12/2026",
+      "09/12/2026",
+      "09/12/2026",
+      "09/12/2026"
     ],
     "scan_title": "UFSJ | Universidade Federal de São João del-Rei",
     "edital_url": "",
@@ -35282,7 +35165,7 @@
       "sele[cç][aã]o"
     ],
     "scan_dates_found": [
-      "09/12/2026"
+      "10/12/2026"
     ],
     "scan_title": "Portal de Programas de Pós-Graduação (UFLA)",
     "edital_url": "",
@@ -35350,11 +35233,11 @@
       "doutorado"
     ],
     "scan_dates_found": [
-      "12/12/2026",
+      "11/12/2026",
+      "10/12/2026",
       "01/12/2026",
       "01/12/2026",
-      "27/11/2026",
-      "26/11/2026"
+      "27/11/2026"
     ],
     "scan_title": "Portal de Programas de Pós-Graduação (UFLA)",
     "edital_url": "",
@@ -35484,7 +35367,7 @@
       "sele[cç][aã]o"
     ],
     "scan_dates_found": [
-      "09/12/2026"
+      "10/12/2026"
     ],
     "scan_title": "Portal de Programas de Pós-Graduação (UFLA)",
     "edital_url": "",
@@ -35516,7 +35399,7 @@
       "mestrado"
     ],
     "scan_dates_found": [
-      "09/12/2026"
+      "10/12/2026"
     ],
     "scan_title": "Portal de Programas de Pós-Graduação (UFLA)",
     "edital_url": "",
@@ -35949,21 +35832,11 @@
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "possible",
-    "scan_confidence": 0.4,
-    "scan_keywords": [
-      "processo\\s+seletivo",
-      "mestrado",
-      "doutorado"
-    ],
-    "scan_dates_found": [
-      "10/12/2026",
-      "10/12/2026",
-      "10/12/2026",
-      "16/11/2021",
-      "16/11/2021"
-    ],
-    "scan_title": "Programa de Pós-Graduação em Biologia Celular - ICB - UFMG",
+    "scan_status": "error",
+    "scan_confidence": 0.0,
+    "scan_keywords": [],
+    "scan_dates_found": [],
+    "scan_title": null,
     "edital_url": "",
     "edital_title": ""
   },
@@ -53045,7 +52918,7 @@
     "meta_application_deadline": "",
     "meta_campus": "",
     "meta_duration": "",
-    "meta_start_date": "1º semestre de 2026",
+    "meta_start_date": "1º semestre de 2027",
     "meta_language": "",
     "meta_master_required": "",
     "scan_status": "possible",
@@ -53147,7 +53020,7 @@
     "meta_application_deadline": "",
     "meta_campus": "Sorocaba",
     "meta_duration": "",
-    "meta_start_date": "",
+    "meta_start_date": "1º semestre de 2027",
     "meta_language": "",
     "meta_master_required": "",
     "scan_status": "possible",
@@ -53158,11 +53031,11 @@
       "doutorado"
     ],
     "scan_dates_found": [
+      "09/12/2026",
+      "09/12/2026",
       "30/11/2026",
       "24/11/2026",
-      "24/11/2026",
-      "24/11/2026",
-      "23/11/2026"
+      "24/11/2026"
     ],
     "scan_title": "PPGPUR - Programa de Pós-Graduação em Planejamento e Uso de Recursos Renováveis — Português (Brasil)",
     "edital_url": "",
@@ -54115,8 +53988,8 @@
     "scan_confidence": 0.4,
     "scan_keywords": [
       "processo\\s+seletivo",
-      "mestrado",
-      "doutorado"
+      "inscri[cç][oõ]es",
+      "mestrado"
     ],
     "scan_dates_found": [],
     "scan_title": "Farmacologia - Mestrado/Doutorado - Pós-Graduação - Faculdade de Ciências Médicas - FCM",
@@ -54145,8 +54018,8 @@
     "scan_confidence": 0.4,
     "scan_keywords": [
       "processo\\s+seletivo",
-      "mestrado",
-      "doutorado"
+      "inscri[cç][oõ]es",
+      "mestrado"
     ],
     "scan_dates_found": [],
     "scan_title": "Gerontologia - Mestrado/Doutorado - Pós-Graduação - Faculdade de Ciências Médicas - FCM",
@@ -54175,8 +54048,8 @@
     "scan_confidence": 0.4,
     "scan_keywords": [
       "processo\\s+seletivo",
-      "mestrado",
-      "doutorado"
+      "inscri[cç][oõ]es",
+      "mestrado"
     ],
     "scan_dates_found": [],
     "scan_title": "Tocoginecologia - Mestrado/Doutorado - Pós-Graduação - Faculdade de Ciências Médicas - FCM",
@@ -54205,8 +54078,8 @@
     "scan_confidence": 0.4,
     "scan_keywords": [
       "processo\\s+seletivo",
-      "mestrado",
-      "doutorado"
+      "inscri[cç][oõ]es",
+      "mestrado"
     ],
     "scan_dates_found": [],
     "scan_title": "Saúde da Criança e do Adolescente - Mestrado/Doutorado - Pós-Graduação - Faculdade de Ciências Médicas - FCM",
@@ -54283,11 +54156,15 @@
     "meta_start_date": "",
     "meta_language": "",
     "meta_master_required": "",
-    "scan_status": "error",
-    "scan_confidence": 0.0,
-    "scan_keywords": [],
+    "scan_status": "possible",
+    "scan_confidence": 0.4,
+    "scan_keywords": [
+      "processo\\s+seletivo",
+      "mestrado",
+      "doutorado"
+    ],
     "scan_dates_found": [],
-    "scan_title": null,
+    "scan_title": "Informações Gerais - Labjor - Unicamp",
     "edital_url": "",
     "edital_title": ""
   },
