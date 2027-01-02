@@ -1,10 +1,10 @@
 {
-  "last_run": "2027-01-01T05:57:09.359622+00:00",
+  "last_run": "2027-01-02T05:23:49.236135+00:00",
   "total_urls": 629,
   "by_status": {
-    "possible": 389,
-    "likely_open": 73,
-    "error": 154,
+    "possible": 399,
+    "likely_open": 75,
+    "error": 142,
     "unknown": 13
   },
   "programs": {
@@ -50,7 +50,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:11:37.175963+00:00"
+      "last_checked": "2027-01-02T04:42:34.394376+00:00"
     },
     "https://posgraduacao.uea.edu.br/cienciashumanas/": {
       "status": "likely_open",
@@ -95,7 +95,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:11:37.767242+00:00"
+      "last_checked": "2027-01-02T04:42:35.521697+00:00"
     },
     "https://ppgla.uea.edu.br": {
       "status": "possible",
@@ -139,17 +139,17 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:11:39.843258+00:00"
+      "last_checked": "2027-01-02T04:42:37.737796+00:00"
     },
     "https://pos.uea.edu.br/direitoambiental": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:11:40.994718+00:00"
+      "last_checked": "2027-01-02T04:42:38.908571+00:00"
     },
     "https://pos.uea.edu.br/profagua/": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:11:41.480467+00:00"
+      "last_checked": "2027-01-02T04:42:39.399619+00:00"
     },
     "https://posgraduacao.uea.edu.br/ensinodeciencia/": {
       "status": "possible",
@@ -192,7 +192,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:11:44.117808+00:00"
+      "last_checked": "2027-01-02T04:42:42.970214+00:00"
     },
     "https://posgraduacao.uea.edu.br/ppged/": {
       "status": "likely_open",
@@ -237,7 +237,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:11:44.693825+00:00"
+      "last_checked": "2027-01-02T04:42:44.081909+00:00"
     },
     "https://posgraduacao.uea.edu.br/segurancapublica/": {
       "status": "possible",
@@ -281,7 +281,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:11:47.679143+00:00"
+      "last_checked": "2027-01-02T04:42:45.193993+00:00"
     },
     "https://posgraduacao.uea.edu.br/dermatologia/": {
       "status": "likely_open",
@@ -326,7 +326,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:11:48.235727+00:00"
+      "last_checked": "2027-01-02T04:42:50.387198+00:00"
     },
     "https://www.uea.edu.br/": {
       "status": "possible",
@@ -370,7 +370,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:11:50.994923+00:00"
+      "last_checked": "2027-01-02T04:42:53.208816+00:00"
     },
     "https://posgraduacao.uea.edu.br/biotecnologia/": {
       "status": "likely_open",
@@ -421,7 +421,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:11:53.390659+00:00"
+      "last_checked": "2027-01-02T04:42:55.884520+00:00"
     },
     "https://www.proensp.com.br/": {
       "status": "likely_open",
@@ -466,17 +466,17 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:11:54.083866+00:00"
+      "last_checked": "2027-01-02T04:42:56.544709+00:00"
     },
     "https://ppgsca.ufam.edu.br": {
       "status": "error",
-      "error": "ssl_error",
-      "last_checked": "2027-01-01T05:11:59.443223+00:00"
+      "error": "connection_error",
+      "last_checked": "2027-01-02T04:42:57.145249+00:00"
     },
     "https://ppgcarp.ufam.edu.br": {
       "status": "error",
       "error": "connection_error",
-      "last_checked": "2027-01-01T05:12:28.261073+00:00"
+      "last_checked": "2027-01-02T04:42:57.763277+00:00"
     },
     "https://ppgcts.ufam.edu.br": {
       "status": "possible",
@@ -518,7 +518,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:12:29.744793+00:00"
+      "last_checked": "2027-01-02T04:42:59.316764+00:00"
     },
     "https://ppgf@ufam.edu.br": {
       "status": "possible",
@@ -568,42 +568,42 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:12:31.524048+00:00"
+      "last_checked": "2027-01-02T04:43:01.070085+00:00"
     },
     "https://PPGECH": {
       "status": "error",
       "error": "connection_error",
-      "last_checked": "2027-01-01T05:12:31.830204+00:00"
+      "last_checked": "2027-01-02T04:43:01.375641+00:00"
     },
     "https://ppgenf.ufam.edu.br/": {
       "status": "error",
       "error": "connection_error",
-      "last_checked": "2027-01-01T05:12:40.266904+00:00"
+      "last_checked": "2027-01-02T04:43:01.984429+00:00"
     },
     "https://ppgfis.ufam.edu.br": {
       "status": "error",
       "error": "connection_error",
-      "last_checked": "2027-01-01T05:13:09.264784+00:00"
+      "last_checked": "2027-01-02T04:43:02.630819+00:00"
     },
     "https://www.ppgg.ufam.edu.br/": {
       "status": "error",
       "error": "connection_error",
-      "last_checked": "2027-01-01T05:13:17.685532+00:00"
+      "last_checked": "2027-01-02T04:43:03.224670+00:00"
     },
     "https://www.ppge.ufam.edu.br": {
       "status": "error",
       "error": "connection_error",
-      "last_checked": "2027-01-01T05:13:26.109381+00:00"
+      "last_checked": "2027-01-02T04:43:03.838380+00:00"
     },
     "https://ppgic.ufam.edu.br/": {
       "status": "error",
       "error": "connection_error",
-      "last_checked": "2027-01-01T05:13:34.518020+00:00"
+      "last_checked": "2027-01-02T04:43:04.462887+00:00"
     },
     "https://www2.unifap.br/ppged/": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:14:03.149914+00:00"
+      "last_checked": "2027-01-02T04:43:33.225877+00:00"
     },
     "https://ppgeduc.propesp.ufpa.br/index.php/br/": {
       "status": "possible",
@@ -647,7 +647,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:14:05.056613+00:00"
+      "last_checked": "2027-01-02T04:43:35.664804+00:00"
     },
     "https://ppgetno.propesp.ufpa.br/index.php/br/": {
       "status": "possible",
@@ -691,7 +691,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:14:06.679810+00:00"
+      "last_checked": "2027-01-02T04:43:37.291278+00:00"
     },
     "https://www.ppgecm.propesp.ufpa.br/index.php/br/": {
       "status": "likely_open",
@@ -742,7 +742,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:14:08.331261+00:00"
+      "last_checked": "2027-01-02T04:43:39.199492+00:00"
     },
     "https://ppba.propesp.ufpa.br/index.php/br/": {
       "status": "possible",
@@ -792,7 +792,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:14:09.806262+00:00"
+      "last_checked": "2027-01-02T04:43:40.907821+00:00"
     },
     "https://ppgsaam.propesp.ufpa.br/index.php/br/": {
       "status": "possible",
@@ -836,7 +836,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:14:11.643281+00:00"
+      "last_checked": "2027-01-02T04:43:42.638606+00:00"
     },
     "https://www.pplsa.propesp.ufpa.br/index.php/br/": {
       "status": "likely_open",
@@ -887,22 +887,22 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:14:13.216010+00:00"
+      "last_checked": "2027-01-02T04:43:44.581830+00:00"
     },
     "https://ppgpam.unifesspa.edu.br/": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:14:44.894340+00:00"
+      "last_checked": "2027-01-02T04:44:18.980604+00:00"
     },
     "https://ppghistoria.unifesspa.edu.br": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:15:17.290608+00:00"
+      "last_checked": "2027-01-02T04:44:49.578968+00:00"
     },
     "https://ppgecm.unifesspa.edu.br": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:15:49.200110+00:00"
+      "last_checked": "2027-01-02T04:45:24.296797+00:00"
     },
     "https://ufrr.br/ppgcom/": {
       "status": "possible",
@@ -946,7 +946,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:15:51.743369+00:00"
+      "last_checked": "2027-01-02T04:45:26.837979+00:00"
     },
     "https://ufrr.br/ppgl/": {
       "status": "possible",
@@ -990,7 +990,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:15:53.702879+00:00"
+      "last_checked": "2027-01-02T04:45:28.793140+00:00"
     },
     "https://www.uft.edu.br/profiap": {
       "status": "possible",
@@ -1034,7 +1034,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:15:56.170266+00:00"
+      "last_checked": "2027-01-02T04:45:31.306949+00:00"
     },
     "https://www.uft.edu.br/ppgdr": {
       "status": "possible",
@@ -1078,7 +1078,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:15:57.295475+00:00"
+      "last_checked": "2027-01-02T04:45:32.530923+00:00"
     },
     "https://www.uft.edu.br/ppgletras": {
       "status": "possible",
@@ -1122,7 +1122,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:15:58.273773+00:00"
+      "last_checked": "2027-01-02T04:45:33.578623+00:00"
     },
     "https://www.uft.edu.br/campus/palmas/cursos/pos-graduacao/mestrados-e-doutorados/ppgcta": {
       "status": "possible",
@@ -1166,7 +1166,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:15:59.062131+00:00"
+      "last_checked": "2027-01-02T04:45:34.385989+00:00"
     },
     "https://www.uft.edu.br/ppgg": {
       "status": "possible",
@@ -1210,117 +1210,117 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:16:00.046662+00:00"
+      "last_checked": "2027-01-02T04:45:35.396111+00:00"
     },
     "https://www.ufac.br/site/ufac/propeg/mestrados-e-doutorados/programa-de-pos-graduacao-em-ensino-de-fisica": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:16:01.646246+00:00"
+      "last_checked": "2027-01-02T04:45:37.014511+00:00"
     },
     "https://www.ufac.br/site/ufac/propeg/mestrados-e-doutorados/programa-de-pos-graduacao-em-ciencia-florestal": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:16:02.872285+00:00"
+      "last_checked": "2027-01-02T04:45:37.817064+00:00"
     },
     "https://www.ufac.br/site/ufac/propeg/mestrados-e-doutorados/programa-de-pos-graduacao-em-ciencia-da-saude-na-amazonia-ocidental": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:16:03.633737+00:00"
+      "last_checked": "2027-01-02T04:45:38.650807+00:00"
     },
     "https://www.ufac.br/site/ufac/propeg/mestrados-e-doutorados/programa-de-pos-graduacao-em-ensino-de-humanidades-e-linguagens-2013-ppehl": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:16:04.427814+00:00"
+      "last_checked": "2027-01-02T04:45:39.815108+00:00"
     },
     "https://www.ufac.br/site/ufac/propeg/mestrados-e-doutorados/mestrado-em-ciencia-inovacao-e-tecnologia-para-a-amazonia-1": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:16:05.164438+00:00"
+      "last_checked": "2027-01-02T04:45:40.607231+00:00"
     },
     "https://www.ufac.br/site/ufac/propeg/mestrados-e-doutorados/programa-de-pos-graduacao-em-engenharia-eletrica": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:16:05.957132+00:00"
+      "last_checked": "2027-01-02T04:45:41.304364+00:00"
     },
     "https://www.ufac.br/site/ufac/propeg/mestrados-e-doutorados/programa-de-pos-graduacao-em-agronomia-producao-vegetal": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:16:06.691073+00:00"
+      "last_checked": "2027-01-02T04:45:42.047422+00:00"
     },
     "https://www.ufac.br/site/ufac/propeg/mestrados-e-doutorados/programa-de-pos-graduacao-em-sanidade-e-producao-animal": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:16:07.494382+00:00"
+      "last_checked": "2027-01-02T04:45:42.837480+00:00"
     },
     "https://www.ufac.br/site/ufac/propeg/mestrados-e-doutorados/programa-de-pos-graduacao-em-ciencia-da-computacao": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:16:08.384812+00:00"
+      "last_checked": "2027-01-02T04:45:43.672812+00:00"
     },
     "https://www.ufac.br/site/ufac/propeg/mestrados-e-doutorados/programa-de-pos-graduacao-em-biodiversidade-e-biotecnologia-da-rede-bionorte-1": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:16:09.148035+00:00"
+      "last_checked": "2027-01-02T04:45:44.418342+00:00"
     },
     "https://www.ufac.br/site/ufac/propeg/mestrados-e-doutorados/mestrado-em-saude-coletiva-2": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:16:09.934080+00:00"
+      "last_checked": "2027-01-02T04:45:45.134467+00:00"
     },
     "https://www.ufac.br/site/ufac/propeg/mestrados-e-doutorados/programa-de-pos-graduacao-em-matematica-em-rede-nacional": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:16:10.670006+00:00"
+      "last_checked": "2027-01-02T04:45:45.879053+00:00"
     },
     "https://www.ufac.br/site/ufac/propeg/mestrados-e-doutorados/programa-de-pos-graduacao-em-artes-cenicas-1": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:16:11.403979+00:00"
+      "last_checked": "2027-01-02T04:45:46.674170+00:00"
     },
     "https://www.ufac.br/site/ufac/propeg/mestrados-e-doutorados/programa-de-pos-graduacao-em-letras-linguagem-e-identidade": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:16:12.213514+00:00"
+      "last_checked": "2027-01-02T04:45:47.481569+00:00"
     },
     "https://www.ufac.br/site/ufac/propeg/mestrados-e-doutorados/programa-de-pos-graduacao-em-ciencias-ambientais-ppgca": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:16:12.937635+00:00"
+      "last_checked": "2027-01-02T04:45:48.220406+00:00"
     },
     "https://www.ufac.br/site/ufac/propeg/mestrados-e-doutorados/programa-de-pos-graduacao-em-ensino-de-ciencias-e-matematica": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:16:13.673225+00:00"
+      "last_checked": "2027-01-02T04:45:48.940436+00:00"
     },
     "https://www.ufac.br/site/ufac/propeg/mestrados-e-doutorados/programa-de-pos-graduacao-em-desenvolvimento-regional": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:16:14.398403+00:00"
+      "last_checked": "2027-01-02T04:45:49.659399+00:00"
     },
     "https://www.ufac.br/site/ufac/propeg/mestrados-e-doutorados/programa-de-pos-graduacao-em-ecologia-e-manejo-de-recursos-naturais": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:16:15.154577+00:00"
+      "last_checked": "2027-01-02T04:45:50.429439+00:00"
     },
     "https://www.ufac.br/site/ufac/propeg/mestrados-e-doutorados/programa-de-pos-graduacao-em-educacao": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:16:15.999913+00:00"
+      "last_checked": "2027-01-02T04:45:51.322387+00:00"
     },
     "https://www.ufac.br/site/ufac/propeg/mestrados-e-doutorados/programa-de-pos-graduacao-em-geografia": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:16:16.773489+00:00"
+      "last_checked": "2027-01-02T04:45:52.080043+00:00"
     },
     "https://www.ufac.br/site/ufac/propeg/mestrados-e-doutorados/programa-de-pos-graduacao-em-letras": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:16:17.541906+00:00"
+      "last_checked": "2027-01-02T04:45:52.905739+00:00"
     },
     "https://www.ufac.br/site/ufac/propeg/mestrados-e-doutorados/programa-de-pos-graduacao-em-historia": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:16:18.284685+00:00"
+      "last_checked": "2027-01-02T04:45:53.615566+00:00"
     },
     "https://uesc.br": {
       "status": "likely_open",
@@ -1371,7 +1371,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:16:19.391633+00:00"
+      "last_checked": "2027-01-02T04:45:54.757538+00:00"
     },
     "http://ppgmc.uesc.br": {
       "status": "possible",
@@ -1415,7 +1415,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:16:21.374900+00:00"
+      "last_checked": "2027-01-02T04:45:56.700180+00:00"
     },
     "https://ppgpv.uesc.br/pt/": {
       "status": "possible",
@@ -1459,7 +1459,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:16:22.598405+00:00"
+      "last_checked": "2027-01-02T04:45:58.007844+00:00"
     },
     "https://www.ppgcsuesc.com.br/": {
       "status": "possible",
@@ -1503,7 +1503,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:16:23.183928+00:00"
+      "last_checked": "2027-01-02T04:45:58.616867+00:00"
     },
     "https://www.uesc.br/microbiologia/": {
       "status": "possible",
@@ -1547,7 +1547,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:16:24.543793+00:00"
+      "last_checked": "2027-01-02T04:46:00.115263+00:00"
     },
     "https://www2.uesb.br/ppg/ppgef/": {
       "status": "possible",
@@ -1597,7 +1597,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:16:25.921834+00:00"
+      "last_checked": "2027-01-02T04:46:01.542418+00:00"
     },
     "https://www.uesc.br/ppgenf/": {
       "status": "possible",
@@ -1641,7 +1641,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:16:26.398784+00:00"
+      "last_checked": "2027-01-02T04:46:02.023400+00:00"
     },
     "https://www.uesc.br/ppgl/": {
       "status": "likely_open",
@@ -1686,7 +1686,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:16:27.081303+00:00"
+      "last_checked": "2027-01-02T04:46:02.718751+00:00"
     },
     "http://www.uesc.br/cursos/pos_graduacao/mestrado/ppgeconomia/index.php": {
       "status": "unknown",
@@ -1726,7 +1726,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:16:27.774231+00:00"
+      "last_checked": "2027-01-02T04:46:03.504525+00:00"
     },
     "https://www.uesc.br": {
       "status": "likely_open",
@@ -1777,7 +1777,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:16:28.392508+00:00"
+      "last_checked": "2027-01-02T04:46:04.002143+00:00"
     },
     "https://ppgca.uesc.br/": {
       "status": "possible",
@@ -1821,7 +1821,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:16:30.018697+00:00"
+      "last_checked": "2027-01-02T04:46:05.820440+00:00"
     },
     "https://ppgzoo.uesc.br/": {
       "status": "possible",
@@ -1864,7 +1864,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:16:32.547176+00:00"
+      "last_checked": "2027-01-02T04:46:07.472877+00:00"
     },
     "https://ppgsat.net": {
       "status": "likely_open",
@@ -1909,7 +1909,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:16:33.208590+00:00"
+      "last_checked": "2027-01-02T04:46:08.254298+00:00"
     },
     "https://www.uesc.br/ppgh/": {
       "status": "unknown",
@@ -1949,7 +1949,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:16:33.636564+00:00"
+      "last_checked": "2027-01-02T04:46:08.682622+00:00"
     },
     "https://www.uesc.br/ppgecm/": {
       "status": "possible",
@@ -1993,7 +1993,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:16:34.110204+00:00"
+      "last_checked": "2027-01-02T04:46:09.161862+00:00"
     },
     "https://www.ppggeneticauesc.com/": {
       "status": "possible",
@@ -2043,7 +2043,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:16:34.696366+00:00"
+      "last_checked": "2027-01-02T04:46:09.781034+00:00"
     },
     "https://www.uesc.br/ppgeca/": {
       "status": "possible",
@@ -2087,7 +2087,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:16:35.169786+00:00"
+      "last_checked": "2027-01-02T04:46:10.267236+00:00"
     },
     "https://ufsb.edu.br/ppger/": {
       "status": "possible",
@@ -2137,7 +2137,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:16:40.438978+00:00"
+      "last_checked": "2027-01-02T04:46:17.339239+00:00"
     },
     "https://ufsb.edu.br/cfchs/pos-graduacao/ppges": {
       "status": "possible",
@@ -2181,7 +2181,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:16:42.033660+00:00"
+      "last_checked": "2027-01-02T04:46:20.396709+00:00"
     },
     "https://www.ufsb.edu.br/cftci/pos-graduacao/mestrado-em-engenharia-civil-e-ambiental": {
       "status": "possible",
@@ -2225,27 +2225,27 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:16:44.465707+00:00"
+      "last_checked": "2027-01-02T04:46:24.689655+00:00"
     },
     "https://sig.ufob.edu.br/sigaa/public/programa/portal.jsf?lc=pt_BR&id=920": {
       "status": "error",
       "error": "http_403",
-      "last_checked": "2027-01-01T05:16:45.368605+00:00"
+      "last_checked": "2027-01-02T04:46:25.581034+00:00"
     },
     "https://PPGH-UFOB": {
       "status": "error",
       "error": "connection_error",
-      "last_checked": "2027-01-01T05:16:45.675495+00:00"
+      "last_checked": "2027-01-02T04:46:25.888840+00:00"
     },
     "https://ufob.edu.br/ppgact": {
       "status": "error",
       "error": "http_403",
-      "last_checked": "2027-01-01T05:16:46.597137+00:00"
+      "last_checked": "2027-01-02T04:46:26.814823+00:00"
     },
     "https://ufob.edu.br/ppgpi": {
       "status": "error",
       "error": "http_403",
-      "last_checked": "2027-01-01T05:16:47.016767+00:00"
+      "last_checked": "2027-01-02T04:46:27.234774+00:00"
     },
     "https://www2.uesb.br/ppg/ppggbc2/": {
       "status": "possible",
@@ -2289,7 +2289,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:16:48.598844+00:00"
+      "last_checked": "2027-01-02T04:46:28.813948+00:00"
     },
     "https://www2.uesb.br/ppg/ppgcel/": {
       "status": "likely_open",
@@ -2334,7 +2334,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:16:49.164124+00:00"
+      "last_checked": "2027-01-02T04:46:29.363948+00:00"
     },
     "https://www2.uesb.br/ppg/ppgagronomia/": {
       "status": "possible",
@@ -2378,7 +2378,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:16:50.070260+00:00"
+      "last_checked": "2027-01-02T04:46:30.336039+00:00"
     },
     "https://www2.uesb.br/ppg/ppged/": {
       "status": "possible",
@@ -2428,7 +2428,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:16:50.950862+00:00"
+      "last_checked": "2027-01-02T04:46:30.895584+00:00"
     },
     "https://www2.uesb.br/ppg/ppges/": {
       "status": "possible",
@@ -2478,7 +2478,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:16:51.923926+00:00"
+      "last_checked": "2027-01-02T04:46:31.849283+00:00"
     },
     "https://ppgl.in": {
       "status": "likely_open",
@@ -2529,7 +2529,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:16:53.308556+00:00"
+      "last_checked": "2027-01-02T04:46:33.380968+00:00"
     },
     "http://www2.uesb.br/ppg/ppz/": {
       "status": "possible",
@@ -2573,7 +2573,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:16:54.698557+00:00"
+      "last_checked": "2027-01-02T04:46:34.767360+00:00"
     },
     "https://www2.uesb.br/ppg/ppgecfp/": {
       "status": "possible",
@@ -2617,7 +2617,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:16:55.636029+00:00"
+      "last_checked": "2027-01-02T04:46:35.646185+00:00"
     },
     "http://www2.uesb.br/ppg/ppgen/": {
       "status": "possible",
@@ -2661,77 +2661,555 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:16:56.399870+00:00"
+      "last_checked": "2027-01-02T04:46:36.678220+00:00"
     },
     "https://ufrb.edu.br/pgcienciasagrarias/": {
-      "status": "error",
-      "error": "connection_error",
-      "last_checked": "2027-01-01T05:17:04.957657+00:00"
+      "status": "possible",
+      "confidence": 0.4,
+      "keywords_found": [
+        "edital",
+        "sele[cç][aã]o",
+        "inscri[cç][oõ]es"
+      ],
+      "dates_found": [
+        "19/12/2026",
+        "09/12/2026",
+        "19/12/2026",
+        "09/12/2026",
+        "19/12/2026"
+      ],
+      "title": "Programa de Pós-Graduação em Ciências Agrárias UFRB",
+      "metadata": {
+        "applicationDeadline": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "startDate": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "duration": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "campus": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "languageRequirement": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "masterRequired": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        }
+      },
+      "last_checked": "2027-01-02T04:46:37.741310+00:00"
     },
     "https://www.ufrb.edu.br/ppgecid/": {
-      "status": "error",
-      "error": "timeout",
-      "last_checked": "2027-01-01T05:17:34.632346+00:00"
+      "status": "possible",
+      "confidence": 0.4,
+      "keywords_found": [
+        "edital",
+        "processo\\s+seletivo",
+        "sele[cç][aã]o"
+      ],
+      "dates_found": [],
+      "title": "Programa de Pós Graduação em Educação Científica, Inclusão e Diversidade",
+      "metadata": {
+        "applicationDeadline": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "startDate": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "duration": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "campus": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "languageRequirement": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "masterRequired": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        }
+      },
+      "last_checked": "2027-01-02T04:46:39.091123+00:00"
     },
     "https://www.ufrb.edu.br/mpgestaoppss/": {
-      "status": "error",
-      "error": "timeout",
-      "last_checked": "2027-01-01T05:18:04.396262+00:00"
+      "status": "possible",
+      "confidence": 0.4,
+      "keywords_found": [
+        "edital",
+        "processo\\s+seletivo",
+        "sele[cç][aã]o"
+      ],
+      "dates_found": [
+        "19/11/2026",
+        "19/11/2026",
+        "19/11/2026",
+        "19/11/2026",
+        "19/11/2026"
+      ],
+      "title": "Mestrado Profissional em Gestão de Políticas Públicas da UFRB",
+      "metadata": {
+        "applicationDeadline": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "startDate": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "duration": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "campus": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "languageRequirement": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "masterRequired": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        }
+      },
+      "last_checked": "2027-01-02T04:46:39.656051+00:00"
     },
     "https://www.ufrb.edu.br/ppgap/": {
-      "status": "error",
-      "error": "timeout",
-      "last_checked": "2027-01-01T05:18:33.695515+00:00"
+      "status": "likely_open",
+      "confidence": 0.6,
+      "keywords_found": [
+        "inscri[cç][oõ]es\\s+abertas",
+        "processo\\s+seletivo",
+        "sele[cç][aã]o",
+        "inscri[cç][oõ]es"
+      ],
+      "dates_found": [
+        "20/03/2026",
+        "24/11/2023",
+        "24/11/2023",
+        "24/11/2023",
+        "24/11/2023"
+      ],
+      "title": "Programa de Pós-Graduação em Arqueologia e Patrimônio Cultural",
+      "metadata": {
+        "applicationDeadline": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "startDate": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "duration": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "campus": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "languageRequirement": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "masterRequired": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        }
+      },
+      "last_checked": "2027-01-02T04:46:40.233543+00:00"
     },
     "https://www.ufrb.edu.br/ppgcom/en/": {
-      "status": "error",
-      "error": "timeout",
-      "last_checked": "2027-01-01T05:19:02.977994+00:00"
+      "status": "possible",
+      "confidence": 0.4,
+      "keywords_found": [
+        "edital",
+        "calend[aá]rio",
+        "resultado"
+      ],
+      "dates_found": [],
+      "title": "Programa de Pós-Graduação em Comunicação - Mídia e Formatos Narrativos",
+      "metadata": {
+        "applicationDeadline": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "startDate": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "duration": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "campus": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "languageRequirement": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "masterRequired": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        }
+      },
+      "last_checked": "2027-01-02T04:46:40.838796+00:00"
     },
     "https://www.ufrb.edu.br/ppgeec/": {
-      "status": "error",
-      "error": "timeout",
-      "last_checked": "2027-01-01T05:19:31.793513+00:00"
+      "status": "possible",
+      "confidence": 0.4,
+      "keywords_found": [
+        "edital",
+        "processo\\s+seletivo",
+        "sele[cç][aã]o"
+      ],
+      "dates_found": [],
+      "title": "Curso de Pós-graduação em Engenharia Elétrica e Computação - UFRB",
+      "metadata": {
+        "applicationDeadline": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "startDate": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "duration": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "campus": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "languageRequirement": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "masterRequired": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        }
+      },
+      "last_checked": "2027-01-02T04:46:41.408197+00:00"
     },
     "https://www.ufrb.edu.br/ppgartes/": {
-      "status": "error",
-      "error": "timeout",
-      "last_checked": "2027-01-01T05:20:01.541986+00:00"
+      "status": "possible",
+      "confidence": 0.4,
+      "keywords_found": [
+        "edital",
+        "processo\\s+seletivo",
+        "sele[cç][aã]o"
+      ],
+      "dates_found": [
+        "01/12/2026",
+        "13/11/2026",
+        "03/11/2026",
+        "27/10/2026",
+        "26/10/2026"
+      ],
+      "title": "Curso de Pós Graduação em Artes - UFRB",
+      "metadata": {
+        "applicationDeadline": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "startDate": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "duration": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "campus": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "languageRequirement": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "masterRequired": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        }
+      },
+      "last_checked": "2027-01-02T04:46:41.962782+00:00"
     },
     "https://www.ufrb.edu.br/pgrecvegetais/": {
-      "status": "error",
-      "error": "timeout",
-      "last_checked": "2027-01-01T05:20:30.818562+00:00"
+      "status": "possible",
+      "confidence": 0.4,
+      "keywords_found": [
+        "processo\\s+seletivo",
+        "sele[cç][aã]o",
+        "mestrado"
+      ],
+      "dates_found": [
+        "15/12/2026",
+        "23/10/2026",
+        "30/09/2026",
+        "21/09/2026",
+        "31/08/2026"
+      ],
+      "title": "Programa de Pós-Graduação em Recursos Genéticos Vegetais UFRB",
+      "metadata": {
+        "applicationDeadline": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "startDate": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "duration": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "campus": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "languageRequirement": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "masterRequired": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        }
+      },
+      "last_checked": "2027-01-02T04:46:42.552261+00:00"
     },
     "https://www2.ufrb.edu.br/ppiz/": {
-      "status": "error",
-      "error": "timeout",
-      "last_checked": "2027-01-01T05:21:00.575101+00:00"
+      "status": "possible",
+      "confidence": 0.4,
+      "keywords_found": [
+        "processo\\s+seletivo",
+        "mestrado",
+        "vagas?"
+      ],
+      "dates_found": [
+        "23/07/2025",
+        "23/07/2025",
+        "23/07/2025",
+        "23/07/2025",
+        "23/07/2025"
+      ],
+      "title": "Programa de Pós-Graduação Integrado em Zootecnia - UFRB/CCAAB",
+      "metadata": {
+        "applicationDeadline": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "startDate": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "duration": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "campus": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "languageRequirement": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "masterRequired": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        }
+      },
+      "last_checked": "2027-01-02T04:46:43.803004+00:00"
     },
     "https://ufrb.edu.br/mprofsaudenein/": {
-      "status": "error",
-      "error": "connection_error",
-      "last_checked": "2027-01-01T05:21:08.883238+00:00"
+      "status": "possible",
+      "confidence": 0.4,
+      "keywords_found": [
+        "processo\\s+seletivo",
+        "sele[cç][aã]o",
+        "mestrado"
+      ],
+      "dates_found": [
+        "13/03/2026",
+        "13/03/2026",
+        "13/03/2026",
+        "13/03/2026",
+        "13/03/2026"
+      ],
+      "title": "Mestrado Profissional em Saúde da População Negra e Indígena",
+      "metadata": {
+        "applicationDeadline": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "startDate": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "duration": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "campus": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "languageRequirement": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "masterRequired": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        }
+      },
+      "last_checked": "2027-01-02T04:46:44.633968+00:00"
     },
     "https://www.ufrb.edu.br/ppgpst/": {
-      "status": "error",
-      "error": "timeout",
-      "last_checked": "2027-01-01T05:21:38.078812+00:00"
+      "status": "possible",
+      "confidence": 0.4,
+      "keywords_found": [
+        "edital",
+        "processo\\s+seletivo",
+        "sele[cç][aã]o"
+      ],
+      "dates_found": [
+        "10/12/2026",
+        "04/12/2026",
+        "01/12/2026",
+        "15/10/2026",
+        "14/08/2026"
+      ],
+      "title": "Programa de Pós-Graduação em Política Social e Territórios",
+      "metadata": {
+        "applicationDeadline": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "startDate": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "duration": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "campus": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "languageRequirement": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "masterRequired": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        }
+      },
+      "last_checked": "2027-01-02T04:46:45.194396+00:00"
     },
     "https://www.uefs.br/": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:22:07.840656+00:00"
+      "last_checked": "2027-01-02T04:47:14.626888+00:00"
     },
     "https://www.ppgsc.uefs.br": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:22:37.424778+00:00"
+      "last_checked": "2027-01-02T04:47:44.136034+00:00"
     },
     "https://www.ppgecea.uefs.br": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:23:06.832338+00:00"
+      "last_checked": "2027-01-02T04:48:14.223028+00:00"
     },
     "https://www.ppgm.uefs.br": {
       "status": "unknown",
@@ -2771,17 +3249,17 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:23:08.201371+00:00"
+      "last_checked": "2027-01-02T04:48:15.459603+00:00"
     },
     "https://ppgel.uefs.br/": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:23:37.583582+00:00"
+      "last_checked": "2027-01-02T04:48:45.014237+00:00"
     },
     "https://ecoevol.uefs.br/": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:24:07.743978+00:00"
+      "last_checked": "2027-01-02T04:49:14.761792+00:00"
     },
     "https://ppgels.uneb.br/": {
       "status": "likely_open",
@@ -2826,7 +3304,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:24:10.078722+00:00"
+      "last_checked": "2027-01-02T04:49:17.006038+00:00"
     },
     "https://ppgmsb.uneb.br/index.html": {
       "status": "likely_open",
@@ -2877,7 +3355,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:24:11.566382+00:00"
+      "last_checked": "2027-01-02T04:49:18.495535+00:00"
     },
     "https://ppgeduf.uneb.br/": {
       "status": "possible",
@@ -2921,17 +3399,17 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:24:19.692324+00:00"
+      "last_checked": "2027-01-02T04:49:20.879802+00:00"
     },
     "https://Gestec | Mestrado Profissional em Gestão e Tecnologia Aplicadas à Educação": {
       "status": "error",
       "error": "Failed to parse: Host 'Gestec | Mestrado Profissional em Ges",
-      "last_checked": "2027-01-01T05:24:19.992928+00:00"
+      "last_checked": "2027-01-02T04:49:21.180467+00:00"
     },
     "https://www.ppgel.une.br": {
       "status": "error",
       "error": "connection_error",
-      "last_checked": "2027-01-01T05:24:20.429632+00:00"
+      "last_checked": "2027-01-02T04:49:21.590571+00:00"
     },
     "https://www.ppgeduc.uneb.br": {
       "status": "possible",
@@ -2975,7 +3453,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:24:24.047055+00:00"
+      "last_checked": "2027-01-02T04:49:25.357428+00:00"
     },
     "https://www.ppgccs.uneb.br": {
       "status": "possible",
@@ -3018,7 +3496,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:24:27.912970+00:00"
+      "last_checked": "2027-01-02T04:49:34.217734+00:00"
     },
     "https://www.mepisco.uneb.br": {
       "status": "possible",
@@ -3061,7 +3539,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:24:31.232249+00:00"
+      "last_checked": "2027-01-02T04:49:48.671209+00:00"
     },
     "https://www.poscritica.uneb.br/": {
       "status": "possible",
@@ -3110,7 +3588,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:24:38.836882+00:00"
+      "last_checked": "2027-01-02T04:49:50.706162+00:00"
     },
     "https://ppgesa.uneb.br/": {
       "status": "possible",
@@ -3154,7 +3632,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:24:40.688223+00:00"
+      "last_checked": "2027-01-02T04:49:52.632092+00:00"
     },
     "https://www.mpies.uneb.br/": {
       "status": "likely_open",
@@ -3199,7 +3677,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:24:53.163249+00:00"
+      "last_checked": "2027-01-02T04:50:00.911108+00:00"
     },
     "https://www.proet.uneb.br/": {
       "status": "possible",
@@ -3248,7 +3726,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:24:55.883192+00:00"
+      "last_checked": "2027-01-02T04:50:03.040921+00:00"
     },
     "https://ppgtel.uneb.br/": {
       "status": "possible",
@@ -3292,12 +3770,12 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:24:58.084045+00:00"
+      "last_checked": "2027-01-02T04:50:10.381182+00:00"
     },
     "https://portal.uneb.br/tag/ppgeja/": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:25:00.749737+00:00"
+      "last_checked": "2027-01-02T04:50:12.893884+00:00"
     },
     "https://ppgeafin.uneb.br/": {
       "status": "possible",
@@ -3341,7 +3819,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:25:02.782161+00:00"
+      "last_checked": "2027-01-02T04:50:21.025146+00:00"
     },
     "https://www.ppgecoh.uneb.br": {
       "status": "possible",
@@ -3385,7 +3863,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:25:10.766165+00:00"
+      "last_checked": "2027-01-02T04:50:25.163948+00:00"
     },
     "https://www.mped.uneb.br/": {
       "status": "possible",
@@ -3429,7 +3907,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:25:30.026441+00:00"
+      "last_checked": "2027-01-02T04:50:27.177867+00:00"
     },
     "https://www.pgqa.uneb.br": {
       "status": "likely_open",
@@ -3474,7 +3952,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:25:37.327002+00:00"
+      "last_checked": "2027-01-02T04:50:29.177398+00:00"
     },
     "https://www.ppgedf.uneb.br": {
       "status": "possible",
@@ -3518,7 +3996,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:25:53.314429+00:00"
+      "last_checked": "2027-01-02T04:50:46.068633+00:00"
     },
     "https://www.uece.br/ppcclis/": {
       "status": "possible",
@@ -3562,7 +4040,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:25:54.885623+00:00"
+      "last_checked": "2027-01-02T04:50:47.503583+00:00"
     },
     "https://www.uece.br/ppgcv": {
       "status": "possible",
@@ -3606,7 +4084,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:25:56.131649+00:00"
+      "last_checked": "2027-01-02T04:50:48.241203+00:00"
     },
     "https://www.uece.br/ppgcn/": {
       "status": "possible",
@@ -3650,7 +4128,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:25:57.121923+00:00"
+      "last_checked": "2027-01-02T04:50:48.898679+00:00"
     },
     "https://www.uece.br/posla": {
       "status": "possible",
@@ -3694,7 +4172,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:25:58.324770+00:00"
+      "last_checked": "2027-01-02T04:50:49.748321+00:00"
     },
     "https://uece.br/ppge": {
       "status": "possible",
@@ -3738,7 +4216,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:00.020383+00:00"
+      "last_checked": "2027-01-02T04:50:51.288519+00:00"
     },
     "https://www.uece.br/ppsac/": {
       "status": "likely_open",
@@ -3789,7 +4267,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:00.639552+00:00"
+      "last_checked": "2027-01-02T04:50:52.268175+00:00"
     },
     "https://www.uece.br/ppgcf": {
       "status": "likely_open",
@@ -3834,7 +4312,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:01.400283+00:00"
+      "last_checked": "2027-01-02T04:50:53.247782+00:00"
     },
     "https://www.uece.br/ppgeen/": {
       "status": "likely_open",
@@ -3879,7 +4357,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:02.469545+00:00"
+      "last_checked": "2027-01-02T04:50:53.862762+00:00"
     },
     "https://www.uece.br/ppgns": {
       "status": "likely_open",
@@ -3924,7 +4402,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:03.681996+00:00"
+      "last_checked": "2027-01-02T04:50:54.848579+00:00"
     },
     "https://ppgaf.ufc.br": {
       "status": "possible",
@@ -3968,7 +4446,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:04.749206+00:00"
+      "last_checked": "2027-01-02T04:50:56.035919+00:00"
     },
     "https://ppgaud.ufc.br": {
       "status": "possible",
@@ -4012,7 +4490,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:05.806324+00:00"
+      "last_checked": "2027-01-02T04:50:57.178232+00:00"
     },
     "https://ppgartes.ufc.br": {
       "status": "possible",
@@ -4055,7 +4533,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:06.893097+00:00"
+      "last_checked": "2027-01-02T04:50:58.285050+00:00"
     },
     "https://ppgbioquimica.ufc.br": {
       "status": "possible",
@@ -4099,7 +4577,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:08.092328+00:00"
+      "last_checked": "2027-01-02T04:50:59.385624+00:00"
     },
     "https://ppgb.ufc.br": {
       "status": "possible",
@@ -4143,7 +4621,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:09.237813+00:00"
+      "last_checked": "2027-01-02T04:51:00.548967+00:00"
     },
     "https://ppgcs.ufc.br/": {
       "status": "possible",
@@ -4187,7 +4665,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:10.685412+00:00"
+      "last_checked": "2027-01-02T04:51:01.682035+00:00"
     },
     "https://ppgsolos.ufc.br": {
       "status": "possible",
@@ -4231,7 +4709,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:11.869790+00:00"
+      "last_checked": "2027-01-02T04:51:02.887695+00:00"
     },
     "https://ppgcta@ufc.br": {
       "status": "possible",
@@ -4275,7 +4753,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:13.164571+00:00"
+      "last_checked": "2027-01-02T04:51:04.237580+00:00"
     },
     "https://ppgcmt.ufc.br": {
       "status": "possible",
@@ -4319,7 +4797,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:14.341408+00:00"
+      "last_checked": "2027-01-02T04:51:05.438934+00:00"
     },
     "https://ppgern.ufc.br": {
       "status": "possible",
@@ -4369,7 +4847,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:15.488287+00:00"
+      "last_checked": "2027-01-02T04:51:06.571443+00:00"
     },
     "https://ppgenfermagem.ufc.br": {
       "status": "likely_open",
@@ -4414,7 +4892,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:16.757716+00:00"
+      "last_checked": "2027-01-02T04:51:07.999836+00:00"
     },
     "https://ppgea.ufc.br": {
       "status": "possible",
@@ -4464,7 +4942,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:18.215818+00:00"
+      "last_checked": "2027-01-02T04:51:09.472635+00:00"
     },
     "https://pec.ufc.br": {
       "status": "possible",
@@ -4508,7 +4986,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:19.699323+00:00"
+      "last_checked": "2027-01-02T04:51:11.201662+00:00"
     },
     "https://ppgeec.ufc.br": {
       "status": "possible",
@@ -4552,7 +5030,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:20.835821+00:00"
+      "last_checked": "2027-01-02T04:51:12.248932+00:00"
     },
     "https://poet@ufc.br": {
       "status": "possible",
@@ -4596,7 +5074,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:21.635368+00:00"
+      "last_checked": "2027-01-02T04:51:13.064137+00:00"
     },
     "https://ppgfilo.ufc.br": {
       "status": "possible",
@@ -4640,7 +5118,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:22.829419+00:00"
+      "last_checked": "2027-01-02T04:51:14.246265+00:00"
     },
     "https://fisica.ufc.br/portal/pos": {
       "status": "possible",
@@ -4684,7 +5162,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:25.947555+00:00"
+      "last_checked": "2027-01-02T04:51:17.496180+00:00"
     },
     "https://ppggastronomia.ufc.br": {
       "status": "possible",
@@ -4728,12 +5206,12 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:26.965466+00:00"
+      "last_checked": "2027-01-02T04:51:18.587058+00:00"
     },
     "https://ppggeografia.ufc.br": {
       "status": "error",
       "error": "connection_error",
-      "last_checked": "2027-01-01T05:26:27.400688+00:00"
+      "last_checked": "2027-01-02T04:51:19.043299+00:00"
     },
     "https://ppgh.ufc.br": {
       "status": "possible",
@@ -4777,7 +5255,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:28.428382+00:00"
+      "last_checked": "2027-01-02T04:51:20.208812+00:00"
     },
     "https://ppgmm@ufc.br": {
       "status": "possible",
@@ -4821,7 +5299,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:29.227869+00:00"
+      "last_checked": "2027-01-02T04:51:21.057334+00:00"
     },
     "https://ppgo.ufc.br": {
       "status": "possible",
@@ -4865,7 +5343,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:30.383148+00:00"
+      "last_checked": "2027-01-02T04:51:22.098623+00:00"
     },
     "https://pgquim.ufc.br": {
       "status": "possible",
@@ -4909,7 +5387,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:31.424526+00:00"
+      "last_checked": "2027-01-02T04:51:23.343286+00:00"
     },
     "https://saudepublica.ufc.br": {
       "status": "possible",
@@ -4953,7 +5431,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:35.779036+00:00"
+      "last_checked": "2027-01-02T04:51:27.763417+00:00"
     },
     "https://ppgsis.ufc.br": {
       "status": "possible",
@@ -4997,7 +5475,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:37.036032+00:00"
+      "last_checked": "2027-01-02T04:51:28.835520+00:00"
     },
     "https://www.ufca.edu.br/cursos/pos-graduacao/mestrado-e-doutorado/administracao": {
       "status": "possible",
@@ -5047,7 +5525,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:39.143253+00:00"
+      "last_checked": "2027-01-02T04:51:31.251001+00:00"
     },
     "https://www.ufca.edu.br/cursos/pos-graduacao/mestrado-e-doutorado/administracao-publica": {
       "status": "possible",
@@ -5097,7 +5575,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:40.370802+00:00"
+      "last_checked": "2027-01-02T04:51:32.525096+00:00"
     },
     "https://www.ufca.edu.br/cursos/pos-graduacao/mestrado-e-doutorado/biblioteconomia": {
       "status": "possible",
@@ -5147,7 +5625,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:41.562764+00:00"
+      "last_checked": "2027-01-02T04:51:33.769518+00:00"
     },
     "https://www.ufca.edu.br/cursos/pos-graduacao/mestrado-e-doutorado/bioquimica-e-biologia-molecular-mestrado": {
       "status": "possible",
@@ -5197,7 +5675,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:42.789765+00:00"
+      "last_checked": "2027-01-02T04:51:35.119588+00:00"
     },
     "https://www.ufca.edu.br/cursos/pos-graduacao/mestrado-e-doutorado/ciencia-e-engenharia-de-materiais": {
       "status": "possible",
@@ -5247,7 +5725,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:43.834026+00:00"
+      "last_checked": "2027-01-02T04:51:36.231978+00:00"
     },
     "https://www.ufca.edu.br/cursos/pos-graduacao/mestrado-e-doutorado/ciencias-da-saude": {
       "status": "possible",
@@ -5297,7 +5775,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:45.012364+00:00"
+      "last_checked": "2027-01-02T04:51:37.442606+00:00"
     },
     "https://www.ufca.edu.br/cursos/pos-graduacao/mestrado-e-doutorado/desenvolvimento-regional-sustentavel": {
       "status": "possible",
@@ -5347,7 +5825,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:46.353170+00:00"
+      "last_checked": "2027-01-02T04:51:38.777864+00:00"
     },
     "https://www.ufca.edu.br/cursos/pos-graduacao/mestrado-e-doutorado/filosofia-2": {
       "status": "possible",
@@ -5397,7 +5875,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:47.511968+00:00"
+      "last_checked": "2027-01-02T04:51:39.930009+00:00"
     },
     "https://www.ufca.edu.br/cursos/pos-graduacao/mestrado-e-doutorado/matematica": {
       "status": "possible",
@@ -5447,7 +5925,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:48.654905+00:00"
+      "last_checked": "2027-01-02T04:51:41.120077+00:00"
     },
     "https://www.ufca.edu.br/cursos/pos-graduacao/mestrado-e-doutorado/saude-da-familia": {
       "status": "possible",
@@ -5497,7 +5975,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:49.718508+00:00"
+      "last_checked": "2027-01-02T04:51:42.260362+00:00"
     },
     "https://www.ufca.edu.br/cursos/pos-graduacao/doutorado/biblioteconomia": {
       "status": "possible",
@@ -5547,7 +6025,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:50.882870+00:00"
+      "last_checked": "2027-01-02T04:51:43.454320+00:00"
     },
     "https://www.ufca.edu.br/cursos/pos-graduacao/doutorado/bioquimica-e-biologia-molecular": {
       "status": "possible",
@@ -5597,17 +6075,17 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:26:53.240098+00:00"
+      "last_checked": "2027-01-02T04:51:44.741906+00:00"
     },
     "https://www.ppgpdsa.uema.br/": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:27:22.244674+00:00"
+      "last_checked": "2027-01-02T04:52:13.710277+00:00"
     },
     "https://www.ppgeo.uema.br/": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:27:53.628213+00:00"
+      "last_checked": "2027-01-02T04:52:42.689885+00:00"
     },
     "https://recursosnaturais.ufcg.edu.br/": {
       "status": "likely_open",
@@ -5652,7 +6130,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:27:54.952611+00:00"
+      "last_checked": "2027-01-02T04:52:44.039570+00:00"
     },
     "https://uaema.ufcg.edu.br": {
       "status": "possible",
@@ -5702,12 +6180,12 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:27:57.447491+00:00"
+      "last_checked": "2027-01-02T04:52:46.671624+00:00"
     },
     "https://www.ppgea.ufcg.edu.br": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:28:26.709618+00:00"
+      "last_checked": "2027-01-02T04:53:16.087080+00:00"
     },
     "https://sites.google.com/setor.ufcg.edu.br/ppgcf/in%C3%ADcio": {
       "status": "possible",
@@ -5749,27 +6227,27 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:28:27.314131+00:00"
+      "last_checked": "2027-01-02T04:53:16.730036+00:00"
     },
     "https://w2.solucaoatrio.net.br/somos/upe-papgenf/index.php/pt/": {
       "status": "error",
       "error": "http_403",
-      "last_checked": "2027-01-01T05:28:27.780209+00:00"
+      "last_checked": "2027-01-02T04:53:17.219963+00:00"
     },
     "https://w2.solucaoatrio.net.br/somos/upe-hebiatria/index.php/pt/": {
       "status": "error",
       "error": "http_403",
-      "last_checked": "2027-01-01T05:28:28.122259+00:00"
+      "last_checked": "2027-01-02T04:53:17.565109+00:00"
     },
     "https://w2.solucaoatrio.net.br/somos/upe-ga-sds/index.php/pt/": {
       "status": "error",
       "error": "http_403",
-      "last_checked": "2027-01-01T05:28:28.465083+00:00"
+      "last_checked": "2027-01-02T04:53:17.918689+00:00"
     },
     "https://w2.solucaoatrio.net.br/somos/upe-ppgec/index.php/pt/": {
       "status": "error",
       "error": "http_403",
-      "last_checked": "2027-01-01T05:28:28.806108+00:00"
+      "last_checked": "2027-01-02T04:53:18.267418+00:00"
     },
     "https://pecpoli.com.br/": {
       "status": "likely_open",
@@ -5820,47 +6298,47 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:28:29.552356+00:00"
+      "last_checked": "2027-01-02T04:53:18.864954+00:00"
     },
     "https://www.ufpe.br/ppga": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:28:58.620107+00:00"
+      "last_checked": "2027-01-02T04:53:47.935505+00:00"
     },
     "https://www.ufpe.br/ppgci": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:29:27.652107+00:00"
+      "last_checked": "2027-01-02T04:54:16.995600+00:00"
     },
     "https://www.ufpe.br/ppgcf": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:29:56.348500+00:00"
+      "last_checked": "2027-01-02T04:54:45.588770+00:00"
     },
     "https://www.ufpe.br/ppgecon": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:30:24.923220+00:00"
+      "last_checked": "2027-01-02T04:55:14.650414+00:00"
     },
     "https://www.ufpe.br/ppgeduc": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:30:53.726210+00:00"
+      "last_checked": "2027-01-02T04:55:43.453248+00:00"
     },
     "https://www.ufpe.br/ppgecam": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:31:22.300975+00:00"
+      "last_checked": "2027-01-02T04:56:12.032846+00:00"
     },
     "https://www.ufpe.br/ppgepcaa": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:31:50.889047+00:00"
+      "last_checked": "2027-01-02T04:56:40.811773+00:00"
     },
     "https://www.ufpe.br/ppgmedtrop": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:32:19.931479+00:00"
+      "last_checked": "2027-01-02T04:57:09.630941+00:00"
     },
     "https://www.ppad.ufrpe.br": {
       "status": "likely_open",
@@ -5911,7 +6389,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:32:21.092267+00:00"
+      "last_checked": "2027-01-02T04:57:10.790152+00:00"
     },
     "https://pgmp.ufrpe.br/": {
       "status": "likely_open",
@@ -5962,7 +6440,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:32:26.233387+00:00"
+      "last_checked": "2027-01-02T04:57:15.985129+00:00"
     },
     "https://ww2.pgb.ufrpe.br/": {
       "status": "possible",
@@ -6004,7 +6482,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:32:36.429461+00:00"
+      "last_checked": "2027-01-02T04:57:29.388487+00:00"
     },
     "https://www.ppgbea.ufrpe.br/": {
       "status": "likely_open",
@@ -6055,9 +6533,14 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:32:37.718082+00:00"
+      "last_checked": "2027-01-02T04:57:39.393434+00:00"
     },
     "https://www.pgs.ufrpe.br/": {
+      "status": "error",
+      "error": "connection_error",
+      "last_checked": "2027-01-02T04:57:48.479287+00:00"
+    },
+    "https://www.ppgcf.ufrpe.br": {
       "status": "likely_open",
       "confidence": 0.6,
       "keywords_found": [
@@ -6067,13 +6550,13 @@
         "sele[cç][aã]o"
       ],
       "dates_found": [
-        "04/12/2026",
-        "10/12/2026",
-        "10/12/2026",
-        "10/12/2026",
-        "10/12/2026"
+        "09/09/2026",
+        "11/12/2026",
+        "11/12/2026",
+        "11/12/2026",
+        "16/12/2026"
       ],
-      "title": "Welcome to PGS | PGS",
+      "title": "Início | PPGCF",
       "metadata": {
         "applicationDeadline": {
           "value": null,
@@ -6081,9 +6564,9 @@
           "source": null
         },
         "startDate": {
-          "value": null,
-          "confidence": 0.0,
-          "source": null
+          "value": "primeiro semestre de 2027",
+          "confidence": 0.65,
+          "source": "((?:primeiro|1[°º]?)\\s+semestre\\s+(?:letivo\\s+)?de\\s+20\\d{2})"
         },
         "duration": {
           "value": null,
@@ -6106,12 +6589,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:32:48.609409+00:00"
-    },
-    "https://www.ppgcf.ufrpe.br": {
-      "status": "error",
-      "error": "connection_error",
-      "last_checked": "2027-01-01T05:32:58.929297+00:00"
+      "last_checked": "2027-01-02T04:57:53.910290+00:00"
     },
     "https://www.pgea.ufrpe.br": {
       "status": "likely_open",
@@ -6162,7 +6640,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:33:00.182119+00:00"
+      "last_checked": "2027-01-02T04:57:55.195458+00:00"
     },
     "https://www.ppengfis.ufrpe.br/": {
       "status": "likely_open",
@@ -6213,7 +6691,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:33:05.416479+00:00"
+      "last_checked": "2027-01-02T04:58:00.702223+00:00"
     },
     "https://www.ppge.ufrpe.br": {
       "status": "likely_open",
@@ -6264,7 +6742,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:33:07.216647+00:00"
+      "last_checked": "2027-01-02T04:58:02.457140+00:00"
     },
     "https://www.progel.ufrpe.br/": {
       "status": "likely_open",
@@ -6315,17 +6793,63 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:33:08.987543+00:00"
+      "last_checked": "2027-01-02T04:58:11.541599+00:00"
     },
     "https://www.ufrpe.br/ppeamb": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:33:10.105080+00:00"
+      "last_checked": "2027-01-02T04:58:21.234945+00:00"
     },
     "https://www.pgetno.ufrpe.br": {
-      "status": "error",
-      "error": "connection_error",
-      "last_checked": "2027-01-01T05:33:20.425208+00:00"
+      "status": "likely_open",
+      "confidence": 0.6,
+      "keywords_found": [
+        "editais?\\s+abertos?",
+        "processo\\s+seletivo",
+        "mestrado",
+        "doutorado"
+      ],
+      "dates_found": [
+        "30/08/2024",
+        "30/08/2024",
+        "21/12/2026",
+        "21/12/2026",
+        "21/12/2026"
+      ],
+      "title": "Welcome to PGETNO | PGETNO",
+      "metadata": {
+        "applicationDeadline": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "startDate": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "duration": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "campus": {
+          "value": "Ativo",
+          "confidence": 0.8,
+          "source": "c[âa]mpus\\s+([A-Z][a-zà-ù]+(?:\\s+[A-Z][a-zà-ù]+)*)\\s*[-–—]"
+        },
+        "languageRequirement": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "masterRequired": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        }
+      },
+      "last_checked": "2027-01-02T04:58:22.665497+00:00"
     },
     "https://www.ppgf.ufrpe.br/": {
       "status": "likely_open",
@@ -6376,7 +6900,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:33:25.635732+00:00"
+      "last_checked": "2027-01-02T04:58:28.472277+00:00"
     },
     "https://ww2.pgpv.ufrpe.br": {
       "status": "likely_open",
@@ -6427,7 +6951,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:33:35.532002+00:00"
+      "last_checked": "2027-01-02T04:58:30.186013+00:00"
     },
     "https://ww2.pgpa.ufrpe.br/": {
       "status": "likely_open",
@@ -6478,7 +7002,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:33:39.869384+00:00"
+      "last_checked": "2027-01-02T04:58:34.511812+00:00"
     },
     "https://portais.univasf.edu.br/ppgef": {
       "status": "possible",
@@ -6528,7 +7052,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:33:41.498376+00:00"
+      "last_checked": "2027-01-02T04:58:36.213019+00:00"
     },
     "https://ufpi.br/": {
       "status": "possible",
@@ -6578,7 +7102,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:33:44.034341+00:00"
+      "last_checked": "2027-01-02T04:58:38.888896+00:00"
     },
     "https://ufpi.br/floriano": {
       "status": "possible",
@@ -6628,7 +7152,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:33:45.158412+00:00"
+      "last_checked": "2027-01-02T04:58:39.995716+00:00"
     },
     "https://portal.uern.br/propeg/posensino/": {
       "status": "possible",
@@ -6672,7 +7196,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:33:49.366694+00:00"
+      "last_checked": "2027-01-02T04:58:45.114847+00:00"
     },
     "https://ppgca.ufersa.edu.br": {
       "status": "possible",
@@ -6716,7 +7240,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:33:50.550599+00:00"
+      "last_checked": "2027-01-02T04:58:46.318113+00:00"
     },
     "https://ppgfito.ufersa.edu.br/": {
       "status": "possible",
@@ -6766,7 +7290,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:33:51.644034+00:00"
+      "last_checked": "2027-01-02T04:58:47.556641+00:00"
     },
     "https://ppgats.ufersa.edu.br/": {
       "status": "possible",
@@ -6810,12 +7334,12 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:33:52.799101+00:00"
+      "last_checked": "2027-01-02T04:58:48.695239+00:00"
     },
     "https://www.ppgmsa.ufersa.edu.br": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:33:54.109091+00:00"
+      "last_checked": "2027-01-02T04:58:49.808593+00:00"
     },
     "https://ppgd.ufersa.edu.br/": {
       "status": "possible",
@@ -6859,27 +7383,27 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:33:55.217381+00:00"
+      "last_checked": "2027-01-02T04:58:50.925298+00:00"
     },
     "https://Doutorado em Agroquímica": {
       "status": "error",
       "error": "Failed to parse: Host 'Doutorado em Agroquímica' contains in",
-      "last_checked": "2027-01-01T05:33:55.518442+00:00"
+      "last_checked": "2027-01-02T04:58:51.226512+00:00"
     },
     "https://sistemas.ifgoiano.edu.br/sgcursos/index.php?id_curso=MTI=&p=pos-graduacao": {
       "status": "error",
       "error": "connection_error",
-      "last_checked": "2027-01-01T05:33:56.688853+00:00"
+      "last_checked": "2027-01-02T04:58:52.372237+00:00"
     },
     "https://sistemas.ifgoiano.edu.br/sgcursos/index.php?id_curso=Nw==&p=pos-graduacao": {
       "status": "error",
       "error": "connection_error",
-      "last_checked": "2027-01-01T05:33:57.397253+00:00"
+      "last_checked": "2027-01-02T04:58:53.087496+00:00"
     },
     "https://sistemas.ifgoiano.edu.br/sgcursos/index.php?id_curso=MTA=&p=pos-graduacao#": {
       "status": "error",
       "error": "connection_error",
-      "last_checked": "2027-01-01T05:33:58.086010+00:00"
+      "last_checked": "2027-01-02T04:58:53.802667+00:00"
     },
     "https://bioparasitohospedeiro.iptsp.ufg.br": {
       "status": "likely_open",
@@ -6930,7 +7454,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:00.076959+00:00"
+      "last_checked": "2027-01-02T04:58:55.892106+00:00"
     },
     "https://cienciassaude.medicina.ufg.br": {
       "status": "possible",
@@ -6980,12 +7504,12 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:02.049054+00:00"
+      "last_checked": "2027-01-02T04:58:57.546171+00:00"
     },
     "https://FE - PPGE": {
       "status": "error",
       "error": "Failed to parse: Host 'FE - PPGE' contains invalid character",
-      "last_checked": "2027-01-01T05:34:02.349978+00:00"
+      "last_checked": "2027-01-02T04:58:57.847276+00:00"
     },
     "https://pos.filosofia.ufg.br/": {
       "status": "possible",
@@ -7035,7 +7559,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:04.155468+00:00"
+      "last_checked": "2027-01-02T04:58:59.683685+00:00"
     },
     "https://posgraduacao.if.ufg.br/": {
       "status": "likely_open",
@@ -7080,7 +7604,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:05.563095+00:00"
+      "last_checked": "2027-01-02T04:59:01.355877+00:00"
     },
     "https://ppgmtsp.iptsp.ufg.br/": {
       "status": "possible",
@@ -7130,7 +7654,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:07.827596+00:00"
+      "last_checked": "2027-01-02T04:59:03.796594+00:00"
     },
     "https://ppgcc.inf.ufg.br/": {
       "status": "likely_open",
@@ -7181,7 +7705,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:09.594598+00:00"
+      "last_checked": "2027-01-02T04:59:05.499600+00:00"
     },
     "https://ppgcta.agro.ufg.br/": {
       "status": "likely_open",
@@ -7232,12 +7756,12 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:11.139563+00:00"
+      "last_checked": "2027-01-02T04:59:07.281976+00:00"
     },
     "https://ppgcom.fic@ufg.br/https://ppgcom.fic@ufg.br/": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:34:12.195586+00:00"
+      "last_checked": "2027-01-02T04:59:08.354619+00:00"
     },
     "https://ppgdr.face.ufg.br/": {
       "status": "possible",
@@ -7287,7 +7811,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:13.662385+00:00"
+      "last_checked": "2027-01-02T04:59:09.963243+00:00"
     },
     "https://ppgda.direito.ufg.br/": {
       "status": "possible",
@@ -7337,7 +7861,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:15.600554+00:00"
+      "last_checked": "2027-01-02T04:59:11.763158+00:00"
     },
     "https://pos.direitoshumanos.ufg.br/": {
       "status": "possible",
@@ -7387,7 +7911,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:17.365849+00:00"
+      "last_checked": "2027-01-02T04:59:13.346380+00:00"
     },
     "https://ppgecon.face.ufg.br/": {
       "status": "possible",
@@ -7437,7 +7961,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:18.758691+00:00"
+      "last_checked": "2027-01-02T04:59:14.843628+00:00"
     },
     "https://ppgenfs.fen.ufg.br/": {
       "status": "possible",
@@ -7487,7 +8011,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:20.868318+00:00"
+      "last_checked": "2027-01-02T04:59:16.996584+00:00"
     },
     "https://ppgeas.eeca.ufg.br/": {
       "status": "possible",
@@ -7537,7 +8061,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:22.428637+00:00"
+      "last_checked": "2027-01-02T04:59:18.545276+00:00"
     },
     "https://pos.historia.ufg.br/": {
       "status": "possible",
@@ -7587,7 +8111,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:24.404225+00:00"
+      "last_checked": "2027-01-02T04:59:20.392240+00:00"
     },
     "https://ppgnut.fanut.ufg.br/": {
       "status": "possible",
@@ -7637,7 +8161,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:26.466539+00:00"
+      "last_checked": "2027-01-02T04:59:22.089978+00:00"
     },
     "https://posgraduacao.odonto.ufg.br/": {
       "status": "possible",
@@ -7687,7 +8211,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:28.141778+00:00"
+      "last_checked": "2027-01-02T04:59:23.909429+00:00"
     },
     "https://projetoecidade.fav.ufg.br/": {
       "status": "possible",
@@ -7737,7 +8261,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:29.762921+00:00"
+      "last_checked": "2027-01-02T04:59:25.612268+00:00"
     },
     "https://ppgea.fct.ufg.br": {
       "status": "possible",
@@ -7783,7 +8307,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:30.990808+00:00"
+      "last_checked": "2027-01-02T04:59:26.951982+00:00"
     },
     "https://ppgif.farmacia.ufg.br": {
       "status": "possible",
@@ -7833,7 +8357,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:32.590556+00:00"
+      "last_checked": "2027-01-02T04:59:28.529541+00:00"
     },
     "https://ppgci.fic.ufg.br": {
       "status": "possible",
@@ -7882,7 +8406,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:33.786506+00:00"
+      "last_checked": "2027-01-02T04:59:29.650059+00:00"
     },
     "https://ppggeo.ufj.edu.br/": {
       "status": "likely_open",
@@ -7927,7 +8451,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:35.679803+00:00"
+      "last_checked": "2027-01-02T04:59:31.719908+00:00"
     },
     "https://ppgquimica.jatai.ufg.br": {
       "status": "likely_open",
@@ -7972,7 +8496,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:37.678590+00:00"
+      "last_checked": "2027-01-02T04:59:33.297638+00:00"
     },
     "http://www.ueg.br/iacas/ppgea": {
       "status": "possible",
@@ -8022,7 +8546,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:40.951621+00:00"
+      "last_checked": "2027-01-02T04:59:36.310608+00:00"
     },
     "http://www.ueg.br/iacas/ppgpv": {
       "status": "possible",
@@ -8072,7 +8596,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:42.034966+00:00"
+      "last_checked": "2027-01-02T04:59:37.408443+00:00"
     },
     "http://www.ueg.br/ppgas": {
       "status": "likely_open",
@@ -8123,7 +8647,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:43.282404+00:00"
+      "last_checked": "2027-01-02T04:59:38.709476+00:00"
     },
     "http://www.ueg.br/ppget": {
       "status": "possible",
@@ -8173,7 +8697,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:44.729699+00:00"
+      "last_checked": "2027-01-02T04:59:40.179791+00:00"
     },
     "http://www.ueg.br/iact/ppgq/mestrado": {
       "status": "likely_open",
@@ -8224,7 +8748,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:45.841947+00:00"
+      "last_checked": "2027-01-02T04:59:41.328221+00:00"
     },
     "http://www.ueg.br/prp/ppge": {
       "status": "possible",
@@ -8274,7 +8798,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:46.996817+00:00"
+      "last_checked": "2027-01-02T04:59:42.575117+00:00"
     },
     "http://www.ueg.br/iael/ppgielt": {
       "status": "possible",
@@ -8324,7 +8848,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:48.134051+00:00"
+      "last_checked": "2027-01-02T04:59:43.778604+00:00"
     },
     "http://www.ueg.br/iael/ppgeo": {
       "status": "likely_open",
@@ -8376,7 +8900,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:49.265304+00:00"
+      "last_checked": "2027-01-02T04:59:44.937792+00:00"
     },
     "http://www.ueg.br/iael/ppghis": {
       "status": "possible",
@@ -8426,7 +8950,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:50.436488+00:00"
+      "last_checked": "2027-01-02T04:59:46.064035+00:00"
     },
     "https://ppgnh.unb.br/": {
       "status": "possible",
@@ -8470,7 +8994,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:52.189377+00:00"
+      "last_checked": "2027-01-02T04:59:48.213620+00:00"
     },
     "https://pgla.unb.br/": {
       "status": "possible",
@@ -8514,7 +9038,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:54.895636+00:00"
+      "last_checked": "2027-01-02T04:59:50.111518+00:00"
     },
     "https://psto.unb.br/": {
       "status": "possible",
@@ -8564,7 +9088,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:56.668302+00:00"
+      "last_checked": "2027-01-02T04:59:52.343080+00:00"
     },
     "https://cds.unb.br/": {
       "status": "possible",
@@ -8608,7 +9132,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:34:58.748852+00:00"
+      "last_checked": "2027-01-02T04:59:54.424800+00:00"
     },
     "https://www.ppgav.unb.br/": {
       "status": "possible",
@@ -8655,17 +9179,17 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:35:01.876707+00:00"
+      "last_checked": "2027-01-02T04:59:57.447889+00:00"
     },
     "https://fcts.unb.br/ppgasfar": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:35:04.016061+00:00"
+      "last_checked": "2027-01-02T04:59:59.190639+00:00"
     },
     "https://fs.unb.br/pos-graduacao/bioetica": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:35:05.417376+00:00"
+      "last_checked": "2027-01-02T05:00:01.088357+00:00"
     },
     "http://ppgca.unb.br": {
       "status": "possible",
@@ -8709,7 +9233,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:35:08.437490+00:00"
+      "last_checked": "2027-01-02T05:00:03.719598+00:00"
     },
     "https://ppgbiomol.com.br": {
       "status": "possible",
@@ -8753,7 +9277,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:35:10.315017+00:00"
+      "last_checked": "2027-01-02T05:00:05.850259+00:00"
     },
     "http://ppgcont.unb.br": {
       "status": "possible",
@@ -8797,7 +9321,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:35:12.349307+00:00"
+      "last_checked": "2027-01-02T05:00:09.052918+00:00"
     },
     "http://ppgcf.unb.br": {
       "status": "possible",
@@ -8841,7 +9365,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:35:14.611002+00:00"
+      "last_checked": "2027-01-02T05:00:11.432245+00:00"
     },
     "http://ppgcom.fac.unb.br": {
       "status": "possible",
@@ -8885,7 +9409,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:35:16.418638+00:00"
+      "last_checked": "2027-01-02T05:00:13.717263+00:00"
     },
     "https://ppgdsci.unb.br": {
       "status": "likely_open",
@@ -8936,17 +9460,17 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:35:17.514476+00:00"
+      "last_checked": "2027-01-02T05:00:17.407233+00:00"
     },
     "https://ppgeco.unb.br": {
       "status": "error",
       "error": "connection_error",
-      "last_checked": "2027-01-01T05:35:18.540093+00:00"
+      "last_checked": "2027-01-02T05:00:18.013110+00:00"
     },
     "https://fs.unb.br/pos-graduacao/pos-enfermagem": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:35:19.649081+00:00"
+      "last_checked": "2027-01-02T05:00:18.839539+00:00"
     },
     "http://ppggag.unb.br": {
       "status": "likely_open",
@@ -8991,7 +9515,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:35:22.225611+00:00"
+      "last_checked": "2027-01-02T05:00:21.401916+00:00"
     },
     "http://ppggipp.unb.br": {
       "status": "possible",
@@ -9034,7 +9558,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:35:23.733695+00:00"
+      "last_checked": "2027-01-02T05:00:25.157350+00:00"
     },
     "http://ppgi.unb.br": {
       "status": "likely_open",
@@ -9085,7 +9609,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:35:25.482466+00:00"
+      "last_checked": "2027-01-02T05:00:29.250290+00:00"
     },
     "https://mat.unb.br/index.php/ensino/pos-graduacao/ppgmat-mestrado-e-doutorado": {
       "status": "possible",
@@ -9129,22 +9653,22 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:35:28.044913+00:00"
+      "last_checked": "2027-01-02T05:00:31.632589+00:00"
     },
     "https://ppgmader.unb.br/index.php/pt": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:35:30.365656+00:00"
+      "last_checked": "2027-01-02T05:00:33.649748+00:00"
     },
     "https://fs.unb.br/pos-graduacao/nutricao-humana": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:35:31.210102+00:00"
+      "last_checked": "2027-01-02T05:00:34.459916+00:00"
     },
     "https://fs.unb.br/pos-graduacao/pos-odontologia": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:35:32.053987+00:00"
+      "last_checked": "2027-01-02T05:00:35.244480+00:00"
     },
     "http://ppgppij.unb.br": {
       "status": "possible",
@@ -9188,12 +9712,12 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:35:34.451090+00:00"
+      "last_checked": "2027-01-02T05:00:37.786052+00:00"
     },
     "https://www.exatas.unb.br/index.php/pt/nossos-cursos/pos-graduacao/profmat": {
       "status": "error",
       "error": "connection_error",
-      "last_checked": "2027-01-01T05:35:35.050222+00:00"
+      "last_checked": "2027-01-02T05:00:38.643876+00:00"
     },
     "https://ppgsol.unb.br": {
       "status": "possible",
@@ -9237,7 +9761,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:35:37.446475+00:00"
+      "last_checked": "2027-01-02T05:00:44.142145+00:00"
     },
     "https://caceres.unemat.br/faculdades/fach/stricto/ppggeo/": {
       "status": "possible",
@@ -9281,7 +9805,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:35:38.932365+00:00"
+      "last_checked": "2027-01-02T05:00:45.647358+00:00"
     },
     "https://tangaradaserra.unemat.br/faculdades/facabes/stricto/ppgasp/": {
       "status": "possible",
@@ -9325,7 +9849,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:35:40.385587+00:00"
+      "last_checked": "2027-01-02T05:00:47.104684+00:00"
     },
     "https://caceres.unemat.br/faculdades/facab/stricto/ppgca": {
       "status": "possible",
@@ -9369,7 +9893,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:35:41.351467+00:00"
+      "last_checked": "2027-01-02T05:00:48.135085+00:00"
     },
     "https://caceres.unemat.br/faculdades/facel/stricto/ppgedu/": {
       "status": "possible",
@@ -9413,47 +9937,47 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:35:42.347049+00:00"
+      "last_checked": "2027-01-02T05:00:49.134381+00:00"
     },
     "https://www.ufmt.br/curso/ppgas": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:36:11.717709+00:00"
+      "last_checked": "2027-01-02T05:01:18.604744+00:00"
     },
     "https://www.ufmt.br/curso/ppgel": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:36:40.777761+00:00"
+      "last_checked": "2027-01-02T05:01:47.819309+00:00"
     },
     "https://pgfa.ufmt.br": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:37:10.056085+00:00"
+      "last_checked": "2027-01-02T05:02:17.219036+00:00"
     },
     "https://www.ufmt.br/curso/ppgec": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:37:39.090750+00:00"
+      "last_checked": "2027-01-02T05:02:46.147632+00:00"
     },
     "https://www.ufmt.br/curso/ppgcfa": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:38:07.903792+00:00"
+      "last_checked": "2027-01-02T05:03:15.338961+00:00"
     },
     "https://ufmt.br/curso/ppgd/pagina/institucional/4111": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:38:36.883202+00:00"
+      "last_checked": "2027-01-02T05:03:44.589275+00:00"
     },
     "https://ppge.ufmt.br/": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:39:05.885203+00:00"
+      "last_checked": "2027-01-02T05:04:13.856110+00:00"
     },
     "https://ppgeel.ufmt.br/": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:39:34.970686+00:00"
+      "last_checked": "2027-01-02T05:04:43.019646+00:00"
     },
     "https://ppgfil.org/": {
       "status": "possible",
@@ -9497,17 +10021,17 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:39:35.455351+00:00"
+      "last_checked": "2027-01-02T05:04:43.454232+00:00"
     },
     "https://ufmt.br/curso/geografiacba": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:40:04.167633+00:00"
+      "last_checked": "2027-01-02T05:05:12.315235+00:00"
     },
     "https://www.ufmt.br/curso/ppgs": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:40:33.201570+00:00"
+      "last_checked": "2027-01-02T05:05:41.563306+00:00"
     },
     "https://www.uems.br/ppg/ppgdrs": {
       "status": "possible",
@@ -9551,7 +10075,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:40:35.470455+00:00"
+      "last_checked": "2027-01-02T05:05:44.121583+00:00"
     },
     "https://www.uems.br/ppg/ppges": {
       "status": "possible",
@@ -9595,7 +10119,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:40:37.096314+00:00"
+      "last_checked": "2027-01-02T05:05:45.401626+00:00"
     },
     "https://www.uems.br/ppg/pgedu": {
       "status": "possible",
@@ -9639,51 +10163,12 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:40:38.732503+00:00"
+      "last_checked": "2027-01-02T05:05:47.066526+00:00"
     },
     "https://www.uems.br/ppg/pgbsa": {
-      "status": "possible",
-      "confidence": 0.4,
-      "keywords_found": [
-        "processo\\s+seletivo",
-        "sele[cç][aã]o",
-        "mestrado"
-      ],
-      "dates_found": [],
-      "title": "UEMS:\n        Paginas",
-      "metadata": {
-        "applicationDeadline": {
-          "value": null,
-          "confidence": 0.0,
-          "source": null
-        },
-        "startDate": {
-          "value": null,
-          "confidence": 0.0,
-          "source": null
-        },
-        "duration": {
-          "value": null,
-          "confidence": 0.0,
-          "source": null
-        },
-        "campus": {
-          "value": null,
-          "confidence": 0.0,
-          "source": null
-        },
-        "languageRequirement": {
-          "value": null,
-          "confidence": 0.0,
-          "source": null
-        },
-        "masterRequired": {
-          "value": null,
-          "confidence": 0.0,
-          "source": null
-        }
-      },
-      "last_checked": "2027-01-01T05:40:39.945269+00:00"
+      "status": "error",
+      "error": "http_500",
+      "last_checked": "2027-01-02T05:05:48.054342+00:00"
     },
     "https://portal.ufgd.edu.br/pos-graduacao/mestrado-doutorado-agronomia/index": {
       "status": "possible",
@@ -9733,7 +10218,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:40:41.934628+00:00"
+      "last_checked": "2027-01-02T05:05:49.947489+00:00"
     },
     "https://portal.ufgd.edu.br/pos-graduacao/mestrado-fronteiras/index": {
       "status": "likely_open",
@@ -9784,7 +10269,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:40:43.149578+00:00"
+      "last_checked": "2027-01-02T05:05:51.045743+00:00"
     },
     "https://www.utfpr.edu.br/cursos/programas-de-pos-graduacao/ppgqb-td": {
       "status": "possible",
@@ -9828,7 +10313,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:40:45.798648+00:00"
+      "last_checked": "2027-01-02T05:05:54.704231+00:00"
     },
     "https://www.utfpr.edu.br/cursos/programas-de-pos-graduacao/ppgbiotec-multi": {
       "status": "possible",
@@ -9872,7 +10357,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:40:47.254233+00:00"
+      "last_checked": "2027-01-02T05:05:56.176061+00:00"
     },
     "https://www.utfpr.edu.br/cursos/programas-de-pos-graduacao/ppz": {
       "status": "possible",
@@ -9922,7 +10407,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:40:48.592536+00:00"
+      "last_checked": "2027-01-02T05:05:57.713475+00:00"
     },
     "https://www.utfpr.edu.br/cursos/programas-de-pos-graduacao/ppgdr-pb": {
       "status": "possible",
@@ -9966,7 +10451,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:40:50.103919+00:00"
+      "last_checked": "2027-01-02T05:05:59.278885+00:00"
     },
     "https://ppgea.ld.utfpr.edu.br/": {
       "status": "possible",
@@ -10016,7 +10501,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:40:52.771609+00:00"
+      "last_checked": "2027-01-02T05:06:02.120530+00:00"
     },
     "https://www.utfpr.edu.br/cursos/programas-de-pos-graduacao/ppgep-pg": {
       "status": "possible",
@@ -10060,7 +10545,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:40:54.310278+00:00"
+      "last_checked": "2027-01-02T05:06:14.844239+00:00"
     },
     "https://www.utfpr.edu.br/cursos/programas-de-pos-graduacao/ppgtca-md": {
       "status": "possible",
@@ -10104,7 +10589,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:40:56.282421+00:00"
+      "last_checked": "2027-01-02T05:06:26.758362+00:00"
     },
     "https://www.utfpr.edu.br/cursos/programas-de-pos-graduacao/ppgsis-dv": {
       "status": "possible",
@@ -10148,7 +10633,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:41:08.048128+00:00"
+      "last_checked": "2027-01-02T05:06:29.211630+00:00"
     },
     "https://www.utfpr.edu.br/cursos/programas-de-pos-graduacao/cpgei-ct": {
       "status": "possible",
@@ -10192,12 +10677,12 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:41:10.324272+00:00"
+      "last_checked": "2027-01-02T05:06:30.835635+00:00"
     },
     "https://Programa de Pós-Graduação em Ciência e Tecnologia Ambiental (PPGCTA-CT)": {
       "status": "error",
       "error": "Failed to parse: Host 'Programa de Pós-Graduação em Ciência ",
-      "last_checked": "2027-01-01T05:41:10.625524+00:00"
+      "last_checked": "2027-01-02T05:06:31.137041+00:00"
     },
     "http://www.ppgep.ufpr.br": {
       "status": "possible",
@@ -10247,7 +10732,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:41:15.437727+00:00"
+      "last_checked": "2027-01-02T05:06:36.736914+00:00"
     },
     "http://www.ppggi.ufpr.br": {
       "status": "possible",
@@ -10291,7 +10776,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:41:18.473099+00:00"
+      "last_checked": "2027-01-02T05:06:41.756517+00:00"
     },
     "https://www.ppgdts.ufpr.br": {
       "status": "possible",
@@ -10335,7 +10820,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:41:23.425523+00:00"
+      "last_checked": "2027-01-02T05:06:45.811892+00:00"
     },
     "http://www.prppg.ufpr.br/site/ppgebb/": {
       "status": "possible",
@@ -10379,7 +10864,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:41:26.431191+00:00"
+      "last_checked": "2027-01-02T05:06:48.253950+00:00"
     },
     "http://www.prppg.ufpr.br/site/ppgppu/": {
       "status": "possible",
@@ -10423,7 +10908,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:41:29.695888+00:00"
+      "last_checked": "2027-01-02T05:06:50.233157+00:00"
     },
     "http://www.prppg.ufpr.br/site/ppgcontabilidade/": {
       "status": "possible",
@@ -10467,7 +10952,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:41:31.726392+00:00"
+      "last_checked": "2027-01-02T05:06:52.222033+00:00"
     },
     "http://www.prppg.ufpr.br/site/posalim/": {
       "status": "possible",
@@ -10517,7 +11002,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:41:35.751822+00:00"
+      "last_checked": "2027-01-02T05:06:54.310252+00:00"
     },
     "https://pos.uel.br/meel/": {
       "status": "possible",
@@ -10561,7 +11046,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:41:37.350094+00:00"
+      "last_checked": "2027-01-02T05:06:55.972958+00:00"
     },
     "https://pos.uel.br/fisica/": {
       "status": "likely_open",
@@ -10606,7 +11091,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:41:38.104069+00:00"
+      "last_checked": "2027-01-02T05:06:56.732895+00:00"
     },
     "https://www.ppedu.uel.br/pt/": {
       "status": "likely_open",
@@ -10651,7 +11136,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:41:39.513755+00:00"
+      "last_checked": "2027-01-02T05:06:58.206835+00:00"
     },
     "https://pos.uel.br/patologiaexperimental/": {
       "status": "possible",
@@ -10695,7 +11180,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:41:40.258505+00:00"
+      "last_checked": "2027-01-02T05:06:59.001013+00:00"
     },
     "https://pos.uel.br/cienciasdasaude/": {
       "status": "possible",
@@ -10739,7 +11224,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:41:40.816226+00:00"
+      "last_checked": "2027-01-02T05:06:59.568996+00:00"
     },
     "https://ppgeca.furg.br/": {
       "status": "possible",
@@ -10789,7 +11274,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:41:42.580654+00:00"
+      "last_checked": "2027-01-02T05:07:01.639469+00:00"
     },
     "https://ppgcomp.furg.br/": {
       "status": "possible",
@@ -10839,7 +11324,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:41:45.153603+00:00"
+      "last_checked": "2027-01-02T05:07:03.646049+00:00"
     },
     "https://ppgletras.furg.br/": {
       "status": "possible",
@@ -10882,7 +11367,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:41:46.400263+00:00"
+      "last_checked": "2027-01-02T05:07:05.147098+00:00"
     },
     "https://ppgbac.furg.br/": {
       "status": "possible",
@@ -10932,7 +11417,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:41:47.815771+00:00"
+      "last_checked": "2027-01-02T05:07:06.856715+00:00"
     },
     "https://ppgqta.furg.br/": {
       "status": "possible",
@@ -10976,7 +11461,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:41:49.839767+00:00"
+      "last_checked": "2027-01-02T05:07:08.326748+00:00"
     },
     "https://ppgcs.furg.br/": {
       "status": "possible",
@@ -11024,7 +11509,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:41:51.252133+00:00"
+      "last_checked": "2027-01-02T05:07:10.074122+00:00"
     },
     "https://ppgaquicultura.furg.br/": {
       "status": "possible",
@@ -11074,7 +11559,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:41:52.998686+00:00"
+      "last_checked": "2027-01-02T05:07:11.666438+00:00"
     },
     "https://ppgdjs.furg.br/": {
       "status": "possible",
@@ -11123,7 +11608,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:41:54.716373+00:00"
+      "last_checked": "2027-01-02T05:07:12.977523+00:00"
     },
     "https://ppgcf.furg.br/": {
       "status": "possible",
@@ -11167,7 +11652,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:41:56.094076+00:00"
+      "last_checked": "2027-01-02T05:07:14.931979+00:00"
     },
     "https://wp.ufpel.edu.br/ppgdtsa/": {
       "status": "likely_open",
@@ -11218,7 +11703,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:41:59.472015+00:00"
+      "last_checked": "2027-01-02T05:07:18.261166+00:00"
     },
     "https://wp.ufpel.edu.br/ppgcem/": {
       "status": "possible",
@@ -11264,7 +11749,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:00.985598+00:00"
+      "last_checked": "2027-01-02T05:07:19.642120+00:00"
     },
     "https://wp.ufpel.edu.br/ppgeo/": {
       "status": "possible",
@@ -11308,7 +11793,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:01.799252+00:00"
+      "last_checked": "2027-01-02T05:07:20.515244+00:00"
     },
     "https://wp.ufpel.edu.br/ppgveterinaria/": {
       "status": "possible",
@@ -11352,7 +11837,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:02.670524+00:00"
+      "last_checked": "2027-01-02T05:07:21.423052+00:00"
     },
     "https://wp.ufpel.edu.br/pgfisica/": {
       "status": "possible",
@@ -11402,7 +11887,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:03.654031+00:00"
+      "last_checked": "2027-01-02T05:07:22.332814+00:00"
     },
     "https://wp.ufpel.edu.br/ppga/": {
       "status": "possible",
@@ -11452,7 +11937,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:04.520371+00:00"
+      "last_checked": "2027-01-02T05:07:23.203090+00:00"
     },
     "https://wp.ufpel.edu.br/ppgemat": {
       "status": "likely_open",
@@ -11497,7 +11982,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:06.385070+00:00"
+      "last_checked": "2027-01-02T05:07:25.456322+00:00"
     },
     "https://wp.ufpel.edu.br/ppgl": {
       "status": "possible",
@@ -11541,7 +12026,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:07.713619+00:00"
+      "last_checked": "2027-01-02T05:07:26.720502+00:00"
     },
     "https://ufcspa.edu.br/vida-academica/pos-graduacao/mestrado-e-doutorado/ciencias-da-reabilitacao": {
       "status": "possible",
@@ -11585,7 +12070,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:09.814022+00:00"
+      "last_checked": "2027-01-02T05:07:28.907044+00:00"
     },
     "https://ufcspa.edu.br/vida-academica/pos-graduacao/mestrado-e-doutorado/ciencias-da-saude": {
       "status": "possible",
@@ -11629,7 +12114,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:11.003518+00:00"
+      "last_checked": "2027-01-02T05:07:30.124884+00:00"
     },
     "https://ufcspa.edu.br/vida-academica/pos-graduacao/mestrado-e-doutorado/hepatologia": {
       "status": "possible",
@@ -11673,7 +12158,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:12.210608+00:00"
+      "last_checked": "2027-01-02T05:07:31.363256+00:00"
     },
     "https://ufcspa.edu.br/vida-academica/pos-graduacao/mestrado-e-doutorado/patologia": {
       "status": "possible",
@@ -11717,7 +12202,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:13.403535+00:00"
+      "last_checked": "2027-01-02T05:07:32.358340+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgd": {
       "status": "possible",
@@ -11767,7 +12252,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:16.037635+00:00"
+      "last_checked": "2027-01-02T05:07:36.432102+00:00"
     },
     "https://www.ufsm.br/ppgdch": {
       "status": "possible",
@@ -11817,7 +12302,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:18.170266+00:00"
+      "last_checked": "2027-01-02T05:07:40.997827+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgep": {
       "status": "possible",
@@ -11867,7 +12352,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:18.846371+00:00"
+      "last_checked": "2027-01-02T05:07:42.244142+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/palmeira-das-missoes/ppgagr": {
       "status": "possible",
@@ -11917,7 +12402,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:20.786394+00:00"
+      "last_checked": "2027-01-02T05:07:45.693243+00:00"
     },
     "https://www.ufsm.br/": {
       "status": "possible",
@@ -11967,7 +12452,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:21.582791+00:00"
+      "last_checked": "2027-01-02T05:07:46.466172+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgco": {
       "status": "likely_open",
@@ -12018,7 +12503,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:23.519148+00:00"
+      "last_checked": "2027-01-02T05:07:49.859641+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppge": {
       "status": "possible",
@@ -12068,7 +12553,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:25.327780+00:00"
+      "last_checked": "2027-01-02T05:07:56.208245+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgri": {
       "status": "possible",
@@ -12118,7 +12603,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:26.916789+00:00"
+      "last_checked": "2027-01-02T05:08:00.131365+00:00"
     },
     "https://www.ufsm.br/ppged": {
       "status": "possible",
@@ -12168,7 +12653,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:28.876410+00:00"
+      "last_checked": "2027-01-02T05:08:02.802544+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgacc": {
       "status": "possible",
@@ -12218,7 +12703,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:30.796542+00:00"
+      "last_checked": "2027-01-02T05:08:07.736481+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgapublica": {
       "status": "possible",
@@ -12268,7 +12753,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:33.421381+00:00"
+      "last_checked": "2027-01-02T05:08:12.623073+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgap": {
       "status": "possible",
@@ -12318,7 +12803,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:35.125334+00:00"
+      "last_checked": "2027-01-02T05:08:14.865366+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgagrobio": {
       "status": "possible",
@@ -12368,7 +12853,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:38.401591+00:00"
+      "last_checked": "2027-01-02T05:08:18.229504+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgagro": {
       "status": "possible",
@@ -12418,7 +12903,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:40.619010+00:00"
+      "last_checked": "2027-01-02T05:08:21.862769+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgaup": {
       "status": "possible",
@@ -12468,7 +12953,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:42.823241+00:00"
+      "last_checked": "2027-01-02T05:08:22.558716+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgart": {
       "status": "possible",
@@ -12512,7 +12997,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:44.839731+00:00"
+      "last_checked": "2027-01-02T05:08:24.085847+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/pgac": {
       "status": "possible",
@@ -12562,7 +13047,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:48.073264+00:00"
+      "last_checked": "2027-01-02T05:08:27.214512+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgba": {
       "status": "possible",
@@ -12612,7 +13097,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:49.326667+00:00"
+      "last_checked": "2027-01-02T05:08:28.646054+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgcc": {
       "status": "possible",
@@ -12662,7 +13147,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:51.444187+00:00"
+      "last_checked": "2027-01-02T05:08:33.538905+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgcs": {
       "status": "possible",
@@ -12712,7 +13197,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:52.145236+00:00"
+      "last_checked": "2027-01-02T05:08:38.689551+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgcta": {
       "status": "possible",
@@ -12762,7 +13247,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:54.596117+00:00"
+      "last_checked": "2027-01-02T05:08:42.175441+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgbtox": {
       "status": "possible",
@@ -12812,7 +13297,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:56.471624+00:00"
+      "last_checked": "2027-01-02T05:08:46.732661+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/pgfarmacologia": {
       "status": "possible",
@@ -12862,7 +13347,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:58.527844+00:00"
+      "last_checked": "2027-01-02T05:08:52.561068+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgcf": {
       "status": "possible",
@@ -12912,7 +13397,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:42:59.929498+00:00"
+      "last_checked": "2027-01-02T05:08:54.237442+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgcsociais": {
       "status": "possible",
@@ -12962,7 +13447,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:01.644747+00:00"
+      "last_checked": "2027-01-02T05:08:58.203536+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/mpcs": {
       "status": "likely_open",
@@ -13013,7 +13498,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:02.344141+00:00"
+      "last_checked": "2027-01-02T05:09:00.548460+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgcmr": {
       "status": "possible",
@@ -13057,7 +13542,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:03.867796+00:00"
+      "last_checked": "2027-01-02T05:09:01.243461+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/poscom": {
       "status": "possible",
@@ -13107,7 +13592,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:05.881300+00:00"
+      "last_checked": "2027-01-02T05:09:03.448866+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgdch": {
       "status": "possible",
@@ -13157,7 +13642,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:06.552370+00:00"
+      "last_checked": "2027-01-02T05:09:04.167998+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppged": {
       "status": "possible",
@@ -13207,7 +13692,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:07.236078+00:00"
+      "last_checked": "2027-01-02T05:09:05.004427+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgemef": {
       "status": "possible",
@@ -13257,7 +13742,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:08.920688+00:00"
+      "last_checked": "2027-01-02T05:09:05.672108+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgept": {
       "status": "possible",
@@ -13307,7 +13792,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:11.904654+00:00"
+      "last_checked": "2027-01-02T05:09:07.385093+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/pgeec": {
       "status": "possible",
@@ -13357,7 +13842,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:15.137265+00:00"
+      "last_checked": "2027-01-02T05:09:11.718689+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgenf": {
       "status": "possible",
@@ -13407,7 +13892,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:15.815180+00:00"
+      "last_checked": "2027-01-02T05:09:15.032287+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgea": {
       "status": "possible",
@@ -13457,7 +13942,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:17.601259+00:00"
+      "last_checked": "2027-01-02T05:09:17.247792+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgeamb": {
       "status": "possible",
@@ -13507,7 +13992,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:19.231164+00:00"
+      "last_checked": "2027-01-02T05:09:20.245693+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgec": {
       "status": "possible",
@@ -13557,7 +14042,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:21.103427+00:00"
+      "last_checked": "2027-01-02T05:09:22.013394+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgecam": {
       "status": "possible",
@@ -13607,7 +14092,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:22.693318+00:00"
+      "last_checked": "2027-01-02T05:09:24.222778+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgee": {
       "status": "likely_open",
@@ -13659,7 +14144,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:24.619684+00:00"
+      "last_checked": "2027-01-02T05:09:26.110432+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgef": {
       "status": "likely_open",
@@ -13710,7 +14195,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:26.149914+00:00"
+      "last_checked": "2027-01-02T05:09:28.494749+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/pgmec": {
       "status": "possible",
@@ -13760,7 +14245,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:26.827769+00:00"
+      "last_checked": "2027-01-02T05:09:35.146555+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgeq": {
       "status": "possible",
@@ -13810,7 +14295,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:28.814143+00:00"
+      "last_checked": "2027-01-02T05:09:37.094344+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/profhistoria": {
       "status": "possible",
@@ -13860,7 +14345,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:30.650295+00:00"
+      "last_checked": "2027-01-02T05:09:39.164748+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgexr": {
       "status": "possible",
@@ -13910,7 +14395,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:31.375750+00:00"
+      "last_checked": "2027-01-02T05:09:39.852257+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgf": {
       "status": "possible",
@@ -13960,7 +14445,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:33.594375+00:00"
+      "last_checked": "2027-01-02T05:09:46.198140+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/pgfisica": {
       "status": "possible",
@@ -14010,7 +14495,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:37.088761+00:00"
+      "last_checked": "2027-01-02T05:09:49.278313+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppggeo": {
       "status": "possible",
@@ -14060,7 +14545,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:38.695944+00:00"
+      "last_checked": "2027-01-02T05:09:51.212744+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgeronto": {
       "status": "possible",
@@ -14110,7 +14595,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:40.152156+00:00"
+      "last_checked": "2027-01-02T05:09:52.792843+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgop": {
       "status": "possible",
@@ -14160,7 +14645,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:42.081363+00:00"
+      "last_checked": "2027-01-02T05:09:56.507356+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgh": {
       "status": "possible",
@@ -14210,7 +14695,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:43.911715+00:00"
+      "last_checked": "2027-01-02T05:09:59.014989+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgletras": {
       "status": "possible",
@@ -14254,7 +14739,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:45.841239+00:00"
+      "last_checked": "2027-01-02T05:10:00.006925+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgmat": {
       "status": "possible",
@@ -14304,7 +14789,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:46.499269+00:00"
+      "last_checked": "2027-01-02T05:10:00.812654+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgmv": {
       "status": "likely_open",
@@ -14355,7 +14840,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:47.961519+00:00"
+      "last_checked": "2027-01-02T05:10:02.595069+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgmet": {
       "status": "possible",
@@ -14405,7 +14890,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:51.056959+00:00"
+      "last_checked": "2027-01-02T05:10:05.782138+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgpc": {
       "status": "possible",
@@ -14455,7 +14940,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:51.743469+00:00"
+      "last_checked": "2027-01-02T05:10:09.293102+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/pppg": {
       "status": "possible",
@@ -14505,7 +14990,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:53.581075+00:00"
+      "last_checked": "2027-01-02T05:10:12.419351+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgp": {
       "status": "possible",
@@ -14549,7 +15034,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:55.606477+00:00"
+      "last_checked": "2027-01-02T05:10:13.998662+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgq": {
       "status": "possible",
@@ -14599,7 +15084,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:57.415559+00:00"
+      "last_checked": "2027-01-02T05:10:17.245925+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgsc": {
       "status": "possible",
@@ -14649,7 +15134,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:43:58.702554+00:00"
+      "last_checked": "2027-01-02T05:10:20.748116+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgsspp": {
       "status": "possible",
@@ -14699,7 +15184,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:44:00.294566+00:00"
+      "last_checked": "2027-01-02T05:10:23.803812+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgter": {
       "status": "possible",
@@ -14749,7 +15234,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:44:02.064010+00:00"
+      "last_checked": "2027-01-02T05:10:27.064909+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/ppgz": {
       "status": "possible",
@@ -14799,7 +15284,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:44:02.739993+00:00"
+      "last_checked": "2027-01-02T05:10:28.033054+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/frederico-westphalen/ppgaaa": {
       "status": "possible",
@@ -14849,7 +15334,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:44:03.425972+00:00"
+      "last_checked": "2027-01-02T05:10:30.173800+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/frederico-westphalen/ppgctamb": {
       "status": "possible",
@@ -14899,7 +15384,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:44:04.997440+00:00"
+      "last_checked": "2027-01-02T05:10:32.355652+00:00"
     },
     "https://www.ufsm.br/cursos/pos-graduacao/santa-maria/espgestao": {
       "status": "possible",
@@ -14949,32 +15434,32 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:44:06.559697+00:00"
+      "last_checked": "2027-01-02T05:10:35.435776+00:00"
     },
     "https://www.ufrgs.br/ppgcin/": {
       "status": "error",
       "error": "connection_error",
-      "last_checked": "2027-01-01T05:44:15.347441+00:00"
+      "last_checked": "2027-01-02T05:10:44.241620+00:00"
     },
     "https://www.ufrgs.br/esefid/ppgcmh/": {
       "status": "error",
       "error": "connection_error",
-      "last_checked": "2027-01-01T05:44:23.658543+00:00"
+      "last_checked": "2027-01-02T05:10:52.552861+00:00"
     },
     "https://www.ufrgs.br/ppgcv/": {
       "status": "error",
       "error": "connection_error",
-      "last_checked": "2027-01-01T05:44:31.964377+00:00"
+      "last_checked": "2027-01-02T05:11:00.864226+00:00"
     },
     "https://www.ufrgs.br/ppgpservicosocial/": {
       "status": "error",
       "error": "connection_error",
-      "last_checked": "2027-01-01T05:44:40.275389+00:00"
+      "last_checked": "2027-01-02T05:11:09.168474+00:00"
     },
     "https://www.ufrgs.br/posgea/": {
       "status": "error",
       "error": "connection_error",
-      "last_checked": "2027-01-01T05:44:48.582215+00:00"
+      "last_checked": "2027-01-02T05:11:17.480032+00:00"
     },
     "https://www.uffs.edu.br/uffs/mestrado/historia": {
       "status": "possible",
@@ -15021,7 +15506,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:44:50.809785+00:00"
+      "last_checked": "2027-01-02T05:11:19.693275+00:00"
     },
     "https://www.uffs.edu.br/uffs/programa-de-pos-graduacao-em-enfermagem/apresentacao": {
       "status": "possible",
@@ -15065,7 +15550,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:44:51.824100+00:00"
+      "last_checked": "2027-01-02T05:11:20.698465+00:00"
     },
     "https://www.uffs.edu.br/uffs/doutorado/interinstitucional-em-educacao-cientifica-e-tecnologica-encerrado": {
       "status": "possible",
@@ -15109,7 +15594,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:44:52.878585+00:00"
+      "last_checked": "2027-01-02T05:11:21.837221+00:00"
     },
     "https://www.uffs.edu.br/uffs/doutorado/interinstitucional-em-arquitetura-encerrado": {
       "status": "possible",
@@ -15153,7 +15638,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:44:53.860093+00:00"
+      "last_checked": "2027-01-02T05:11:22.807782+00:00"
     },
     "https://www.uffs.edu.br/uffs/pos-graduacao/apresentacao": {
       "status": "possible",
@@ -15197,7 +15682,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:44:54.786650+00:00"
+      "last_checked": "2027-01-02T05:11:23.803305+00:00"
     },
     "https://cienciascontabeis.ufes.br/pt-br/pos-graduacao/PPGCC": {
       "status": "possible",
@@ -15241,7 +15726,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:44:56.678498+00:00"
+      "last_checked": "2027-01-02T05:11:25.625042+00:00"
     },
     "https://engenhariacivil.ufes.br/pt-br/pos-graduacao/PPGEC": {
       "status": "possible",
@@ -15285,7 +15770,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:44:58.618522+00:00"
+      "last_checked": "2027-01-02T05:11:27.574730+00:00"
     },
     "https://saudecoletiva.ufes.br": {
       "status": "possible",
@@ -15335,7 +15820,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:45:00.599199+00:00"
+      "last_checked": "2027-01-02T05:11:29.481024+00:00"
     },
     "http://www.educacao.ufes.br/": {
       "status": "likely_open",
@@ -15387,7 +15872,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:45:05.233640+00:00"
+      "last_checked": "2027-01-02T05:11:34.271640+00:00"
     },
     "https://ele.ufes.br/": {
       "status": "possible",
@@ -15437,7 +15922,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:45:06.958869+00:00"
+      "last_checked": "2027-01-02T05:11:36.128237+00:00"
     },
     "https://engenhariaambiental.ufes.br/pt-br/pos-graduacao/PPGEA": {
       "status": "possible",
@@ -15481,7 +15966,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:45:09.057221+00:00"
+      "last_checked": "2027-01-02T05:11:38.151434+00:00"
     },
     "https://linguistica.ufes.br/": {
       "status": "possible",
@@ -15525,7 +16010,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:45:10.536860+00:00"
+      "last_checked": "2027-01-02T05:11:40.032124+00:00"
     },
     "https://direito.ufes.br/": {
       "status": "possible",
@@ -15575,7 +16060,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:45:12.376837+00:00"
+      "last_checked": "2027-01-02T05:11:41.873192+00:00"
     },
     "https://filosofia.ufes.br": {
       "status": "possible",
@@ -15625,7 +16110,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:45:14.178949+00:00"
+      "last_checked": "2027-01-02T05:11:43.941724+00:00"
     },
     "http://www.administracao.ufes.br/pos-graduacao/PPGAdm": {
       "status": "possible",
@@ -15669,7 +16154,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:45:18.230254+00:00"
+      "last_checked": "2027-01-02T05:11:46.644718+00:00"
     },
     "http://www.agroquimica.alegre.ufes.br/pos-graduacao/PPGAQ": {
       "status": "possible",
@@ -15713,7 +16198,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:45:21.585338+00:00"
+      "last_checked": "2027-01-02T05:11:49.833711+00:00"
     },
     "http://www.arquitetura.ufes.br/pt-br/pos-graduacao/PPGAU": {
       "status": "likely_open",
@@ -15764,7 +16249,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:45:24.541652+00:00"
+      "last_checked": "2027-01-02T05:11:53.964603+00:00"
     },
     "http://www.artes.ufes.br/pt-br/pos-graduacao/PPGA": {
       "status": "possible",
@@ -15808,22 +16293,22 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:45:27.095551+00:00"
+      "last_checked": "2027-01-02T05:11:56.927619+00:00"
     },
     "http://www.ufrgs.br/ppgasfar": {
       "status": "error",
       "error": "connection_error",
-      "last_checked": "2027-01-01T05:45:35.408609+00:00"
+      "last_checked": "2027-01-02T05:12:05.239022+00:00"
     },
     "http://www.cosmologia.ufes.br/en/pos-graduacao/PPGCosmo": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:45:38.575265+00:00"
+      "last_checked": "2027-01-02T05:12:08.556779+00:00"
     },
     "http://www.bioquimicaefarmacologia.ufes.br/pt-br/pos-graduacao/PPGBF": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:45:41.500952+00:00"
+      "last_checked": "2027-01-02T05:12:11.304394+00:00"
     },
     "http://www.biotecnologia.ufes.br/pt-br/pos-graduacao/PPGBIOTEC": {
       "status": "possible",
@@ -15867,12 +16352,12 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:45:44.229656+00:00"
+      "last_checked": "2027-01-02T05:12:13.682049+00:00"
     },
     "http://www.cienciaetecnologiadealimentos.ufes.br/pos-graduacao/PCTA": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:45:47.050677+00:00"
+      "last_checked": "2027-01-02T05:12:16.628189+00:00"
     },
     "http://www.cienciasbiologicas.ufes.br/pt-br/pos-graduacao/PPGBAN": {
       "status": "possible",
@@ -15916,7 +16401,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:45:49.234684+00:00"
+      "last_checked": "2027-01-02T05:12:18.855972+00:00"
     },
     "http://www.cienciascontabeis.ufes.br/pos-graduacao/PPGCC": {
       "status": "possible",
@@ -15960,7 +16445,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:45:51.180698+00:00"
+      "last_checked": "2027-01-02T05:12:20.925387+00:00"
     },
     "http://www.farmacia.vitoria.ufes.br/pt-br/pos-graduacao/PPGCFAR": {
       "status": "possible",
@@ -16004,7 +16489,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:45:54.336614+00:00"
+      "last_checked": "2027-01-02T05:12:23.674531+00:00"
     },
     "http://www.cienciasfisiologicas.ufes.br/pt-br/pos-graduacao/PPGCF": {
       "status": "possible",
@@ -16048,7 +16533,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:45:56.876899+00:00"
+      "last_checked": "2027-01-02T05:12:26.658468+00:00"
     },
     "http://www.cienciasflorestais.ufes.br/pos-graduacao/PPGCFL": {
       "status": "possible",
@@ -16094,7 +16579,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:45:59.768216+00:00"
+      "last_checked": "2027-01-02T05:12:30.472612+00:00"
     },
     "http://www.odontologia.ufes.br/pt-br/pt-br/pos-graduacao/PPGCienciasOdontologicas": {
       "status": "possible",
@@ -16138,7 +16623,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:46:02.178362+00:00"
+      "last_checked": "2027-01-02T05:12:33.010708+00:00"
     },
     "http://www.cienciassociais.ufes.br/pt-br/pos-graduacao/PGCS": {
       "status": "possible",
@@ -16182,7 +16667,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:46:04.353637+00:00"
+      "last_checked": "2027-01-02T05:12:35.238424+00:00"
     },
     "http://www.cienciasveterinarias.ufes.br/pos-graduacao/PPGCV": {
       "status": "possible",
@@ -16226,7 +16711,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:46:06.494956+00:00"
+      "last_checked": "2027-01-02T05:12:37.446554+00:00"
     },
     "http://www.comunicacaosocial.ufes.br/pos-graduacao/POSCOM": {
       "status": "possible",
@@ -16270,7 +16755,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:46:08.957976+00:00"
+      "last_checked": "2027-01-02T05:12:39.726594+00:00"
     },
     "http://www.direito.ufes.br/pt-br/pos-graduacao/PPGDIR": {
       "status": "possible",
@@ -16314,7 +16799,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:46:11.219378+00:00"
+      "last_checked": "2027-01-02T05:12:42.597752+00:00"
     },
     "http://doencasinfecciosas.ufes.br/pos-graduacao/PPGDI": {
       "status": "possible",
@@ -16358,7 +16843,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:46:13.188348+00:00"
+      "last_checked": "2027-01-02T05:12:44.194909+00:00"
     },
     "http://www.educacao.ufes.br/pt-br/pos-graduacao/PPGE": {
       "status": "likely_open",
@@ -16403,12 +16888,12 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:46:14.714161+00:00"
+      "last_checked": "2027-01-02T05:12:45.767763+00:00"
     },
     "http://www.educacao.ufes.br/pos-graduacao/PPGMPE": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:46:15.410026+00:00"
+      "last_checked": "2027-01-02T05:12:46.455271+00:00"
     },
     "http://www.educacaofisica.ufes.br/pt-br/pos-graduacao/PPGEF": {
       "status": "possible",
@@ -16452,7 +16937,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:46:17.918543+00:00"
+      "last_checked": "2027-01-02T05:12:48.979532+00:00"
     },
     "https://energia.ufes.br/pt-br/pos-graduacao/PPGEN": {
       "status": "possible",
@@ -16496,7 +16981,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:46:19.251355+00:00"
+      "last_checked": "2027-01-02T05:12:50.642277+00:00"
     },
     "https://enfermagem.vitoria.ufes.br/pt-br/pos-graduacao/PPGENF": {
       "status": "possible",
@@ -16546,7 +17031,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:46:21.121256+00:00"
+      "last_checked": "2027-01-02T05:12:52.448401+00:00"
     },
     "http://www.ambiental.ufes.br/pos-graduacao/PPGEA": {
       "status": "possible",
@@ -16590,7 +17075,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:46:24.022297+00:00"
+      "last_checked": "2027-01-02T05:12:55.417296+00:00"
     },
     "http://www.civil.ufes.br/pos-graduacao/PPGEC": {
       "status": "possible",
@@ -16634,7 +17119,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:46:26.716918+00:00"
+      "last_checked": "2027-01-02T05:12:57.699383+00:00"
     },
     "https://engenhariaeletrica.ufes.br/pt-br/pos-graduacao/PPGEE": {
       "status": "possible",
@@ -16678,7 +17163,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:46:28.112302+00:00"
+      "last_checked": "2027-01-02T05:12:59.128270+00:00"
     },
     "http://www.engenhariamecanica.ufes.br/pos-graduacao/PPGEM": {
       "status": "possible",
@@ -16722,7 +17207,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:46:30.609091+00:00"
+      "last_checked": "2027-01-02T05:13:01.450069+00:00"
     },
     "http://www.engenhariaquimica.alegre.ufes.br/pos-graduacao/PPEQ": {
       "status": "possible",
@@ -16766,7 +17251,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:46:33.798387+00:00"
+      "last_checked": "2027-01-02T05:13:03.795612+00:00"
     },
     "http://www.ensinoeeducacao.alegre.ufes.br/pt-br/pos-graduacao/PPGEEDUC": {
       "status": "possible",
@@ -16810,7 +17295,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:46:37.071918+00:00"
+      "last_checked": "2027-01-02T05:13:06.666512+00:00"
     },
     "http://www.filosofia.ufes.br/pt-br/pos-graduacao/PPGFil": {
       "status": "possible",
@@ -16854,7 +17339,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:46:38.892496+00:00"
+      "last_checked": "2027-01-02T05:13:08.488621+00:00"
     },
     "http://www.fisica.ufes.br/pos-graduacao/PPGFis": {
       "status": "possible",
@@ -16898,12 +17383,12 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:46:42.149431+00:00"
+      "last_checked": "2027-01-02T05:13:11.144075+00:00"
     },
     "http://www.geneticaemelhoramento.ufes.br/pos-graduacao/PGGM": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:46:44.198625+00:00"
+      "last_checked": "2027-01-02T05:13:13.264267+00:00"
     },
     "http://www.geografia.ufes.br/pt-br/pos-graduacao/PPGG": {
       "status": "possible",
@@ -16953,12 +17438,12 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:46:46.370046+00:00"
+      "last_checked": "2027-01-02T05:13:15.522287+00:00"
     },
     "http://profagua.ufes.br/pos-graduacao/PROF%C3%81GUA": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:46:48.432987+00:00"
+      "last_checked": "2027-01-02T05:13:17.222990+00:00"
     },
     "https://gestaopublica.ufes.br/pt-br/pos-graduacao/PPGGP": {
       "status": "possible",
@@ -17002,7 +17487,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:46:50.543301+00:00"
+      "last_checked": "2027-01-02T05:13:18.567432+00:00"
     },
     "http://www.historia.ufes.br/pt-br/pos-graduacao/PPGHIS": {
       "status": "possible",
@@ -17052,7 +17537,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:46:52.936715+00:00"
+      "last_checked": "2027-01-02T05:13:21.175503+00:00"
     },
     "http://www.informatica.ufes.br/pt-br/pos-graduacao/PPGI": {
       "status": "possible",
@@ -17096,7 +17581,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:46:55.206722+00:00"
+      "last_checked": "2027-01-02T05:13:23.643862+00:00"
     },
     "http://www.letras.ufes.br/pos-graduacao/PPGL": {
       "status": "possible",
@@ -17146,7 +17631,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:46:57.448334+00:00"
+      "last_checked": "2027-01-02T05:13:25.927260+00:00"
     },
     "http://www.matematica.ufes.br/pos-graduacao/PPGMAT": {
       "status": "possible",
@@ -17190,17 +17675,17 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:46:59.674795+00:00"
+      "last_checked": "2027-01-02T05:13:29.828362+00:00"
     },
     "http://www.matematica.redenacional.ufes.br/pos-graduacao/PMPM": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:47:01.722667+00:00"
+      "last_checked": "2027-01-02T05:13:32.896803+00:00"
     },
     "http://www.oceanografia.ufes.br/pos-graduacao/PPGOAM": {
       "status": "error",
       "error": "http_404",
-      "last_checked": "2027-01-01T05:47:03.811353+00:00"
+      "last_checked": "2027-01-02T05:13:35.447099+00:00"
     },
     "http://www.psicologia.ufes.br/pos-graduacao/PPGP": {
       "status": "possible",
@@ -17244,7 +17729,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:47:06.019618+00:00"
+      "last_checked": "2027-01-02T05:13:39.718083+00:00"
     },
     "http://www.psicologiainstitucional.ufes.br/pt-br/pos-graduacao/PPGPSI": {
       "status": "possible",
@@ -17288,7 +17773,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:47:08.846128+00:00"
+      "last_checked": "2027-01-02T05:13:42.735967+00:00"
     },
     "http://www.saudecoletiva.ufes.br/pt-br/pos-graduacao/PPGSC": {
       "status": "possible",
@@ -17332,7 +17817,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:47:10.679325+00:00"
+      "last_checked": "2027-01-02T05:13:45.756246+00:00"
     },
     "http://www.ppgoufu.com/": {
       "status": "possible",
@@ -17376,12 +17861,12 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:47:12.989301+00:00"
+      "last_checked": "2027-01-02T05:13:48.902288+00:00"
     },
     "https://www.ppghi.inhis.ufu.br": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:47:34.343482+00:00"
+      "last_checked": "2027-01-02T05:14:10.310865+00:00"
     },
     "https://ppgmq.iciag.ufu.br/": {
       "status": "possible",
@@ -17431,7 +17916,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:47:36.622333+00:00"
+      "last_checked": "2027-01-02T05:14:12.685295+00:00"
     },
     "https://ppgagro.iciag.ufu.br": {
       "status": "possible",
@@ -17481,7 +17966,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:47:38.853886+00:00"
+      "last_checked": "2027-01-02T05:14:15.131619+00:00"
     },
     "https://ppgcv.fmvz.ufu.br": {
       "status": "possible",
@@ -17531,7 +18016,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:47:41.129422+00:00"
+      "last_checked": "2027-01-02T05:14:17.685483+00:00"
     },
     "http://www.ppgel.ileel.ufu.br/": {
       "status": "possible",
@@ -17581,7 +18066,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:47:43.131085+00:00"
+      "last_checked": "2027-01-02T05:14:19.938142+00:00"
     },
     "https://ppgpsi.ip.ufu.br/": {
       "status": "possible",
@@ -17631,7 +18116,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:47:45.182544+00:00"
+      "last_checked": "2027-01-02T05:14:22.343664+00:00"
     },
     "http://www.cmdip.fadir.ufu.br/": {
       "status": "possible",
@@ -17681,7 +18166,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:47:48.511872+00:00"
+      "last_checked": "2027-01-02T05:14:27.236067+00:00"
     },
     "https://ppgeo.igesc.ufu.br/": {
       "status": "possible",
@@ -17731,7 +18216,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:47:50.803093+00:00"
+      "last_checked": "2027-01-02T05:14:29.442792+00:00"
     },
     "https://ppgfis.infis.ufu.br/": {
       "status": "possible",
@@ -17781,7 +18266,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:47:52.929070+00:00"
+      "last_checked": "2027-01-02T05:14:31.576411+00:00"
     },
     "https://ppggb.ibtec.ufu.br/": {
       "status": "likely_open",
@@ -17832,7 +18317,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:47:55.372068+00:00"
+      "last_checked": "2027-01-02T05:14:34.288937+00:00"
     },
     "https://ppgbiotec.ibtec.ufu.br/": {
       "status": "possible",
@@ -17882,7 +18367,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:47:57.578755+00:00"
+      "last_checked": "2027-01-02T05:14:36.499146+00:00"
     },
     "https://ppgfil.ifilo.ufu.br/": {
       "status": "likely_open",
@@ -17934,7 +18419,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:47:59.592350+00:00"
+      "last_checked": "2027-01-02T05:14:38.495616+00:00"
     },
     "https://www.ppge.ieri.ufu.br/": {
       "status": "possible",
@@ -17984,7 +18469,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:48:02.089672+00:00"
+      "last_checked": "2027-01-02T05:14:41.263667+00:00"
     },
     "https://coord.ppgau@faued.ufu.br": {
       "status": "possible",
@@ -18033,7 +18518,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:48:03.538855+00:00"
+      "last_checked": "2027-01-02T05:14:42.775215+00:00"
     },
     "https://ufsj.edu.br/ppgeog/about_us.php": {
       "status": "possible",
@@ -18083,7 +18568,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:48:05.016537+00:00"
+      "last_checked": "2027-01-02T05:14:44.333195+00:00"
     },
     "https://ufsj.edu.br/ppgbiotec/": {
       "status": "possible",
@@ -18133,7 +18618,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:48:05.545558+00:00"
+      "last_checked": "2027-01-02T05:14:44.870631+00:00"
     },
     "https://ufsj.edu.br/ppgfil/": {
       "status": "possible",
@@ -18183,7 +18668,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:48:06.079122+00:00"
+      "last_checked": "2027-01-02T05:14:45.400796+00:00"
     },
     "https://ufsj.edu.br/ppgcm/": {
       "status": "possible",
@@ -18233,7 +18718,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:48:06.608258+00:00"
+      "last_checked": "2027-01-02T05:14:45.936746+00:00"
     },
     "https://ufsj.edu.br/ppgcs/": {
       "status": "possible",
@@ -18283,7 +18768,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:48:07.257720+00:00"
+      "last_checked": "2027-01-02T05:14:46.597145+00:00"
     },
     "https://www.ufsj.edu.br/ppbe": {
       "status": "possible",
@@ -18333,7 +18818,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:48:08.665481+00:00"
+      "last_checked": "2027-01-02T05:14:48.007981+00:00"
     },
     "https://ufsj.edu.br/pgenf/": {
       "status": "possible",
@@ -18383,7 +18868,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:48:09.518745+00:00"
+      "last_checked": "2027-01-02T05:14:48.819337+00:00"
     },
     "https://www.ufsj.edu.br/ppgmusi": {
       "status": "likely_open",
@@ -18434,7 +18919,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:48:10.184220+00:00"
+      "last_checked": "2027-01-02T05:14:49.490498+00:00"
     },
     "https://ufsj.edu.br/mestradoeducacao/": {
       "status": "possible",
@@ -18484,12 +18969,12 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:48:10.695836+00:00"
+      "last_checked": "2027-01-02T05:14:50.007724+00:00"
     },
     "https://httpas://ufsj.edu.br/fqmat": {
       "status": "error",
       "error": "connection_error",
-      "last_checked": "2027-01-01T05:48:11.007308+00:00"
+      "last_checked": "2027-01-02T05:14:50.320846+00:00"
     },
     "https://www.uftm.edu.br/stricto-sensu/ppgas": {
       "status": "likely_open",
@@ -18534,7 +19019,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:48:13.237543+00:00"
+      "last_checked": "2027-01-02T05:14:52.498683+00:00"
     },
     "https://sistemas.uftm.edu.br/integrado/sitesCursos/ppgcf?idCurso=535&lang=pt-BR&pag=1": {
       "status": "possible",
@@ -18578,7 +19063,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:48:14.934391+00:00"
+      "last_checked": "2027-01-02T05:14:54.218802+00:00"
     },
     "https://sistemas.uftm.edu.br/integrado/sitesCursos/mestrado_em_ciencia_e_tecnologia_de_materiais/?idCurso=545&lang=pt-BR&pag=1": {
       "status": "possible",
@@ -18622,7 +19107,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:48:15.909157+00:00"
+      "last_checked": "2027-01-02T05:14:55.091187+00:00"
     },
     "https://sistemas.uftm.edu.br/integrado/sitesCursos/ppge/?idCurso=543&lang=pt-BR&pag=3": {
       "status": "unknown",
@@ -18662,7 +19147,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:48:16.883329+00:00"
+      "last_checked": "2027-01-02T05:14:56.064394+00:00"
     },
     "https://www.uftm.edu.br/stricto-sensu/ppgef": {
       "status": "likely_open",
@@ -18707,7 +19192,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:48:17.808880+00:00"
+      "last_checked": "2027-01-02T05:14:56.955258+00:00"
     },
     "https://sistemas.uftm.edu.br/integrado/sitesCursos/mestrado_em_fisica_e_quimica_biomolecular?idCurso=666&lang=pt-BR&pag=1": {
       "status": "possible",
@@ -18751,7 +19236,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:48:18.550246+00:00"
+      "last_checked": "2027-01-02T05:14:57.951822+00:00"
     },
     "https://sistemas.uftm.edu.br/integrado/sitesCursos/ppgoc/?idCurso=615&lang=pt-BR&pag=1": {
       "status": "possible",
@@ -18795,7 +19280,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:48:19.422386+00:00"
+      "last_checked": "2027-01-02T05:14:58.843889+00:00"
     },
     "https://sistemas.uftm.edu.br/integrado/sitesCursos/mestrado_em_psicologia/?idCurso=548&lang=pt-BR&pag=1": {
       "status": "possible",
@@ -18839,7 +19324,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:48:20.391164+00:00"
+      "last_checked": "2027-01-02T05:14:59.803812+00:00"
     },
     "https://www.poseconomiaaplicada.ufv.br": {
       "status": "possible",
@@ -18883,7 +19368,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:48:24.578851+00:00"
+      "last_checked": "2027-01-02T05:15:03.979146+00:00"
     },
     "https://posengenhariacivil.ufv.br/": {
       "status": "possible",
@@ -18927,7 +19412,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:48:27.097352+00:00"
+      "last_checked": "2027-01-02T05:15:06.425683+00:00"
     },
     "https://extensao-rural.ufv.br/": {
       "status": "possible",
@@ -18971,7 +19456,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:48:29.619869+00:00"
+      "last_checked": "2027-01-02T05:15:08.851455+00:00"
     },
     "https://www.posbioanimal.ufv.br": {
       "status": "possible",
@@ -19021,7 +19506,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:48:33.311650+00:00"
+      "last_checked": "2027-01-02T05:15:12.911865+00:00"
     },
     "https://www.ppgcom.ufv.br": {
       "status": "unknown",
@@ -19061,52 +19546,52 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:48:36.939426+00:00"
+      "last_checked": "2027-01-02T05:15:16.606250+00:00"
     },
     "https://sigaa.ufla.br/sigaa/public/programa/apresentacao.jsf?lc=pt_BR&id=1787": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:49:14.963320+00:00"
+      "last_checked": "2027-01-02T05:15:53.304757+00:00"
     },
     "https://sigaa.ufla.br/sigaa/public/programa/portal.jsf?lc=pt_BR&id=1798": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:49:48.831657+00:00"
+      "last_checked": "2027-01-02T05:16:29.284080+00:00"
     },
     "https://sigaa.ufla.br/sigaa/public/programa/portal.jsf?lc=pt_BR&id=1800": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:50:21.985989+00:00"
+      "last_checked": "2027-01-02T05:17:02.812429+00:00"
     },
     "https://sigaa.ufla.br/sigaa/public/programa/portal.jsf?lc=pt_BR&id=1799": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:50:57.356323+00:00"
+      "last_checked": "2027-01-02T05:17:40.524638+00:00"
     },
     "https://sigaa.ufla.br/sigaa/public/programa/portal.jsf?lc=pt_BR&id=3009": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:51:31.535538+00:00"
+      "last_checked": "2027-01-02T05:18:17.290959+00:00"
     },
     "https://prpg.ufla.br/_ppg/fisica/": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:52:00.232611+00:00"
+      "last_checked": "2027-01-02T05:18:55.300936+00:00"
     },
     "https://sigaa.ufla.br/sigaa/public/programa/apresentacao.jsf?lc=pt_BR&id=1699": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:52:36.816010+00:00"
+      "last_checked": "2027-01-02T05:19:28.200547+00:00"
     },
     "https://sigaa.ufla.br/sigaa/public/programa/apresentacao.jsf?lc=pt_BR&id=1701": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:53:12.431840+00:00"
+      "last_checked": "2027-01-02T05:20:02.964688+00:00"
     },
     "https://sigaa.ufla.br/sigaa/public/programa/portal.jsf?lc=pt&id=2592": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:53:49.803779+00:00"
+      "last_checked": "2027-01-02T05:20:35.205299+00:00"
     },
     "https://www.unifal-mg.edu.br/ppgbiotec/": {
       "status": "likely_open",
@@ -19157,7 +19642,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:53:51.902749+00:00"
+      "last_checked": "2027-01-02T05:20:37.210493+00:00"
     },
     "https://www.unifal-mg.edu.br/ppgeo/": {
       "status": "likely_open",
@@ -19209,7 +19694,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:53:54.065631+00:00"
+      "last_checked": "2027-01-02T05:20:39.588734+00:00"
     },
     "https://www.unifal-mg.edu.br/ppgeab/": {
       "status": "possible",
@@ -19253,7 +19738,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:53:54.855612+00:00"
+      "last_checked": "2027-01-02T05:20:40.582240+00:00"
     },
     "https://www.unifal-mg.edu.br/ppgcf/": {
       "status": "possible",
@@ -19297,27 +19782,27 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:53:56.064153+00:00"
+      "last_checked": "2027-01-02T05:20:41.592275+00:00"
     },
     "https://pos.uemg.br/ppgartes": {
       "status": "error",
       "error": "http_403",
-      "last_checked": "2027-01-01T05:53:57.204350+00:00"
+      "last_checked": "2027-01-02T05:20:42.763792+00:00"
     },
     "https://pos.uemg.br/ppgbsh": {
       "status": "error",
       "error": "http_403",
-      "last_checked": "2027-01-01T05:53:57.638271+00:00"
+      "last_checked": "2027-01-02T05:20:43.193614+00:00"
     },
     "https://pos.uemg.br/ppgciamb": {
       "status": "error",
       "error": "http_403",
-      "last_checked": "2027-01-01T05:53:58.072189+00:00"
+      "last_checked": "2027-01-02T05:20:43.623999+00:00"
     },
     "https://pos.uemg.br/ppgd": {
       "status": "error",
       "error": "http_403",
-      "last_checked": "2027-01-01T05:53:58.502061+00:00"
+      "last_checked": "2027-01-02T05:20:44.053838+00:00"
     },
     "https://ppgeduc.fae@uemg.br": {
       "status": "possible",
@@ -19361,22 +19846,22 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:54:01.842138+00:00"
+      "last_checked": "2027-01-02T05:20:47.558165+00:00"
     },
     "https://pos.uemg.br/ppgdm": {
       "status": "error",
       "error": "http_403",
-      "last_checked": "2027-01-01T05:54:02.272285+00:00"
+      "last_checked": "2027-01-02T05:20:47.988435+00:00"
     },
     "https://pos.uemg.br/ppgpm": {
       "status": "error",
       "error": "http_403",
-      "last_checked": "2027-01-01T05:54:02.701993+00:00"
+      "last_checked": "2027-01-02T05:20:48.418323+00:00"
     },
     "https://pos.uemg.br/ppgdrma": {
       "status": "error",
       "error": "http_403",
-      "last_checked": "2027-01-01T05:54:03.132096+00:00"
+      "last_checked": "2027-01-02T05:20:48.847867+00:00"
     },
     "https://www.ufmg.br/montesclaros/mestrado-em-alimentos-e-saude/": {
       "status": "possible",
@@ -19420,7 +19905,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:54:05.181829+00:00"
+      "last_checked": "2027-01-02T05:20:50.974360+00:00"
     },
     "http://pgbiologiacelular.icb.ufmg.br/": {
       "status": "possible",
@@ -19468,7 +19953,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:54:07.590735+00:00"
+      "last_checked": "2027-01-02T05:20:52.725261+00:00"
     },
     "https://www.cctn.nuclear.ufmg.br/": {
       "status": "possible",
@@ -19515,7 +20000,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:54:16.212073+00:00"
+      "last_checked": "2027-01-02T05:20:57.250529+00:00"
     },
     "https://ppgem.eng.ufmg.br/": {
       "status": "possible",
@@ -19523,7 +20008,7 @@
       "keywords_found": [
         "processo\\s+seletivo",
         "sele[cç][aã]o",
-        "regulamento"
+        "inscri[cç][oõ]es"
       ],
       "dates_found": [
         "14/03/2023",
@@ -19562,7 +20047,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:54:17.956921+00:00"
+      "last_checked": "2027-01-02T05:20:58.782750+00:00"
     },
     "https://www.pggenetica.icb.ufmg.br/selecdown.php": {
       "status": "possible",
@@ -19606,7 +20091,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:54:18.979823+00:00"
+      "last_checked": "2027-01-02T05:20:59.899692+00:00"
     },
     "https://posgrad.odonto.ufmg.br/": {
       "status": "possible",
@@ -19650,7 +20135,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:54:20.268782+00:00"
+      "last_checked": "2027-01-02T05:21:00.999320+00:00"
     },
     "https://www.ufmg.br/montesclaros/mestrado-em-producao-animal/": {
       "status": "possible",
@@ -19700,7 +20185,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:54:21.719601+00:00"
+      "last_checked": "2027-01-02T05:21:02.200579+00:00"
     },
     "https://biotec.nupeb.ufop.br/": {
       "status": "possible",
@@ -19744,7 +20229,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:54:24.300661+00:00"
+      "last_checked": "2027-01-02T05:21:04.748883+00:00"
     },
     "https://fimat.ufop.br/": {
       "status": "possible",
@@ -19788,7 +20273,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:54:27.594143+00:00"
+      "last_checked": "2027-01-02T05:21:07.904181+00:00"
     },
     "https://ppgcom.ufop.br/": {
       "status": "possible",
@@ -19832,7 +20317,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:54:29.864136+00:00"
+      "last_checked": "2027-01-02T05:21:10.290178+00:00"
     },
     "https://novosdireitos.ufop.br/": {
       "status": "possible",
@@ -19876,7 +20361,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:54:32.098357+00:00"
+      "last_checked": "2027-01-02T05:21:12.410454+00:00"
     },
     "https://ppea.ufop.br/": {
       "status": "possible",
@@ -19920,7 +20405,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:54:34.212519+00:00"
+      "last_checked": "2027-01-02T05:21:14.438992+00:00"
     },
     "https://ppgedmat.ufop.br/": {
       "status": "possible",
@@ -19964,7 +20449,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:54:36.576321+00:00"
+      "last_checked": "2027-01-02T05:21:16.742292+00:00"
     },
     "https://redemat.ufop.br/": {
       "status": "possible",
@@ -20008,7 +20493,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:54:38.977751+00:00"
+      "last_checked": "2027-01-02T05:21:18.990733+00:00"
     },
     "https://ppgep.ufop.br/": {
       "status": "possible",
@@ -20054,7 +20539,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:54:41.293192+00:00"
+      "last_checked": "2027-01-02T05:21:21.113193+00:00"
     },
     "https://ppgem.ufop.br/": {
       "status": "unknown",
@@ -20094,7 +20579,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:54:42.812897+00:00"
+      "last_checked": "2027-01-02T05:21:22.463777+00:00"
     },
     "https://nugeo.ufop.br/": {
       "status": "possible",
@@ -20138,12 +20623,12 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:54:44.650033+00:00"
+      "last_checked": "2027-01-02T05:21:24.507148+00:00"
     },
     "https://proficam.ufop.br/": {
       "status": "error",
       "error": "http_403",
-      "last_checked": "2027-01-01T05:54:45.651847+00:00"
+      "last_checked": "2027-01-02T05:21:25.447520+00:00"
     },
     "https://www.ppgquimica.ufop.br/": {
       "status": "possible",
@@ -20190,22 +20675,22 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:54:47.809927+00:00"
+      "last_checked": "2027-01-02T05:21:27.704259+00:00"
     },
     "https://PPGCFAR - PROGRAMA DE PÓS GRADUAÇÃO EM CIÊNCIAS FARMACÊUTICAS": {
       "status": "error",
       "error": "Failed to parse: Host 'PPGCFAR - PROGRAMA DE PÓS GRADUAÇÃO E",
-      "last_checked": "2027-01-01T05:54:48.111504+00:00"
+      "last_checked": "2027-01-02T05:21:28.005888+00:00"
     },
     "https://Processo seletivo - PPGER": {
       "status": "error",
       "error": "Failed to parse: Host 'Processo seletivo - PPGER' contains i",
-      "last_checked": "2027-01-01T05:54:48.412833+00:00"
+      "last_checked": "2027-01-02T05:21:28.307299+00:00"
     },
     "https://PPGAP - Programa de Pós-Graduação em Administração Pública": {
       "status": "error",
       "error": "Failed to parse: Host 'PPGAP - Programa de Pós-Graduação em ",
-      "last_checked": "2027-01-01T05:54:48.714200+00:00"
+      "last_checked": "2027-01-02T05:21:28.608859+00:00"
     },
     "https://sgppg.com.br/ppg/ppgttep/43/": {
       "status": "possible",
@@ -20255,7 +20740,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:54:50.123171+00:00"
+      "last_checked": "2027-01-02T05:21:30.133832+00:00"
     },
     "https://sgppg.com.br/ppg/ppgq-programa-de-pos-graduacao-em-quimica/9/": {
       "status": "possible",
@@ -20305,12 +20790,49 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:54:50.670042+00:00"
+      "last_checked": "2027-01-02T05:21:30.666357+00:00"
     },
     "https://ppggeo.ict.ufvjm.edu.br/": {
-      "status": "error",
-      "error": "connection_error",
-      "last_checked": "2027-01-01T05:54:56.545388+00:00"
+      "status": "possible",
+      "confidence": 0.2,
+      "keywords_found": [
+        "edital"
+      ],
+      "dates_found": [],
+      "title": "Programa de Pós Graduação em Geociências (PPGGEO) – Instituto de Ciência e Tecnologia (ICT) – Universidade Federal dos V",
+      "metadata": {
+        "applicationDeadline": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "startDate": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "duration": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "campus": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "languageRequirement": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        },
+        "masterRequired": {
+          "value": null,
+          "confidence": 0.0,
+          "source": null
+        }
+      },
+      "last_checked": "2027-01-02T05:21:32.538725+00:00"
     },
     "https://sgppg.com.br/ppg/ppgcs-programa-de-pos-graduacao-em-ciencias-da-saude/35/": {
       "status": "possible",
@@ -20360,12 +20882,12 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:54:57.139753+00:00"
+      "last_checked": "2027-01-02T05:21:33.107263+00:00"
     },
     "https://PPGPV - PROGRAMA DE PÓS-GRADUAÇÃO EM PRODUÇÃO VEGETAL": {
       "status": "error",
       "error": "Failed to parse: Host 'PPGPV - PROGRAMA DE PÓS-GRADUAÇÃO EM ",
-      "last_checked": "2027-01-01T05:54:57.441263+00:00"
+      "last_checked": "2027-01-02T05:21:33.408736+00:00"
     },
     "http://bit.ly/ppgreab_ufvjm": {
       "status": "possible",
@@ -20415,12 +20937,12 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:54:59.271430+00:00"
+      "last_checked": "2027-01-02T05:21:35.040260+00:00"
     },
     "https://www.ppgec.cefetmg.br": {
       "status": "error",
       "error": "timeout",
-      "last_checked": "2027-01-01T05:55:28.627621+00:00"
+      "last_checked": "2027-01-02T05:22:04.367900+00:00"
     },
     "https://posmat.cefetmg.br/": {
       "status": "possible",
@@ -20464,7 +20986,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:55:31.268271+00:00"
+      "last_checked": "2027-01-02T05:22:06.919141+00:00"
     },
     "https://ppgmmc.cefetmg.br/": {
       "status": "possible",
@@ -20514,7 +21036,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:55:33.791883+00:00"
+      "last_checked": "2027-01-02T05:22:09.341040+00:00"
     },
     "https://www.dppg.cefetmg.br/pos-graduacao/programas-stricto-sensu/programa-de-pos-graduacao-em-administracao/": {
       "status": "possible",
@@ -20558,12 +21080,12 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:55:35.343172+00:00"
+      "last_checked": "2027-01-02T05:22:11.470486+00:00"
     },
     "https://ppgmin.cefetmg.br/": {
       "status": "error",
       "error": "connection_error",
-      "last_checked": "2027-01-01T05:55:35.991237+00:00"
+      "last_checked": "2027-01-02T05:22:12.158595+00:00"
     },
     "https://dippg.cefet-rj.br/ppdsp/": {
       "status": "possible",
@@ -20613,7 +21135,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:55:37.559509+00:00"
+      "last_checked": "2027-01-02T05:22:13.923825+00:00"
     },
     "https://dippg.cefet-rj.br/pprer/": {
       "status": "possible",
@@ -20657,7 +21179,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:55:38.364684+00:00"
+      "last_checked": "2027-01-02T05:22:14.902372+00:00"
     },
     "https://dippg.cefet-rj.br/pppro/": {
       "status": "likely_open",
@@ -20708,7 +21230,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:55:39.371249+00:00"
+      "last_checked": "2027-01-02T05:22:16.018175+00:00"
     },
     "https://dippg.cefet-rj.br/ppeel/": {
       "status": "possible",
@@ -20752,7 +21274,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:55:40.249680+00:00"
+      "last_checked": "2027-01-02T05:22:16.857144+00:00"
     },
     "https://cursos.ufrrj.br/posgraduacao/ppgfba/": {
       "status": "possible",
@@ -20802,17 +21324,17 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:55:42.736596+00:00"
+      "last_checked": "2027-01-02T05:22:19.027753+00:00"
     },
     "https://ppg.unifesp.br/educacao/en/": {
       "status": "error",
       "error": "http_403",
-      "last_checked": "2027-01-01T05:55:43.317234+00:00"
+      "last_checked": "2027-01-02T05:22:19.539769+00:00"
     },
     "https://ppg.unifesp.br/cienciacirurgica/": {
       "status": "error",
       "error": "http_403",
-      "last_checked": "2027-01-01T05:55:43.655461+00:00"
+      "last_checked": "2027-01-02T05:22:19.889111+00:00"
     },
     "https://ppgaai.unifesp.br/english": {
       "status": "possible",
@@ -20856,27 +21378,27 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:55:44.317652+00:00"
+      "last_checked": "2027-01-02T05:22:20.586074+00:00"
     },
     "https://ppg.unifesp.br/filosofia/": {
       "status": "error",
       "error": "http_403",
-      "last_checked": "2027-01-01T05:55:44.663796+00:00"
+      "last_checked": "2027-01-02T05:22:20.930003+00:00"
     },
     "https://ppg.unifesp.br/eq/": {
       "status": "error",
       "error": "http_403",
-      "last_checked": "2027-01-01T05:55:45.000916+00:00"
+      "last_checked": "2027-01-02T05:22:21.287142+00:00"
     },
     "https://ppg.unifesp.br/evidencias/en/": {
       "status": "error",
       "error": "http_403",
-      "last_checked": "2027-01-01T05:55:45.336013+00:00"
+      "last_checked": "2027-01-02T05:22:21.630558+00:00"
     },
     "https://unifesp.br/campus/san7/home-ppgictmar-english": {
       "status": "error",
       "error": "http_403",
-      "last_checked": "2027-01-01T05:55:45.894115+00:00"
+      "last_checked": "2027-01-02T05:22:22.227575+00:00"
     },
     "https://www.ppgto.ufscar.br/pt-br/ppgto-programa-de-pos-graduacao-em-terapia-ocupacional": {
       "status": "possible",
@@ -20926,7 +21448,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:55:46.901644+00:00"
+      "last_checked": "2027-01-02T05:22:26.077029+00:00"
     },
     "https://www.ppgeps.ufscar.br/pt-br": {
       "status": "possible",
@@ -20970,7 +21492,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:55:47.820718+00:00"
+      "last_checked": "2027-01-02T05:22:26.998670+00:00"
     },
     "https://www.ppgees.ufscar.br/pt-br": {
       "status": "likely_open",
@@ -21020,7 +21542,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:55:48.696776+00:00"
+      "last_checked": "2027-01-02T05:22:27.780753+00:00"
     },
     "https://www.ppgep.ufscar.br/pt-br": {
       "status": "possible",
@@ -21070,7 +21592,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:55:49.623443+00:00"
+      "last_checked": "2027-01-02T05:22:28.582972+00:00"
     },
     "https://www.ppgpur.ufscar.br/pt-br": {
       "status": "possible",
@@ -21120,7 +21642,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:55:50.384758+00:00"
+      "last_checked": "2027-01-02T05:22:29.431073+00:00"
     },
     "https://www.ppgec.ufscar.br/pt-br": {
       "status": "possible",
@@ -21164,7 +21686,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:55:51.155353+00:00"
+      "last_checked": "2027-01-02T05:22:30.255392+00:00"
     },
     "https://www.ppgeu.ufscar.br/pt-br": {
       "status": "possible",
@@ -21211,7 +21733,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:55:52.035494+00:00"
+      "last_checked": "2027-01-02T05:22:31.137025+00:00"
     },
     "https://www.ppgbma.ufscar.br/pt-br": {
       "status": "likely_open",
@@ -21262,12 +21784,12 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:55:52.928281+00:00"
+      "last_checked": "2027-01-02T05:22:32.031579+00:00"
     },
     "https://www.ppgedsorocaba.ufscar.br": {
       "status": "error",
       "error": "connection_error",
-      "last_checked": "2027-01-01T05:55:53.513915+00:00"
+      "last_checked": "2027-01-02T05:22:32.477327+00:00"
     },
     "https://www.ppgl.ufscar.br/pt-br": {
       "status": "possible",
@@ -21310,7 +21832,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:55:54.281086+00:00"
+      "last_checked": "2027-01-02T05:22:33.347053+00:00"
     },
     "https://www.ppgenf.ufscar.br/pt-br": {
       "status": "possible",
@@ -21354,12 +21876,12 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:55:55.152369+00:00"
+      "last_checked": "2027-01-02T05:22:34.289533+00:00"
     },
     "https://Programa de Pós-Graduação em Ciências do Desenvolvimento Humano | Universidade Campus Higienópolis - Mackenzie": {
       "status": "error",
       "error": "Failed to parse: Host 'Programa de Pós-Graduação em Ciências",
-      "last_checked": "2027-01-01T05:55:55.453771+00:00"
+      "last_checked": "2027-01-02T05:22:34.591047+00:00"
     },
     "https://www.feq.unicamp.br/pos-graduacao/sobre-a-pos-graduacao/": {
       "status": "likely_open",
@@ -21404,7 +21926,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:55:57.848918+00:00"
+      "last_checked": "2027-01-02T05:22:36.871006+00:00"
     },
     "https://www.iqm.unicamp.br/pos-graduacao/": {
       "status": "possible",
@@ -21450,7 +21972,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:56:00.773196+00:00"
+      "last_checked": "2027-01-02T05:22:39.817632+00:00"
     },
     "https://www.fenf.unicamp.br/pos-graduacao/": {
       "status": "possible",
@@ -21494,7 +22016,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:56:02.898069+00:00"
+      "last_checked": "2027-01-02T05:22:41.511799+00:00"
     },
     "https://portal.ige.unicamp.br/pos-graduacao/programas/geociencias": {
       "status": "possible",
@@ -21543,7 +22065,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:56:05.208041+00:00"
+      "last_checked": "2027-01-02T05:22:44.071480+00:00"
     },
     "https://www.iar.unicamp.br/pos-graduacao-em-artes-da-cena/": {
       "status": "possible",
@@ -21587,7 +22109,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:56:06.689492+00:00"
+      "last_checked": "2027-01-02T05:22:45.530801+00:00"
     },
     "https://www.fcf.unicamp.br/ppgcf/": {
       "status": "possible",
@@ -21631,7 +22153,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:56:08.737597+00:00"
+      "last_checked": "2027-01-02T05:22:47.619966+00:00"
     },
     "https://www.fecfau.unicamp.br/pos/ppgatc/arquitetura-tecnologia%3C-p%3E-e-cidade/": {
       "status": "possible",
@@ -21675,7 +22197,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:56:10.177797+00:00"
+      "last_checked": "2027-01-02T05:22:49.123163+00:00"
     },
     "https://www.feagri.unicamp.br/portal/": {
       "status": "possible",
@@ -21725,7 +22247,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:56:12.269672+00:00"
+      "last_checked": "2027-01-02T05:22:51.158753+00:00"
     },
     "https://www.fem.unicamp.br/pos-graduacao/ciencias-e-engenharia-de-petroleo/": {
       "status": "possible",
@@ -21769,7 +22291,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:56:14.443026+00:00"
+      "last_checked": "2027-01-02T05:22:53.212247+00:00"
     },
     "https://www.fem.unicamp.br/pos-graduacao/engenharia-mecanica-cpg/": {
       "status": "possible",
@@ -21813,7 +22335,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:56:16.316916+00:00"
+      "last_checked": "2027-01-02T05:22:53.662063+00:00"
     },
     "https://www.fem.unicamp.br/pos-graduacao/planejamento-de-sistemas-energeticos/": {
       "status": "possible",
@@ -21857,7 +22379,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:56:18.233966+00:00"
+      "last_checked": "2027-01-02T05:22:55.140560+00:00"
     },
     "https://fea.unicamp.br/pos-graduacao/engenharia-de-alimentos/": {
       "status": "possible",
@@ -21901,7 +22423,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:56:20.490448+00:00"
+      "last_checked": "2027-01-02T05:22:57.449078+00:00"
     },
     "https://fea.unicamp.br/pos-graduacao/ciencia-de-alimentos/": {
       "status": "possible",
@@ -21951,7 +22473,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:56:22.054352+00:00"
+      "last_checked": "2027-01-02T05:22:59.152931+00:00"
     },
     "https://fea.unicamp.br/pos-graduacao/alimentos-e-nutricao/": {
       "status": "possible",
@@ -22001,7 +22523,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:56:23.920352+00:00"
+      "last_checked": "2027-01-02T05:23:01.102887+00:00"
     },
     "https://fea.unicamp.br/pos-graduacao/tecnologia-de-alimentos/": {
       "status": "possible",
@@ -22051,7 +22573,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:56:25.623271+00:00"
+      "last_checked": "2027-01-02T05:23:02.740931+00:00"
     },
     "https://www.ib.unicamp.br/pos_animal/": {
       "status": "possible",
@@ -22101,7 +22623,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:56:26.930611+00:00"
+      "last_checked": "2027-01-02T05:23:03.744845+00:00"
     },
     "https://www.fecfau.unicamp.br/pos/ppgec/o-programa/": {
       "status": "possible",
@@ -22145,7 +22667,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:56:27.775115+00:00"
+      "last_checked": "2027-01-02T05:23:04.549988+00:00"
     },
     "https://www.fee.unicamp.br/pos-graduacao/sobre-a-pos-graduacao/": {
       "status": "likely_open",
@@ -22190,7 +22712,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:56:31.468607+00:00"
+      "last_checked": "2027-01-02T05:23:08.004551+00:00"
     },
     "https://www.ifch.unicamp.br/pos/antropologia": {
       "status": "possible",
@@ -22234,7 +22756,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:56:34.631816+00:00"
+      "last_checked": "2027-01-02T05:23:13.260326+00:00"
     },
     "https://www.fop.unicamp.br/cpg/ppg-co/": {
       "status": "possible",
@@ -22284,7 +22806,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:56:36.389445+00:00"
+      "last_checked": "2027-01-02T05:23:15.193575+00:00"
     },
     "https://portal.ige.unicamp.br/": {
       "status": "possible",
@@ -22334,7 +22856,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:56:39.301594+00:00"
+      "last_checked": "2027-01-02T05:23:18.171125+00:00"
     },
     "https://portal.fcm.unicamp.br/pos-graduacao/mestrado-doutorado-stricto-sensu/farmacologia/": {
       "status": "possible",
@@ -22378,7 +22900,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:56:41.818918+00:00"
+      "last_checked": "2027-01-02T05:23:20.386234+00:00"
     },
     "https://portal.fcm.unicamp.br/pos-graduacao/mestrado-doutorado-stricto-sensu/gerontologia/": {
       "status": "possible",
@@ -22422,7 +22944,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:56:43.731298+00:00"
+      "last_checked": "2027-01-02T05:23:22.187734+00:00"
     },
     "https://portal.fcm.unicamp.br/pos-graduacao/mestrado-doutorado-stricto-sensu/tocoginecologia/": {
       "status": "possible",
@@ -22466,7 +22988,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:56:45.498714+00:00"
+      "last_checked": "2027-01-02T05:23:24.444180+00:00"
     },
     "https://portal.fcm.unicamp.br/pos-graduacao/mestrado-doutorado-stricto-sensu/saude-da-crianca-e-do-adolescente/": {
       "status": "possible",
@@ -22510,7 +23032,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:56:47.849112+00:00"
+      "last_checked": "2027-01-02T05:23:26.390137+00:00"
     },
     "https://www.iel.unicamp.br": {
       "status": "likely_open",
@@ -22555,7 +23077,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:56:53.066428+00:00"
+      "last_checked": "2027-01-02T05:23:32.963099+00:00"
     },
     "https://www.labjor.unicamp.br/pos-graduacao/divulgacao-cientifica-e-cultural/informacoes-gerais/": {
       "status": "possible",
@@ -22599,7 +23121,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:56:55.542183+00:00"
+      "last_checked": "2027-01-02T05:23:35.367840+00:00"
     },
     "https://www.tupa.unesp.br/#!/pgad": {
       "status": "unknown",
@@ -22639,7 +23161,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:56:56.927582+00:00"
+      "last_checked": "2027-01-02T05:23:36.910542+00:00"
     },
     "https://www.ibilce.unesp.br/#!/pos-graduacao/programas-de-pos-graduacao/quimica": {
       "status": "unknown",
@@ -22679,7 +23201,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:56:58.377269+00:00"
+      "last_checked": "2027-01-02T05:23:38.465294+00:00"
     },
     "https://www.fct.unesp.br/#!/pos-graduacao/--ciencias-cartograficas/": {
       "status": "unknown",
@@ -22719,7 +23241,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:56:59.738534+00:00"
+      "last_checked": "2027-01-02T05:23:39.999693+00:00"
     },
     "https://www.ibilce.unesp.br/#!/pos-graduacao/programas-de-pos-graduacao/engenharia-e-ciencia-de-alimentos/": {
       "status": "unknown",
@@ -22759,7 +23281,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:57:00.345036+00:00"
+      "last_checked": "2027-01-02T05:23:40.731379+00:00"
     },
     "https://www.marilia.unesp.br/#!/poscsch": {
       "status": "unknown",
@@ -22799,7 +23321,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:57:01.601810+00:00"
+      "last_checked": "2027-01-02T05:23:41.772425+00:00"
     },
     "https://www.fcav.unesp.br/#!/ensino/pos-graduacao-new/programas/stricto-sensu/ciencia-animal": {
       "status": "unknown",
@@ -22839,7 +23361,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:57:03.007613+00:00"
+      "last_checked": "2027-01-02T05:23:42.906863+00:00"
     },
     "https://igce.rc.unesp.br/#!/pos-graduacao/programas-de-pos/educacao-matematica/": {
       "status": "unknown",
@@ -22879,7 +23401,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:57:04.169550+00:00"
+      "last_checked": "2027-01-02T05:23:44.050888+00:00"
     },
     "https://www.famema.br/pos-graduacao-stricto-sensu/mestrado-academico": {
       "status": "possible",
@@ -22923,7 +23445,7 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:57:06.489842+00:00"
+      "last_checked": "2027-01-02T05:23:46.369488+00:00"
     },
     "https://www.famema.br/pos-graduacao-stricto-sensu/mestrado-profissional": {
       "status": "possible",
@@ -22973,17 +23495,17 @@
           "source": null
         }
       },
-      "last_checked": "2027-01-01T05:57:07.817924+00:00"
+      "last_checked": "2027-01-02T05:23:47.704036+00:00"
     },
     "https://www.unitau.br/pos-graduacao/doutorado-em-ciencias-da-saude": {
       "status": "error",
       "error": "http_403",
-      "last_checked": "2027-01-01T05:57:08.731985+00:00"
+      "last_checked": "2027-01-02T05:23:48.606954+00:00"
     },
     "https://www.unitau.br/pos-graduacao/doutorado-em-planejamento-e-desenvolvimento-regional": {
       "status": "error",
       "error": "http_403",
-      "last_checked": "2027-01-01T05:57:09.059136+00:00"
+      "last_checked": "2027-01-02T05:23:48.935678+00:00"
     }
   }
 }
